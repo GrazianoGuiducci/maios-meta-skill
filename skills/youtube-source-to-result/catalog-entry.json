@@ -1,0 +1,68 @@
+{
+  "id": "dai-video-al-lavoro",
+  "name": "YouTube Source-to-Result",
+  "version": "0.1.0",
+  "state": "public_edition",
+  "instruction_language": "en",
+  "review_id": "49",
+  "native_entry": "youtube-source-to-result",
+  "skill_name": "youtube-source-to-result",
+  "default_language": "en",
+  "license": "Apache-2.0",
+  "languages": {
+    "en": {
+      "skill": "skills/youtube-source-to-result/SKILL.md",
+      "guide": "skills/youtube-source-to-result/README.md",
+      "starter": "skills/youtube-source-to-result/START_CHAT_EN.txt",
+      "examples": "skills/youtube-source-to-result/EXAMPLES.md",
+      "operating_guide": "skills/youtube-source-to-result/OPERATING_GUIDE.md",
+      "installation": "skills/youtube-source-to-result/INSTALL.md",
+      "runtime_sources": []
+    },
+    "it": {
+      "skill": "skills/youtube-source-to-result/SKILL_IT.md",
+      "guide": "skills/youtube-source-to-result/README_IT.md",
+      "starter": "skills/youtube-source-to-result/AVVIO_CHAT_IT.txt",
+      "examples": "skills/youtube-source-to-result/ESEMPI_IT.md",
+      "operating_guide": "skills/youtube-source-to-result/GUIDA_OPERATIVA_IT.md",
+      "installation": "skills/youtube-source-to-result/INSTALL_IT.md",
+      "runtime_sources": []
+    }
+  },
+  "skill": "skills/youtube-source-to-result/SKILL.md",
+  "guide": "skills/youtube-source-to-result/README.md",
+  "starter": "skills/youtube-source-to-result/START_CHAT_EN.txt",
+  "examples": "skills/youtube-source-to-result/EXAMPLES.md",
+  "presentation": "skills/youtube-source-to-result/presentation.json",
+  "package": "dist/youtube-source-to-result-0.1.0.zip",
+  "it": {
+    "title": "Trasformare una fonte video in conoscenza utilizzabile",
+    "subtitle": "Collega ciò che hai potuto osservare nel video a una domanda, a un metodo o a un lavoro tuo.",
+    "kind": "Competenza operativa",
+    "domain": "Fonti audiovisive e apprendimento",
+    "does": "Fa partecipare video, trascrizioni e letture complementari a un risultato, conservando quale materiale sostiene ciascuna conclusione.",
+    "when": "Quando un video fa emergere una domanda o una possibilità di lavoro e vuoi capire che cosa puoi usarne con fondamento.",
+    "examples": [
+      "Dalla trascrizione a una prova",
+      "Un’altra lettura aiuta a cambiare un esempio"
+    ],
+    "route": "/risorse/dai-video-al-lavoro/",
+    "description": "Fa partecipare video, trascrizioni e letture complementari a un risultato, conservando quale materiale sostiene ciascuna conclusione.",
+    "status": "Edizione pubblica · 0.1.0"
+  },
+  "en": {
+    "title": "Turn a video source into usable knowledge",
+    "subtitle": "Connect what you could observe in a video to a question, a method or work of your own.",
+    "kind": "Operating competence",
+    "domain": "Audiovisual sources and learning",
+    "does": "Brings video, transcripts and complementary readings into a result while keeping the supporting material for each conclusion visible.",
+    "when": "When a video raises a question or opens a possibility and you want to understand which parts can reliably inform your work.",
+    "examples": [
+      "From a transcript to a trial",
+      "A second reading changes an example"
+    ],
+    "route": "/resources/dai-video-al-lavoro/",
+    "description": "Brings video, transcripts and complementary readings into a result while keeping the supporting material for each conclusion visible.",
+    "status": "Public edition · 0.1.0"
+  }
+}

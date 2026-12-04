@@ -12,3 +12,7 @@ A storyboard reel with temporary frames can test information order and timing wi
 ## The sequence can change the way the next film is edited
 
 An observed false inference or meaningful pause can refine the method that chooses future cuts. That return improves temporal composition while project facts remain with the film.
+
+## Test the cut as a relationship
+
+Move one shot and compare what viewers can understand before and after the change. Choose the order that serves the scene and keep observations that help with later edits.

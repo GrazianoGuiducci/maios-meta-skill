@@ -2,7 +2,7 @@
 name: meta-skill-semantic-kernel
 description: "Recognize, compose, form and evolve competences through actual work. Use when a capability is missing, complementary knowledge changes a task, examples should become reusable know-how, or competence formation itself needs to learn."
 metadata:
-  version: 0.3.4
+  version: 0.3.5
   language: it
 ---
 
@@ -99,3 +99,7 @@ La prima edizione rende disponibile il sapere operativo. L’uso in situazioni d
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Organizza il sapere per far emergere funzioni
+
+Rendi raggiungibili le ragioni, le prove e le relazioni fra capacità, oltre ai loro nomi. Una possibilità può emergere da ciò che le fonti mettono in relazione prima che qualcuno sappia nominare una competenza mancante. Quando una funzione è già identificata e sufficiente, raggiungi direttamente il suo metodo.

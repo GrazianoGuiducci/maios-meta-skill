@@ -1,0 +1,170 @@
+{
+  "it": {
+    "title": "Mantenere la continuità quando cambia un servizio",
+    "subtitle": "Collega scadenze, dipendenze e verifiche prima di rinnovare, sostituire o dismettere.",
+    "kind": "Competenza operativa",
+    "domain": "Continuità dei servizi",
+    "does": "Aiuta a riconoscere che cosa dipende da un servizio e quale prova permette di scegliere una transizione o mantenere il servizio attuale.",
+    "when": "Quando un servizio si avvicina al rinnovo, viene trasferito o deve lasciare posto a un’alternativa.",
+    "intro": [
+      "Collega scadenze, dipendenze e verifiche prima di rinnovare, sostituire o dismettere."
+    ],
+    "examples": [
+      "Una biblioteca cambia sistema di prenotazione",
+      "Il registro presenze è pronto prima della formazione"
+    ],
+    "method": [
+      {
+        "title": "Riconosci oggetti e scadenze distinti",
+        "body": "Per ogni servizio identifica l’uso effettivo, chi ne risponde e quale fonte attesta la scadenza. Collega separatamente validità, possibile addebito e finestra utile per una decisione. Un servizio può continuare a funzionare anche mentre è in corso un passaggio amministrativo."
+      },
+      {
+        "title": "Segui le dipendenze e prova l’alternativa",
+        "body": "Parti da ciò che le persone devono continuare a fare. Segui accessi, invio, ricezione, dati e collegamenti fino ai servizi che li sostengono. Verifica l’alternativa dal punto di vista di chi la userà e registra che cosa è osservato, predisposto o ancora ignoto. Se un collegamento dipende dalla configurazione attiva, verifica quella realmente usata."
+      },
+      {
+        "title": "Forma una transizione autorizzata e recuperabile",
+        "body": "Preferisci prove circoscritte o un affiancamento quando consentono di osservare differenze con poco rischio. Collega decisione, soggetto responsabile, data e modalità di recupero. Una scelta su rinnovo, contratto, accessi o dati resta affidata a chi ne ha l’autorità."
+      }
+    ],
+    "operating_method": [
+      {
+        "title": "Riconosci oggetti e scadenze distinti",
+        "body": "Per ogni servizio identifica l’uso effettivo, chi ne risponde e quale fonte attesta la scadenza. Collega separatamente validità, possibile addebito e finestra utile per una decisione. Un servizio può continuare a funzionare anche mentre è in corso un passaggio amministrativo."
+      },
+      {
+        "title": "Segui le dipendenze e prova l’alternativa",
+        "body": "Parti da ciò che le persone devono continuare a fare. Segui accessi, invio, ricezione, dati e collegamenti fino ai servizi che li sostengono. Verifica l’alternativa dal punto di vista di chi la userà e registra che cosa è osservato, predisposto o ancora ignoto. Se un collegamento dipende dalla configurazione attiva, verifica quella realmente usata."
+      },
+      {
+        "title": "Forma una transizione autorizzata e recuperabile",
+        "body": "Preferisci prove circoscritte o un affiancamento quando consentono di osservare differenze con poco rischio. Collega decisione, soggetto responsabile, data e modalità di recupero. Una scelta su rinnovo, contratto, accessi o dati resta affidata a chi ne ha l’autorità."
+      }
+    ],
+    "operating_guide": "skills/service-lifecycle-continuity/GUIDA_OPERATIVA_IT.md",
+    "knowledge": [
+      {
+        "title": "Una verifica utile",
+        "body": "Descrivi il passaggio attraverso il servizio che le persone devono continuare a usare. Osserva l’effetto dell’alternativa prima di attribuirle la capacità di sostituirlo."
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Una biblioteca cambia sistema di prenotazione",
+        "body": "La nuova pagina permette di prenotare, ma le cancellazioni rimandano ancora al servizio precedente. Il gruppo controlla con un appuntamento fittizio la prenotazione, la conferma, il cambio di orario e la cancellazione. Conserva il servizio precedente finché il percorso e i dati necessari alla continuità sono verificati."
+      },
+      {
+        "title": "Il registro presenze è pronto prima della formazione",
+        "body": "Un corso passa a un nuovo strumento per le presenze. L’amministrazione verifica che chi conduce abbia accesso e che un esempio di storico sia consultabile. Il vecchio servizio e la nuova alternativa hanno scadenze distinte. Il titolare sceglie la chiusura quando accesso e recupero dei dati sono dimostrati."
+      }
+    ],
+    "depth": {
+      "title": "Che cosa continua nel lavoro",
+      "paragraphs": [
+        "Descrivi il passaggio attraverso il servizio che le persone devono continuare a usare. Osserva l’effetto dell’alternativa prima di attribuirle la capacità di sostituirlo."
+      ]
+    },
+    "reader_context": {
+      "title": "Una biblioteca cambia sistema di prenotazione",
+      "situation": "La nuova pagina permette di prenotare, ma le cancellazioni rimandano ancora al servizio precedente. Il gruppo controlla con un appuntamento fittizio la prenotazione, la conferma, il cambio di orario e la cancellazione. Conserva il servizio precedente finché il percorso e i dati necessari alla continuità sono verificati.",
+      "point": "Descrivi il passaggio attraverso il servizio che le persone devono continuare a usare. Osserva l’effetto dell’alternativa prima di attribuirle la capacità di sostituirlo."
+    },
+    "use": [
+      {
+        "title": "In chat",
+        "body": "Allega l’avvio completo e porta il tuo lavoro reale e le fonti disponibili."
+      },
+      {
+        "title": "In un progetto",
+        "body": "Tieni il kit insieme alle tue guide e prova un caso nel tuo ambiente."
+      }
+    ],
+    "learning": [
+      "Descrivi il passaggio attraverso il servizio che le persone devono continuare a usare. Osserva l’effetto dell’alternativa prima di attribuirle la capacità di sostituirlo."
+    ]
+  },
+  "en": {
+    "title": "Keep work running when a service changes",
+    "subtitle": "Connect deadlines, dependencies and checks before renewing, replacing or retiring a service.",
+    "kind": "Operating competence",
+    "domain": "Service continuity",
+    "does": "Helps identify what relies on a service and what evidence supports switching or keeping the current service.",
+    "when": "When a service approaches renewal, is being transferred or needs to give way to an alternative.",
+    "intro": [
+      "Connect deadlines, dependencies and checks before renewing, replacing or retiring a service."
+    ],
+    "examples": [
+      "A library changes its booking system",
+      "The attendance log is ready before training"
+    ],
+    "method": [
+      {
+        "title": "Identify distinct services and dates",
+        "body": "For each service, identify its actual use, who is responsible and where the date is recorded. Keep validity, possible billing and the decision window distinct. A service may still function while an administrative transition is underway."
+      },
+      {
+        "title": "Follow dependencies and check the alternative",
+        "body": "Start with what people need to keep doing. Follow access, delivery, receipt, data and links to the services behind them. Check the alternative from the user’s position and record what is observed, prepared or still unknown. When a dependency relies on active configuration, identify what the real path uses."
+      },
+      {
+        "title": "Form a reversible, authorised transition",
+        "body": "Prefer bounded trials or an overlap when they reveal relevant differences with little risk. Connect the decision, responsible person, date and recovery method. Decisions about renewal, contracts, access or data stay with the person who has authority to make them."
+      }
+    ],
+    "operating_method": [
+      {
+        "title": "Identify distinct services and dates",
+        "body": "For each service, identify its actual use, who is responsible and where the date is recorded. Keep validity, possible billing and the decision window distinct. A service may still function while an administrative transition is underway."
+      },
+      {
+        "title": "Follow dependencies and check the alternative",
+        "body": "Start with what people need to keep doing. Follow access, delivery, receipt, data and links to the services behind them. Check the alternative from the user’s position and record what is observed, prepared or still unknown. When a dependency relies on active configuration, identify what the real path uses."
+      },
+      {
+        "title": "Form a reversible, authorised transition",
+        "body": "Prefer bounded trials or an overlap when they reveal relevant differences with little risk. Connect the decision, responsible person, date and recovery method. Decisions about renewal, contracts, access or data stay with the person who has authority to make them."
+      }
+    ],
+    "operating_guide": "skills/service-lifecycle-continuity/OPERATING_GUIDE.md",
+    "knowledge": [
+      {
+        "title": "A useful check",
+        "body": "Describe the transition through the service people need to keep using. Observe what the alternative actually does before treating it as a replacement."
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "A library changes its booking system",
+        "body": "The new page accepts bookings, while cancellation links still lead to the old service. The group uses a fictional appointment to check booking, confirmation, rescheduling and cancellation. It retains the old service until the path and the data needed for continuity have been checked."
+      },
+      {
+        "title": "The attendance log is ready before training",
+        "body": "A course moves to a new attendance tool. Administration checks that instructors can access it and that a sample historical record can be read. The old service and the alternative have separate timelines. The responsible person decides when to retire the old service after access and data recovery have been demonstrated."
+      }
+    ],
+    "depth": {
+      "title": "What continues in the work",
+      "paragraphs": [
+        "Describe the transition through the service people need to keep using. Observe what the alternative actually does before treating it as a replacement."
+      ]
+    },
+    "reader_context": {
+      "title": "A library changes its booking system",
+      "situation": "The new page accepts bookings, while cancellation links still lead to the old service. The group uses a fictional appointment to check booking, confirmation, rescheduling and cancellation. It retains the old service until the path and the data needed for continuity have been checked.",
+      "point": "Describe the transition through the service people need to keep using. Observe what the alternative actually does before treating it as a replacement."
+    },
+    "use": [
+      {
+        "title": "In chat",
+        "body": "Attach the complete starter and bring your actual work and available sources."
+      },
+      {
+        "title": "In a project",
+        "body": "Keep the kit beside your own guides and try a case in your environment."
+      }
+    ],
+    "learning": [
+      "Describe the transition through the service people need to keep using. Observe what the alternative actually does before treating it as a replacement."
+    ]
+  }
+}

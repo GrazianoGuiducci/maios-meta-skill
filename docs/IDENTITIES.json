@@ -337,6 +337,206 @@
         "en": "/resources/comprendere-topologia-del-sistema/",
         "it": "/risorse/comprendere-topologia-del-sistema/"
       }
+    },
+    {
+      "resource_id": "apprendere-da-dimostrazioni",
+      "name": "D-ND Learn From Demonstration",
+      "skill_name": "dnd-learn-from-demonstration",
+      "folder": "skills/dnd-learn-from-demonstration",
+      "routes": {
+        "en": "/resources/apprendere-da-dimostrazioni/",
+        "it": "/risorse/apprendere-da-dimostrazioni/"
+      }
+    },
+    {
+      "resource_id": "sviluppare-possibilita-progetto",
+      "name": "Situated Possibility Formation",
+      "skill_name": "situated-possibility-formation",
+      "folder": "skills/situated-possibility-formation",
+      "routes": {
+        "en": "/resources/sviluppare-possibilita-progetto/",
+        "it": "/risorse/sviluppare-possibilita-progetto/"
+      }
+    },
+    {
+      "resource_id": "comprensione-relazionale",
+      "name": "Semantic Relational Comprehension",
+      "skill_name": "semantic-relational-comprehension",
+      "folder": "skills/semantic-relational-comprehension",
+      "routes": {
+        "en": "/resources/comprensione-relazionale/",
+        "it": "/risorse/comprensione-relazionale/"
+      }
+    },
+    {
+      "resource_id": "collaborazione-assistenti-ai",
+      "name": "Cognitive Delegation Manager",
+      "skill_name": "cognitive-delegation-manager",
+      "folder": "skills/cognitive-delegation-manager",
+      "routes": {
+        "en": "/resources/collaborazione-assistenti-ai/",
+        "it": "/risorse/collaborazione-assistenti-ai/"
+      }
+    },
+    {
+      "resource_id": "trasferire-capacita-kernel",
+      "name": "Transfer Kernel Potential",
+      "skill_name": "transfer-kernel-potential",
+      "folder": "skills/transfer-kernel-potential",
+      "routes": {
+        "en": "/resources/trasferire-capacita-kernel/",
+        "it": "/risorse/trasferire-capacita-kernel/"
+      }
+    },
+    {
+      "resource_id": "formare-fabbisogno-risorse",
+      "name": "Resource Need Formation",
+      "skill_name": "resource-need-formation",
+      "folder": "skills/resource-need-formation",
+      "routes": {
+        "en": "/resources/formare-fabbisogno-risorse/",
+        "it": "/risorse/formare-fabbisogno-risorse/"
+      }
+    },
+    {
+      "resource_id": "fedelta-autoriale",
+      "name": "Authorial Source Discrimination",
+      "skill_name": "authorial-source-discrimination",
+      "folder": "skills/authorial-source-discrimination",
+      "routes": {
+        "en": "/resources/fedelta-autoriale/",
+        "it": "/risorse/fedelta-autoriale/"
+      }
+    },
+    {
+      "resource_id": "dal-concetto-ai-media",
+      "name": "Concept-to-Media Formation",
+      "skill_name": "concept-to-media-formation",
+      "folder": "skills/concept-to-media-formation",
+      "routes": {
+        "en": "/resources/dal-concetto-ai-media/",
+        "it": "/risorse/dal-concetto-ai-media/"
+      }
+    },
+    {
+      "resource_id": "creare-timelapse-semantici",
+      "name": "Semantic Timelapse Formation",
+      "skill_name": "semantic-timelapse-formation",
+      "folder": "skills/semantic-timelapse-formation",
+      "routes": {
+        "en": "/resources/creare-timelapse-semantici/",
+        "it": "/risorse/creare-timelapse-semantici/"
+      }
+    },
+    {
+      "resource_id": "principi-che-diventano-capacita",
+      "name": "Onto-Skill",
+      "skill_name": "onto-skill",
+      "folder": "skills/onto-skill",
+      "routes": {
+        "en": "/resources/principi-che-diventano-capacita/",
+        "it": "/risorse/principi-che-diventano-capacita/"
+      }
+    },
+    {
+      "resource_id": "formare-capacita-cooperative",
+      "name": "Form Cooperative Capability from Sources",
+      "skill_name": "form-cooperative-capability-from-sources",
+      "folder": "skills/form-cooperative-capability-from-sources",
+      "routes": {
+        "en": "/resources/formare-capacita-cooperative/",
+        "it": "/risorse/formare-capacita-cooperative/"
+      }
+    },
+    {
+      "resource_id": "formare-progetti-da-richieste-finanziate",
+      "name": "Funded Request Project Formation",
+      "skill_name": "funded-request-project-formation",
+      "folder": "skills/funded-request-project-formation",
+      "routes": {
+        "en": "/resources/formare-progetti-da-richieste-finanziate/",
+        "it": "/risorse/formare-progetti-da-richieste-finanziate/"
+      }
+    },
+    {
+      "resource_id": "presentare-sistemi-in-evoluzione",
+      "name": "MAIOS Presentation Competence",
+      "skill_name": "maios-presentation-competence",
+      "folder": "skills/maios-presentation-competence",
+      "routes": {
+        "en": "/resources/presentare-sistemi-in-evoluzione/",
+        "it": "/risorse/presentare-sistemi-in-evoluzione/"
+      }
+    },
+    {
+      "resource_id": "scrivere-storie-per-il-cinema",
+      "name": "Cinematic Screenwriting",
+      "skill_name": "cinematic-screenwriting",
+      "folder": "skills/cinematic-screenwriting",
+      "routes": {
+        "en": "/resources/scrivere-storie-per-il-cinema/",
+        "it": "/risorse/scrivere-storie-per-il-cinema/"
+      }
+    },
+    {
+      "resource_id": "dirigere-scene-cinematografiche",
+      "name": "Cinematic Direction",
+      "skill_name": "cinematic-direction",
+      "folder": "skills/cinematic-direction",
+      "routes": {
+        "en": "/resources/dirigere-scene-cinematografiche/",
+        "it": "/risorse/dirigere-scene-cinematografiche/"
+      }
+    },
+    {
+      "resource_id": "interpretare-personaggi-animati",
+      "name": "Character & Object Performance",
+      "skill_name": "character-performance",
+      "folder": "skills/character-performance",
+      "routes": {
+        "en": "/resources/interpretare-personaggi-animati/",
+        "it": "/risorse/interpretare-personaggi-animati/"
+      }
+    },
+    {
+      "resource_id": "comporre-montaggio-cinematografico",
+      "name": "Film Montage",
+      "skill_name": "film-montage",
+      "folder": "skills/film-montage",
+      "routes": {
+        "en": "/resources/comporre-montaggio-cinematografico/",
+        "it": "/risorse/comporre-montaggio-cinematografico/"
+      }
+    },
+    {
+      "resource_id": "meta-excel",
+      "name": "Meta-Excel",
+      "skill_name": "meta-excel",
+      "folder": "skills/meta-excel",
+      "routes": {
+        "en": "/resources/meta-excel/",
+        "it": "/risorse/meta-excel/"
+      }
+    },
+    {
+      "resource_id": "dai-video-al-lavoro",
+      "name": "YouTube Source-to-Result",
+      "skill_name": "youtube-source-to-result",
+      "folder": "skills/youtube-source-to-result",
+      "routes": {
+        "en": "/resources/dai-video-al-lavoro/",
+        "it": "/risorse/dai-video-al-lavoro/"
+      }
+    },
+    {
+      "resource_id": "continuita-dei-servizi",
+      "name": "Service Lifecycle Continuity",
+      "skill_name": "service-lifecycle-continuity",
+      "folder": "skills/service-lifecycle-continuity",
+      "routes": {
+        "en": "/resources/continuita-dei-servizi/",
+        "it": "/risorse/continuita-dei-servizi/"
+      }
     }
   ],
   "identity_fields": {

@@ -1,4 +1,4 @@
-Applica questa competenza al lavoro descritto qui sotto. L'edizione pubblica 0.3.2 include metodo, sapere operativo ed esempi articolati. Aggiungi il tuo contesto dopo il sapere fornito. Usa strumenti esecutivi solo se questo host li fornisce.
+Applica questa competenza al lavoro descritto qui sotto. L'edizione pubblica 0.3.3 include metodo, sapere operativo ed esempi articolati. Aggiungi il tuo contesto dopo il sapere fornito. Usa strumenti esecutivi solo se questo host li fornisce.
 
 # Signal Intelligence
 
@@ -69,6 +69,17 @@ Alcuni clienti descrivono difficoltà mentre i dati tecnici non mostrano errori.
 
 Una procedura fallisce perché leggeva una rappresentazione superata. Il segnale insegna a distinguere reperimento e attualità della sorgente. La correzione raggiunge il metodo di lettura e il suo ingresso; il log dell’errore rimane prova dell’evento, non prova che la correzione sarà usata sempre.
 
+## Dall’esperienza vissuta a una capacità
+
+Raccogli ciò che una persona ha notato nel lavoro, quando accade e che cosa le ha permesso di agire. Confrontalo con le fonti e le altre esperienze disponibili. Se emerge un criterio utile, prova a usarlo sul prossimo caso e restituiscilo a chi mantiene il metodo.
+
+## Traccia della differenza
+
+Conserva osservazione, interpretazione, possibilità e riscontro come informazioni distinguibili. Per capire se cambia il lavoro, cerca una conseguenza osservabile nel caso successivo.
+
+## Un bibliotecario nota domande ricorrenti
+
+Un bibliotecario osserva che i visitatori chiedono spesso come ritirare un libro prenotato. Il team confronta gli orari delle richieste con i cartelli e cambia le indicazioni vicino all’ingresso. Le domande osservate nella settimana seguente orientano il prossimo ritocco.
 
 # Il tuo contesto
 

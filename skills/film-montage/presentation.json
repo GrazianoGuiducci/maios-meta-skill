@@ -13,7 +13,8 @@
     "examples": [
       "Changing order changes the discovery",
       "A juxtaposition invents a cause",
-      "Sound opens the next space"
+      "Sound opens the next space",
+      "A detail changes how we read a gesture"
     ],
     "method": [
       {
@@ -35,6 +36,10 @@
       {
         "title": "Compose an actual reel and learn from it",
         "body": "A rough assembly can expose missing reaction, unnecessary repetition or an impossible transition before final rendering. Let the observation change writing, direction or performance through their owners. Production implements the timeline, seeks, compositing and encoding with real means. Preserve the reason for the edit and the reusable temporal knowledge for another film."
+      },
+      {
+        "title": "Edit the order in which knowledge forms",
+        "body": "Connect images, sounds and ellipses through what viewers can understand from their juxtaposition. Check when they can read the premise that makes the next action understandable."
       }
     ],
     "knowledge": [
@@ -45,6 +50,10 @@
       {
         "title": "Provisional material can reveal a better film",
         "body": "A storyboard reel with temporary frames can test information order and timing without pretending to be the finished film. It may show that an additional view is unnecessary or a reaction must be seen sooner. Keep temporary sources and intended substitutions recognizable so that a later production can continue faithfully."
+      },
+      {
+        "title": "Test the cut as a relationship",
+        "body": "Move one shot and compare what viewers can understand before and after the change. Choose the order that serves the scene and keep observations that help with later edits."
       }
     ],
     "worked_examples": [
@@ -59,6 +68,10 @@
       {
         "title": "Sound opens the next space",
         "body": "A quiet workshop shot is followed by an outdoor scene. Introducing the outdoor sound before the cut can make the next space anticipated; carrying workshop sound over the new image can preserve a different continuity. Try the relation with actual sound or a clearly provisional cue and observe what the viewer can infer. If silence carries the intended transition better, retain it. A sound bridge is a useful possibility rather than a required track."
+      },
+      {
+        "title": "A detail changes how we read a gesture",
+        "body": "A technician shuts down a machine. A shot of a maintenance notice before the action makes the reason clear. After the action, the shot answers a question the action raised."
       }
     ],
     "depth": {
@@ -113,7 +126,8 @@
     "examples": [
       "Cambiare ordine cambia la scoperta",
       "Un accostamento inventa una causa",
-      "Il suono apre lo spazio successivo"
+      "Il suono apre lo spazio successivo",
+      "Un dettaglio cambia la lettura del gesto"
     ],
     "method": [
       {
@@ -135,6 +149,10 @@
       {
         "title": "Comporre un reel effettivo e imparare dalla resa",
         "body": "Un assemblaggio grezzo rende visibili reazione mancante, ripetizione o transizione impossibile prima del render finale. L’osservazione cambia scrittura, regia o interpretazione presso i rispettivi responsabili. Produzione realizza timeline, seek, compositing e codifica effettivi. Conserva ragione del taglio e sapere temporale riusabile per un altro film."
+      },
+      {
+        "title": "Monta l’ordine in cui nasce la conoscenza",
+        "body": "Collega immagini, suoni ed ellissi secondo ciò che lo spettatore può capire dal loro accostamento. Controlla quando diventa leggibile la premessa che rende comprensibile il gesto successivo."
       }
     ],
     "knowledge": [
@@ -145,6 +163,10 @@
       {
         "title": "Il materiale provvisorio può rivelare un film migliore",
         "body": "Un reel di storyboard con quadri temporanei esplora ordine e tempo senza presentarsi come film concluso. Può mostrare che una vista è superflua o che una reazione serve prima. Mantieni riconoscibili fonti provvisorie e sostituzioni previste perché la produzione continui fedelmente."
+      },
+      {
+        "title": "Prova il taglio come relazione",
+        "body": "Sposta un’inquadratura e confronta che cosa si capisce prima e dopo. Scegli l’ordine che serve alla scena e registra le osservazioni utili."
       }
     ],
     "worked_examples": [
@@ -159,6 +181,10 @@
       {
         "title": "Il suono apre lo spazio successivo",
         "body": "All’officina silenziosa segue una scena esterna. Anticipare il suono esterno fa attendere il nuovo spazio; prolungare quello dell’officina conserva un’altra continuità. Esplora il rapporto con audio reale o cue provvisorio dichiarato e osserva ciò che si inferisce. Se il silenzio serve meglio, conservalo. Il ponte sonoro resta una possibilità utile, oltre una traccia obbligatoria."
+      },
+      {
+        "title": "Un dettaglio cambia la lettura del gesto",
+        "body": "Un tecnico spegne una macchina. Un’inquadratura sul cartello della manutenzione, collocata prima del gesto, chiarisce la ragione. Collocata dopo, risponde a una domanda che il gesto fa nascere."
       }
     ],
     "depth": {

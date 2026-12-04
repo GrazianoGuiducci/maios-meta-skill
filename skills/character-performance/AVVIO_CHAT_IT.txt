@@ -88,5 +88,16 @@ Un film mostra un blocco pesante che si appoggia. Il soggetto richiede massa, eq
 
 È disponibile una sola immagine. L’ammiccamento ricostruito altera il volto, mentre una piccola rotazione e una pausa conservano i tratti. Osserva le rese e scegli l’interpretazione che porta la reazione. Se l’espressione serve davvero, acquisisci asset coerenti o costruisci la geometria mancante. La scelta segue la scena senza attribuire alla bitmap un rig facciale completo.
 
+## Rendi riconoscibile il personaggio attraverso variazioni
+
+Mantieni una relazione riconoscibile fra postura, gesto, scelta e situazione. Ciò che il personaggio impara può modificarne le azioni. Nei formati statici usa la sequenza di pose per rendere leggibile il passaggio.
+
+## Prova una variazione della stessa intenzione
+
+Confronta due situazioni in cui il personaggio vuole la stessa cosa ma cambia ciò che sa. Verifica che il gesto rimanga compatibile con il suo carattere e renda visibile la nuova circostanza.
+
+## Tre vignette per una custode
+
+Una custode controlla la finestra nelle prime due vignette. Nella terza vede che è aperta dall’interno. Il ritmo dei gesti la rende riconoscibile, mentre la mano che si ferma sul davanzale mostra ciò che ha capito.
 
 Il mio incarico, le fonti, il lavoro esistente, i mezzi disponibili e il risultato richiesto:

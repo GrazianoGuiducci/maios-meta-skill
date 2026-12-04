@@ -29,3 +29,7 @@ Un gruppo studia quaderni storici di laboratorio. La guida del progetto identifi
 Il confronto mostra che segni colorati distinguono prove progettate e osservazioni registrate. L’estrazione ha conservato le parole ma perso questa differenza. L’owner di dominio conserva il significato dei segni in questo archivio. La competenza che legge le fonti riceve una lezione condizionale riusabile: quando il significato dipende da un segno visivo, raggiungere immagine e legenda prima di trattare il testo estratto come l’intera fonte. Se quel sapere esisteva già ma non era stato raggiunto, la correzione appartiene all’ingresso che lo aveva scavalcato.
 
 Il progetto prosegue dal catalogo e dalla guida corretti. Un progetto diverso può ricevere il metodo di lettura evoluto dal proprio ingresso, senza ereditare questi quaderni o la loro notazione. Meta-Focus mantiene raggiungibile il rapporto fra progetto, competenza condivisa e destinazione dell’apprendimento. Il caso di sostegno reciproco è illustrativo: non documenta propagazione automatica, un servizio di ricerca installato o assimilazione futura.
+
+## La fonte tecnica cambia il compito della mostra
+
+Una mostra chiede di ridurre il testo dei pannelli. La pianta della sala rende visibile che il pannello principale è in un passaggio veloce, mentre la nicchia laterale permette una sosta. Curatrice e tecnico assegnano due lavori con scopi diversi: orientare all’ingresso e rendere leggibile il racconto più in profondità.

@@ -15,3 +15,7 @@ Un rapporto contiene un operaio che esce e una macchina che poi si ferma, senza 
 ## Il suono apre lo spazio successivo
 
 All’officina silenziosa segue una scena esterna. Anticipare il suono esterno fa attendere il nuovo spazio; prolungare quello dell’officina conserva un’altra continuità. Esplora il rapporto con audio reale o cue provvisorio dichiarato e osserva ciò che si inferisce. Se il silenzio serve meglio, conservalo. Il ponte sonoro resta una possibilità utile, oltre una traccia obbligatoria.
+
+## Un dettaglio cambia la lettura del gesto
+
+Un tecnico spegne una macchina. Un’inquadratura sul cartello della manutenzione, collocata prima del gesto, chiarisce la ragione. Collocata dopo, risponde a una domanda che il gesto fa nascere.

@@ -1,0 +1,68 @@
+{
+  "id": "meta-excel",
+  "name": "Meta-Excel",
+  "version": "0.1.0",
+  "state": "public_edition",
+  "instruction_language": "en",
+  "review_id": "48",
+  "native_entry": "meta-excel",
+  "skill_name": "meta-excel",
+  "default_language": "en",
+  "license": "Apache-2.0",
+  "languages": {
+    "en": {
+      "skill": "skills/meta-excel/SKILL.md",
+      "guide": "skills/meta-excel/README.md",
+      "starter": "skills/meta-excel/START_CHAT_EN.txt",
+      "examples": "skills/meta-excel/EXAMPLES.md",
+      "operating_guide": "skills/meta-excel/OPERATING_GUIDE.md",
+      "installation": "skills/meta-excel/INSTALL.md",
+      "runtime_sources": []
+    },
+    "it": {
+      "skill": "skills/meta-excel/SKILL_IT.md",
+      "guide": "skills/meta-excel/README_IT.md",
+      "starter": "skills/meta-excel/AVVIO_CHAT_IT.txt",
+      "examples": "skills/meta-excel/ESEMPI_IT.md",
+      "operating_guide": "skills/meta-excel/GUIDA_OPERATIVA_IT.md",
+      "installation": "skills/meta-excel/INSTALL_IT.md",
+      "runtime_sources": []
+    }
+  },
+  "skill": "skills/meta-excel/SKILL.md",
+  "guide": "skills/meta-excel/README.md",
+  "starter": "skills/meta-excel/START_CHAT_EN.txt",
+  "examples": "skills/meta-excel/EXAMPLES.md",
+  "presentation": "skills/meta-excel/presentation.json",
+  "package": "dist/meta-excel-0.1.0.zip",
+  "it": {
+    "title": "Organizzare il lavoro in un foglio condiviso",
+    "subtitle": "Collega fonti, dati, eventi e attività al punto in cui servono per decidere.",
+    "kind": "Competenza operativa",
+    "domain": "Progettazione del lavoro con fogli di calcolo",
+    "does": "Rende un foglio utilizzabile come ambiente di lavoro, con criteri di lettura vicini alle informazioni e collegamenti alle fonti.",
+    "when": "Quando un gruppo tiene insieme un registro, decisioni e attività e vuole riprenderle senza ricostruire ogni volta il contesto.",
+    "examples": [
+      "Un laboratorio cambia data",
+      "Una risorsa diventa riutilizzabile"
+    ],
+    "route": "/risorse/meta-excel/",
+    "description": "Rende un foglio utilizzabile come ambiente di lavoro, con criteri di lettura vicini alle informazioni e collegamenti alle fonti.",
+    "status": "Edizione pubblica · 0.1.0"
+  },
+  "en": {
+    "title": "Organise work in a shared spreadsheet",
+    "subtitle": "Connect sources, data, events and tasks where people need them to decide.",
+    "kind": "Operating competence",
+    "domain": "Spreadsheet-based work design",
+    "does": "Makes a spreadsheet usable as a workspace, with reading criteria next to the relevant information and links back to sources.",
+    "when": "When a group needs to keep records, decisions and tasks together so it can pick up work without reconstructing the context.",
+    "examples": [
+      "A workshop changes date",
+      "A resource becomes reusable"
+    ],
+    "route": "/resources/meta-excel/",
+    "description": "Makes a spreadsheet usable as a workspace, with reading criteria next to the relevant information and links back to sources.",
+    "status": "Public edition · 0.1.0"
+  }
+}

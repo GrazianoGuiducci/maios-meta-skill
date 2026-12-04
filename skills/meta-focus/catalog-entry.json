@@ -1,7 +1,7 @@
 {
   "id": "collegare-competenze-al-lavoro",
   "name": "Meta-Focus",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "state": "public_edition",
   "instruction_language": "en",
   "review_id": "43",
@@ -42,11 +42,12 @@
       "A new room recomposes the exhibition’s work",
       "Two assistants change different contributions to one manual",
       "Resume an experiment when the available instrument changes",
-      "Shared knowledge changes both the project and its common method"
+      "Shared knowledge changes both the project and its common method",
+      "A technical source changes the exhibition assignment"
     ],
     "route": "/resources/collegare-competenze-al-lavoro/",
     "description": "Clarify who leads the work, which knowledge matters now and how to resume when the situation changes.",
-    "status": "Method in formation · 0.1.2"
+    "status": "Method in formation · 0.1.3"
   },
   "it": {
     "title": "Collegare competenze, persone e strumenti al lavoro da iniziare",
@@ -59,16 +60,17 @@
       "Una nuova sala ricompone il lavoro della mostra",
       "Due assistenti modificano contributi diversi allo stesso manuale",
       "Riprendere un esperimento quando cambia lo strumento disponibile",
-      "Un principio condiviso cambia il progetto e il metodo comune"
+      "Un principio condiviso cambia il progetto e il metodo comune",
+      "La fonte tecnica cambia il compito della mostra"
     ],
     "route": "/risorse/collegare-competenze-al-lavoro/",
     "description": "Chiarisci chi conduce il lavoro, quale sapere serve ora e come riprendere quando cambia la situazione.",
-    "status": "Metodo in formazione · 0.1.2"
+    "status": "Metodo in formazione · 0.1.3"
   },
   "skill": "skills/meta-focus/SKILL.md",
   "guide": "skills/meta-focus/README.md",
   "starter": "skills/meta-focus/START_CHAT_EN.txt",
   "examples": "skills/meta-focus/EXAMPLES.md",
   "presentation": "skills/meta-focus/presentation.json",
-  "package": "dist/meta-focus-0.1.2.zip"
+  "package": "dist/meta-focus-0.1.3.zip"
 }

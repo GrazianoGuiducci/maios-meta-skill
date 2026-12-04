@@ -1,3 +1,7 @@
+# Portable resource editions — 4 December 2026
+
+The catalogue brings together 51 competences and three scheduled activities. Three new kits cover shared spreadsheets, audiovisual sources and service continuity. Fourteen existing editions add operational knowledge and worked examples. Each kit carries its bilingual method, guides and complete chat starters. Earlier package versions remain available under their own version.
+
 # Secondary System Updates 0.2.4 — 4 November 2026
 
 The bilingual examples-section heading now correctly announces seven cases. The operating method, seven examples and complete starters retain their bytes. Edition 0.2.3 remains an immutable historical archive; 0.2.4 carries the corrected metadata.
@@ -155,7 +159,7 @@ The collection contains 33 bilingual resources. This edition adds D-ND Learn Fro
 
 Each new kit carries its operating method, practical knowledge, three developed illustrative cases, complete starters and installation guidance in English and Italian. Its catalogue and EDITION.json declare the public 0.1.0 edition. The existing 25 resource entries and downloadable archive identities are preserved.
 
-The source comparison retains the competences' decision relations across Codex, ChatGPT/TM7, RepoKernel, Business and Editoriali. Italian refinement preserves the meaning of familiar budget, UI controls and evidence claims. The [shared project case](docs/COMPETENCES_IN_WORK.md) shows how the contributions can participate in one work field; its Italian counterpart is linked there.
+The source comparison retains the competences' decision relations across different agent environments and application domains. Italian refinement preserves the meaning of familiar budget, UI controls and evidence claims. The [shared project case](docs/COMPETENCES_IN_WORK.md) shows how the contributions can participate in one work field; its Italian counterpart is linked there.
 
 [The eight resources](docs/EXPANSION_EIGHT_PREPARED.md) are independently usable. Source edition, website publication, assistant activation and independent receiving use keep their own identities and evidence. The collection and installer presentation follow the actual catalogue size.
 

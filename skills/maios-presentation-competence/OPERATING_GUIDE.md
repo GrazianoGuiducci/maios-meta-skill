@@ -73,3 +73,7 @@ Begin from the speaker’s actual understanding and the encounter’s purpose. H
 ## A presentation can improve the method that presents
 
 When an encounter reveals that the presenting method reduced the system to one artifact, the correction can change the source understanding and the competence’s next way of explaining.
+
+## Meeting notes that change the presentation
+
+Keep a precise question, the knowledge that made an answer possible and what remains open. Identify the useful next step when the audience returns.

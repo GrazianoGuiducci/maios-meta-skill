@@ -29,3 +29,7 @@ Una guida di design disponibile non dimostra che il suo sapere abbia formato il 
 Il lavoro diretto forma il campo semantico multimediale e produce gli artefatti affidati con i mezzi pertinenti. La relazione meta emerge quando sviluppa un metodo di rappresentazione riusabile o compone le capacità necessarie.
 
 La relazione è autologica quando un visual mostra che questo metodo ha imposto sequenza, gerarchia o affermazione assente dal concetto. Correggere significato comune e rappresentazione cambia come verrà formato il prossimo campo multimediale.
+
+## Confronta opere nate dallo stesso concetto
+
+Individua ciò che deve essere riconoscibile in ogni opera. Nel valutare una variante verifica che cosa consente di capire grazie a quel mezzo e quella sequenza.

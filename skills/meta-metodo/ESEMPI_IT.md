@@ -26,3 +26,7 @@ Uno studio misura il tempo per completare un compito; un altro il tempo per impa
 ## Una biblioteca prepara, continua e condivide un metodo di laboratorio
 
 Una biblioteca vuole laboratori di lettura adattabili a gruppi diversi. Porta intento dell’insegnante, brani utilizzabili e piani annotati. Meta_Metodo fa partecipare sapere educativo e accessibilità alla richiesta iniziale di una scheda. La durata concordata resta. La guida corrente conserva perché confrontare due interpretazioni aiuta e quando serve una domanda diversa. La continuità porta quelle ragioni al cambio di conduttore; una risorsa pubblica può poi trasferire il metodo senza i dati dei partecipanti. I contributi entrano dove servono, con mezzi effettivi, senza prescrivere sequenza o provider.
+
+## Da un portale richiesto a un servizio accessibile
+
+Un centro culturale chiede un portale per le iscrizioni. Le richieste ricevute mostrano che la difficoltà principale è sapere che cosa portare e quali date valgono per ciascun corso. Il gruppo conserva l’obiettivo di semplificare l’accesso, rende chiare date e istruzioni nei canali già usati e prova l’effetto con il corso successivo. La decisione sul portale si riapre se il nuovo flusso lascia un bisogno concreto.

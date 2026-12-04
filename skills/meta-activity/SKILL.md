@@ -2,7 +2,7 @@
 name: meta-activity
 description: "Form and evolve context-aware recurring AI activities. Use when entrusted work needs a schedule or event trigger, connected functions, persistent knowledge, self-management or adaptation of an existing activity."
 metadata:
-  version: 0.3.3
+  version: 0.3.4
   language: en
 ---
 
@@ -102,3 +102,7 @@ The [use guide](README.md) explains first use. The [complete chat starter](START
 ## Reachable operating knowledge
 
 Read [OPERATING_GUIDE.md](OPERATING_GUIDE.md) as part of this method when forming the work. It carries the practical knowledge, decision relations and available means for this capability. The complete chat starter includes this knowledge and worked examples, so it remains usable without private sources. Preserve the public source identity and adapt through the recipient's actual means.
+
+## Let useful activities cooperate
+
+Connect distinct activities when the outcome of one changes the work of another. Agree on which artefact passes, in what state, who can read it and what effect may follow. Use storage and tools that are actually available. If the handoff is pending, the receiving activity can continue independent work and identify the gap.

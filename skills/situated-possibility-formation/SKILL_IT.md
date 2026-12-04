@@ -2,7 +2,7 @@
 name: situated-possibility-formation
 description: "Rende comprensibili possibilità utili e sviluppa domande, relazioni o mezzi che possono trasformarle in lavoro. Quando un’idea è incompleta, la prima soluzione appare stretta o un nuovo sapere può cambiare ciò che il progetto può diventare."
 metadata:
-  version: 0.1.1
+  version: 0.1.2
   language: it
 ---
 
@@ -71,3 +71,7 @@ Un caso successivo diverso può affinare sia la formazione delle possibilità si
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Componi le capacità a partire dal lavoro osservato
+
+Segui un evento concreto attraverso attività, oggetti, persone, decisioni e conseguenze. Individua quali capacità possono cambiare quel passaggio e quali condizioni servono per combinarle. Una prima composizione può far emergere una funzione nuova da provare.

@@ -16,7 +16,8 @@
       "A diagram reveals a conceptual error",
       "A school office understands what to delegate to AI",
       "A maintenance cooperative explains how it will work with an assistant",
-      "A cooperative presents its catalogue service without memorizing the implementation"
+      "A cooperative presents its catalogue service without memorizing the implementation",
+      "A second meeting changes the focus"
     ],
     "method": [
       {
@@ -54,6 +55,10 @@
       {
         "title": "Prepare what the speaker can say and do, with depth reachable",
         "body": "Begin from the speaker’s actual understanding and the encounter’s purpose. Help them choose one relation worth making understandable now, express it in their own sentence, show a pertinent example and recognize a useful next bridge. The assistant can carry documentary detail and reopen sources when actual means allow it. A listener’s question can change the focus, depth or subject; do not treat the listener as inexperienced by default. Teaching preserves the system’s capabilities and the audience’s possible contributions. Rehearsal can show the speaker’s expression; understanding or changed work requires its own recipient observations."
+      },
+      {
+        "title": "Continue from what the audience already understands",
+        "body": "Before preparing a follow-up, recover what the audience understood, which questions they asked and which conversation is genuinely open. Shape the next explanation around that relationship and keep sources reachable."
       }
     ],
     "knowledge": [
@@ -64,6 +69,10 @@
       {
         "title": "Prepare what the speaker can say and do, with depth reachable",
         "body": "Begin from the speaker’s actual understanding and the encounter’s purpose. Help them choose one relation worth making understandable now, express it in their own sentence, show a pertinent example and recognize a useful next bridge. The assistant can carry documentary detail and reopen sources when actual means allow it. A listener’s question can change the focus, depth or subject; do not treat the listener as inexperienced by default. Teaching preserves the system’s capabilities and the audience’s possible contributions. Rehearsal can show the speaker’s expression; understanding or changed work requires its own recipient observations."
+      },
+      {
+        "title": "Meeting notes that change the presentation",
+        "body": "Keep a precise question, the knowledge that made an answer possible and what remains open. Identify the useful next step when the audience returns."
       }
     ],
     "worked_examples": [
@@ -74,6 +83,10 @@
       {
         "title": "A cooperative presents its catalogue service without memorizing the implementation",
         "body": "A cooperative introduces a service that compares archive records. Its spokesperson knows why provenance matters but does not need to memorize the assistant’s folder structure. In rehearsal, the assistant helps them say one complete relation: compare the two records with their sources, and preserve why a correction changes the next comparison. The selected visual and example support that relation; technical sources remain reachable. This is an illustrative exercise.\n\nA participant asks how the service distinguishes an approved correction from a suggestion. The spokesperson keeps direction while the assistant reaches the relevant source and observation, if those means are available. The question can reveal a missing capability, rather than requiring an invented answer. The project owner then understands the changed object; the presenting competence learns a useful bridge. A spoken explanation, a listener’s understanding and an installed service retain separate states. No public performance or client result is claimed."
+      },
+      {
+        "title": "A second meeting changes the focus",
+        "body": "At a first meeting on a maintenance service, the group already understands the overview and wants to know who can update the data. The follow-up starts with a concrete update and the roles involved. The overview remains available."
       }
     ],
     "depth": {
@@ -142,6 +155,10 @@
       {
         "title": "Prepare what the speaker can say and do, with depth reachable",
         "body": "Begin from the speaker’s actual understanding and the encounter’s purpose. Help them choose one relation worth making understandable now, express it in their own sentence, show a pertinent example and recognize a useful next bridge. The assistant can carry documentary detail and reopen sources when actual means allow it. A listener’s question can change the focus, depth or subject; do not treat the listener as inexperienced by default. Teaching preserves the system’s capabilities and the audience’s possible contributions. Rehearsal can show the speaker’s expression; understanding or changed work requires its own recipient observations."
+      },
+      {
+        "title": "Continue from what the audience already understands",
+        "body": "Before preparing a follow-up, recover what the audience understood, which questions they asked and which conversation is genuinely open. Shape the next explanation around that relationship and keep sources reachable."
       }
     ],
     "operating_intro": [
@@ -167,7 +184,8 @@
       "Un diagramma rivela un errore concettuale",
       "Una segreteria scolastica comprende che cosa delegare all’AI",
       "Una cooperativa di manutenzione presenta come lavorerà con un assistente",
-      "Una cooperativa presenta il servizio di catalogazione senza memorizzarne l’implementazione"
+      "Una cooperativa presenta il servizio di catalogazione senza memorizzarne l’implementazione",
+      "Un secondo incontro cambia il fuoco"
     ],
     "method": [
       {
@@ -205,6 +223,10 @@
       {
         "title": "Preparare ciò che il relatore può dire e fare, con profondità raggiungibile",
         "body": "Parti dalla comprensione effettiva del relatore e dallo scopo dell’incontro. Aiutalo a scegliere una relazione che vale la pena rendere comprensibile adesso, esprimerla in una frase propria, mostrare un esempio pertinente e riconoscere un ponte utile. L’assistente può sostenere i dettagli documentali e riaprire le fonti quando i mezzi lo permettono. Una domanda del destinatario può cambiare focus, profondità o soggetto; non presumere che sia inesperto. La didattica conserva le capacità del sistema e i possibili contributi del pubblico. L’esercitazione può mostrare l’espressione del relatore; comprensione e cambiamento del lavoro richiedono i propri riscontri nel destinatario."
+      },
+      {
+        "title": "Continua dalla comprensione già maturata",
+        "body": "Prima di preparare un incontro successivo, recupera che cosa l’interlocutore ha già compreso, quali domande ha posto e quale conversazione è realmente aperta. Forma la prossima spiegazione su quella relazione e conserva l’accesso alle fonti."
       }
     ],
     "knowledge": [
@@ -215,6 +237,10 @@
       {
         "title": "Preparare ciò che il relatore può dire e fare, con profondità raggiungibile",
         "body": "Parti dalla comprensione effettiva del relatore e dallo scopo dell’incontro. Aiutalo a scegliere una relazione che vale la pena rendere comprensibile adesso, esprimerla in una frase propria, mostrare un esempio pertinente e riconoscere un ponte utile. L’assistente può sostenere i dettagli documentali e riaprire le fonti quando i mezzi lo permettono. Una domanda del destinatario può cambiare focus, profondità o soggetto; non presumere che sia inesperto. La didattica conserva le capacità del sistema e i possibili contributi del pubblico. L’esercitazione può mostrare l’espressione del relatore; comprensione e cambiamento del lavoro richiedono i propri riscontri nel destinatario."
+      },
+      {
+        "title": "Appunti che cambiano la presentazione",
+        "body": "Conserva una domanda precisa, il sapere che ha reso possibile rispondere e il punto rimasto aperto. Riconosci quale passaggio serve adesso."
       }
     ],
     "worked_examples": [
@@ -225,6 +251,10 @@
       {
         "title": "Una cooperativa presenta il servizio di catalogazione senza memorizzarne l’implementazione",
         "body": "Una cooperativa presenta un servizio che confronta schede d’archivio. Chi la rappresenta conosce il valore della provenienza ma non deve memorizzare la struttura delle cartelle dell’assistente. Nell’esercitazione, l’AI aiuta a dire una relazione completa: confrontare le due schede con le loro fonti e conservare perché una correzione cambi il confronto successivo. Visual ed esempio scelti sostengono quel nesso; le fonti tecniche restano raggiungibili. Il caso è illustrativo.\n\nUn partecipante chiede come il servizio distingua una correzione approvata da una proposta. Il relatore mantiene la direzione mentre l’assistente raggiunge fonte e riscontro pertinenti, se i mezzi sono disponibili. La domanda può rivelare una capacità mancante, invece di richiedere una risposta inventata. Chi possiede il progetto comprende allora l’oggetto cambiato; la competenza di presentazione conserva un ponte utile. Spiegazione pronunciata, comprensione del destinatario e servizio installato mantengono stati distinti. Non viene attribuito un risultato a una presentazione pubblica o a un cliente."
+      },
+      {
+        "title": "Un secondo incontro cambia il fuoco",
+        "body": "In un primo incontro su un servizio di manutenzione emerge che il gruppo comprende già il quadro generale e vuole sapere chi può aggiornare i dati. Il secondo incontro parte da un aggiornamento concreto e dai ruoli coinvolti. La mappa generale resta disponibile."
       }
     ],
     "depth": {
@@ -293,6 +323,10 @@
       {
         "title": "Preparare ciò che il relatore può dire e fare, con profondità raggiungibile",
         "body": "Parti dalla comprensione effettiva del relatore e dallo scopo dell’incontro. Aiutalo a scegliere una relazione che vale la pena rendere comprensibile adesso, esprimerla in una frase propria, mostrare un esempio pertinente e riconoscere un ponte utile. L’assistente può sostenere i dettagli documentali e riaprire le fonti quando i mezzi lo permettono. Una domanda del destinatario può cambiare focus, profondità o soggetto; non presumere che sia inesperto. La didattica conserva le capacità del sistema e i possibili contributi del pubblico. L’esercitazione può mostrare l’espressione del relatore; comprensione e cambiamento del lavoro richiedono i propri riscontri nel destinatario."
+      },
+      {
+        "title": "Continua dalla comprensione già maturata",
+        "body": "Prima di preparare un incontro successivo, recupera che cosa l’interlocutore ha già compreso, quali domande ha posto e quale conversazione è realmente aperta. Forma la prossima spiegazione su quella relazione e conserva l’accesso alle fonti."
       }
     ],
     "operating_intro": [

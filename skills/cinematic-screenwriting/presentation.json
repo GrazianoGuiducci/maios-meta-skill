@@ -13,7 +13,8 @@
     "examples": [
       "A robot notices something before it moves",
       "A discovery shapes a film for a museum",
-      "Montage reveals an unintended accusation"
+      "Montage reveals an unintended accusation",
+      "A key makes the choice possible"
     ],
     "method": [
       {
@@ -35,6 +36,10 @@
       {
         "title": "Keep continuity and learn from the scene",
         "body": "Observe whether the written situation survives an image, performance or assembled sequence. Keep identities, world facts and relationships that materially affect what happens. A failed scene can change the question as well as the wording. Return reusable dramaturgical knowledge to this method and specific plot or production decisions to the work’s own guide."
+      },
+      {
+        "title": "Preserve what each character can know",
+        "body": "For each choice that moves the scene, identify what the character has learned and when. Keep the audience’s knowledge distinct. When a scene changes, check which later actions depend on that premise."
       }
     ],
     "knowledge": [
@@ -45,6 +50,10 @@
       {
         "title": "The same scene can teach the structure",
         "body": "A fragment can reveal the larger story’s question, and a larger structure can reform the fragment. Use the smallest meaningful unit to discover that relationship. Keep a provisional treatment revisable while preserving decisions actually made by the author. A storyboard or rough reel can help observe a problem that prose alone concealed."
+      },
+      {
+        "title": "Ellipsis and the next action",
+        "body": "You can omit a step when the next choice remains understandable. Make the connection perceptible through a gesture, object or consequence."
       }
     ],
     "worked_examples": [
@@ -59,6 +68,10 @@
       {
         "title": "Montage reveals an unintended accusation",
         "body": "A screenplay places a machine failure near a worker’s departure, but the underlying report does not connect the events. The rough edit makes the worker appear responsible. Return to writing and the factual source, then change the scene relation, point of view or exposition. Smoother transitions would leave the false implication intact. The resulting correction improves how future documentary scenes preserve causal meaning."
+      },
+      {
+        "title": "A key makes the choice possible",
+        "body": "The audience has seen where the key is. The apprentice can look there after a clue in the scene. The storyboard shows when they obtain it."
       }
     ],
     "depth": {
@@ -113,7 +126,8 @@
     "examples": [
       "Un robot si accorge di qualcosa prima di muoversi",
       "Una scoperta dà forma a un film per un museo",
-      "Il montaggio rivela un’accusa involontaria"
+      "Il montaggio rivela un’accusa involontaria",
+      "Una chiave rende possibile la scelta"
     ],
     "method": [
       {
@@ -135,6 +149,10 @@
       {
         "title": "Conservare continuità e imparare dalla scena",
         "body": "Osserva se la situazione sopravvive a immagine, interpretazione o sequenza assemblata. Conserva identità, fatti del mondo e rapporti che cambiano ciò che accade. Una scena inefficace può cambiare la domanda insieme alle parole. Il sapere drammaturgico torna al metodo; trama e decisioni produttive alla guida dell’opera."
+      },
+      {
+        "title": "Conserva ciò che ogni personaggio può sapere",
+        "body": "Per ogni scelta che muove la scena, individua ciò che il personaggio ha già appreso e quando lo apprende. Mantieni separato il sapere dello spettatore. Se cambia la scena, individua le azioni successive che dipendono da quella premessa."
       }
     ],
     "knowledge": [
@@ -145,6 +163,10 @@
       {
         "title": "La scena può insegnare la struttura",
         "body": "Un frammento può rivelare la domanda della storia; la struttura può riformare il frammento. Usa l’unità significativa più piccola per comprendere il rapporto. Il treatment resta rivedibile e conserva le decisioni reali dell’autore. Storyboard e reel provvisori possono rendere osservabile ciò che la prosa nascondeva."
+      },
+      {
+        "title": "Ellissi e azione successiva",
+        "body": "Puoi omettere un passaggio quando la scelta successiva resta comprensibile. Rendi percepibile il legame con un gesto, un oggetto o una conseguenza."
       }
     ],
     "worked_examples": [
@@ -159,6 +181,10 @@
       {
         "title": "Il montaggio rivela un’accusa involontaria",
         "body": "La sceneggiatura avvicina un guasto all’uscita di un operaio, ma il rapporto non collega gli eventi. Il primo montaggio fa apparire l’operaio responsabile. Torna alla scrittura e alla fonte, poi cambia rapporto fra scene, punto di vista o esposizione. Transizioni più fluide lascerebbero intatta l’implicazione falsa. La correzione migliora il modo di conservare causalità nei documentari successivi."
+      },
+      {
+        "title": "Una chiave rende possibile la scelta",
+        "body": "Lo spettatore ha visto dove si trova la chiave. L’apprendista può cercarla lì dopo un indizio in scena. Lo storyboard rende visibile il momento in cui lo apprende."
       }
     ],
     "depth": {

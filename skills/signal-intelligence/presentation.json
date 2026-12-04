@@ -9,7 +9,8 @@
     "examples": [
       "Ricava da un paper una possibilità da approfondire nel prodotto.",
       "Collega feedback dei clienti e osservazioni tecniche.",
-      "Trasforma un errore di esecuzione in conoscenza utile al metodo."
+      "Trasforma un errore di esecuzione in conoscenza utile al metodo.",
+      "Un bibliotecario nota domande ricorrenti"
     ],
     "intro": [
       "Questa competenza trasforma segnali in conoscenza collegata al lavoro e, quando utile, in un cambiamento del metodo che proseguirà. Un segnale può arrivare da un articolo, un paper, un video, una conversazione, un errore, una contraddizione o un’assenza significativa.",
@@ -35,6 +36,10 @@
       {
         "title": "Conservare portata e collegamenti",
         "body": "Mantieni raggiungibili fonte, tempo, contesto, differenza osservata, interpretazione e incognite decisive. Una correzione dell’operatore ha un oggetto e una portata: non estenderla a tutta la strategia senza motivo. Ricerca, accesso ai provider, installazione, monitoraggio ricorrente, contatti e pubblicazione conservano mezzi e mandato propri. Puoi preparare una possibilità quando l’effetto non è ancora selezionato; non presentarla come già realizzata."
+      },
+      {
+        "title": "Dall’esperienza vissuta a una capacità",
+        "body": "Raccogli ciò che una persona ha notato nel lavoro, quando accade e che cosa le ha permesso di agire. Confrontalo con le fonti e le altre esperienze disponibili. Se emerge un criterio utile, prova a usarlo sul prossimo caso e restituiscilo a chi mantiene il metodo."
       }
     ],
     "depth": {
@@ -74,7 +79,8 @@
     "examples": [
       "Develop a product possibility from a paper.",
       "Connect customer feedback with technical observations.",
-      "Turn an execution error into useful methodological knowledge."
+      "Turn an execution error into useful methodological knowledge.",
+      "A librarian notices recurring questions"
     ],
     "intro": [
       "This competence turns signals into knowledge connected to the work and, when useful, into a change in the method that will carry it forward. A signal may come from an article, a paper, a video, a conversation, an error, a contradiction or a meaningful absence.",
@@ -111,6 +117,10 @@
       {
         "title": "Preserve scope and connections",
         "body": "Keep the source, time, context, observed difference, interpretation and decisive unknowns accessible. An operator's correction has an object and a scope: do not extend it to the entire strategy without reason. Research, provider access, installation, recurring monitoring, contacts and publication each retain their own means and mandate. You can prepare a possibility when the effect has not yet been selected; do not present it as already realised."
+      },
+      {
+        "title": "From lived experience to a capability",
+        "body": "Record what someone noticed at work, when it happens and what helped them act. Compare it with available sources and other experiences. If a useful criterion emerges, try it on the next case and return it to whoever maintains the method."
       }
     ],
     "use": [

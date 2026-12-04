@@ -287,5 +287,16 @@ if __name__ == "__main__":
 }
 ```
 
+## Organise knowledge so new functions can emerge
+
+Make reasons, evidence and relationships between capabilities reachable alongside their names. What sources reveal together can uncover a possibility before anyone can name a missing competence. When a known function is sufficient, go directly to its method.
+
+## Distinguish a map from a capability in use
+
+A map helps people find knowledge. To check its contribution, observe which decision or result it changed. If the capability already existed, improve the connection that makes it usable. If a distinct way of working emerges, form a usable method and record the conditions under which it was exercised.
+
+## A suggestion register becomes usable knowledge
+
+A cooperative wants to classify suggestions. Relating suggestions, decisions and checks reveals a more useful function: finding when a decision should be reconsidered. The group tries the method with two decisions under different conditions and connects the learning to its existing review guide.
 
 My assignment, sources, existing work, available means and requested result:

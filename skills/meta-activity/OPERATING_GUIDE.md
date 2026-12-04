@@ -43,3 +43,7 @@ If a replacement is selected, retain the outgoing state, completed effects and p
 A client-search activity can connect source research, qualification, a durable record, authorized contact, reply monitoring and useful notifications. Let the context determine which functions belong together. An outreach record needs enough identity and effect history to avoid duplicate contact; a research activity may instead preserve a question, source coverage and useful differences. An empty cycle can end quietly when it adds no useful contribution. Keep unresolved work and the condition that would make it actionable.
 
 When an outcome changes the method, update the responsible competence and the instructions actually consumed by the next wake. Changing the scheduler's label does not change an unreachable method. Keep a useful capability when a particular campaign ends; retire or reshape the recurring activity when its contribution is exhausted and that change is entrusted. Written method, archived configuration, observed execution and later assimilation retain their different meanings.
+
+## Try the handoffs before recurrence
+
+Run a handoff with fictional or authorised data. Check that the recipient reads the right result, recognises its revision and keeps a proposal pending until the responsible person approves it. If you change a recurring configuration, keep a recoverable copy of the selected configuration and read back the effect.

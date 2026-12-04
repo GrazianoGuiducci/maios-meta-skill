@@ -45,3 +45,7 @@ La ricerca può continuare su richiesta o dentro un’attività già programmata
 ## Sapere operativo raggiungibile
 
 Raggiungi [GUIDA_OPERATIVA_IT.md](GUIDA_OPERATIVA_IT.md) come parte di questo metodo mentre formi il lavoro. Conserva sapere pratico, relazioni decisionali e mezzi della capacità. L'avvio completo include questo sapere e i casi articolati, rendendolo utilizzabile senza fonti private. Conserva l'identità sorgente pubblica e adatta attraverso i mezzi reali del ricevente.
+
+## Dall’esperienza vissuta a una capacità
+
+Raccogli ciò che una persona ha notato nel lavoro, quando accade e che cosa le ha permesso di agire. Confrontalo con le fonti e le altre esperienze disponibili. Se emerge un criterio utile, prova a usarlo sul prossimo caso e restituiscilo a chi mantiene il metodo.

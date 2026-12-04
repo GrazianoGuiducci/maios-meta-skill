@@ -56,3 +56,7 @@ Conserva apprendimento narrativo, percettivo, tecnico e di progetto presso le ri
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Conserva ciò che ogni personaggio può sapere
+
+Per ogni scelta che muove la scena, individua ciò che il personaggio ha già appreso e quando lo apprende. Mantieni separato il sapere dello spettatore. Se cambia la scena, individua le azioni successive che dipendono da quella premessa.

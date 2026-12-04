@@ -54,3 +54,7 @@ A project can teach its own domain and a broader method through the same event. 
 This resource shares a method still being formed. Its first source exercises show situated connections between tasks and competences; they do not establish automatic activation, universal coordination or measured time reductions. These cases and the exploration are illustrative.
 
 You can use it without adopting a new system: continue through the guides and competences you already have. A different use may show where the connection helps and where it should change.
+
+## Test the first move
+
+Identify the concrete choice that changes after finding a source. Keep its reason where the project will use it. A brief orientation can point to deeper knowledge without delaying already settled work.

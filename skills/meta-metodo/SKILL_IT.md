@@ -2,7 +2,7 @@
 name: meta-metodo
 description: "Form a situated method for complex work. Use when intent, sources, possibilities, tools and priorities are mixed, an initial solution narrows the question, or a consequential discovery should change the method."
 metadata:
-  version: 0.3.3
+  version: 0.3.4
   language: it
 ---
 
@@ -73,3 +73,7 @@ La guida deve consentire al prossimo uso di partire dalla comprensione acquisita
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Leggi l’intento mentre il lavoro prende forma
+
+Prima di fissare un mezzo, collega ciò che la persona dice al lavoro in corso, alle decisioni già prese e alle conseguenze che osserva. Le fonti pertinenti possono cambiare la domanda e fare emergere un risultato che all’inizio non era descrivibile. Riformula il metodo solo quanto serve a rendere praticabile il prossimo movimento. Il metodo conserva il ragionamento che rende possibile il lavoro. Quando il gruppo capisce perché una scelta funziona, conserva quel sapere insieme a ciò che ha prodotto, in una forma che può rivedere attraverso l’uso.

@@ -56,3 +56,7 @@ Affina il metodo con scene successive, conservandone soggetti e condizioni diffe
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Rendi riconoscibile il personaggio attraverso variazioni
+
+Mantieni una relazione riconoscibile fra postura, gesto, scelta e situazione. Ciò che il personaggio impara può modificarne le azioni. Nei formati statici usa la sequenza di pose per rendere leggibile il passaggio.

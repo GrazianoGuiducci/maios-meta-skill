@@ -51,3 +51,7 @@ The assistant connects the capability, actual product and installed revision to 
 A researcher rehearses a short explanation with an assistant. They understand the research but want help selecting one relation they can express in their own words. The assistant supports an example and keeps deeper sources reachable, rather than requiring a catalogue of internal methods.
 
 During the illustrative meeting a participant asks which observation would distinguish two interpretations. The question changes what now needs explaining and may open a new inquiry with the research owner. The speaker can learn a better bridge; the participant can contribute a distinction; the assistant’s presenting method can learn why that question mattered. A successful rehearsal, the participant’s actual understanding and a completed new experiment remain separate observations. No result of a real meeting is claimed.
+
+## Read about a course and return to the choice
+
+Someone comparing two courses wants to understand the workshop. They open a card with a concrete example and can continue to the full guide. Closing the card or returning from the guide brings them back to the same decision, even after using the contents. The interface review includes keyboard and small-screen use.

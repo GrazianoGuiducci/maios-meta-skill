@@ -56,3 +56,7 @@ Return temporal meaning here and encoding, reproducibility or tool learning to t
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Edit the order in which knowledge forms
+
+Connect images, sounds and ellipses through what viewers can understand from their juxtaposition. Check when they can read the premise that makes the next action understandable.

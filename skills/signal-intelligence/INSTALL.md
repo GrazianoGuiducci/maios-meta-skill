@@ -1,6 +1,6 @@
 # Install Signal Intelligence in Codex
 
-This kit is version 0.3.2. Keep the whole `signal-intelligence` folder together.
+This kit is version 0.3.3. Keep the whole `signal-intelligence` folder together.
 
 1. Extract the downloaded ZIP.
 2. Copy `signal-intelligence` into your project's `.agents/skills/` directory. The entry is `.agents/skills/signal-intelligence/SKILL.md`. Preserve any existing folder rather than overwriting it.

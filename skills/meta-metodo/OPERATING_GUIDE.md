@@ -33,3 +33,7 @@ An educational contribution changes the questions; an accessibility contribution
 Meta_Metodo works on how the work is understood and organised: this is the meta relation. Its object can include the question, the composition of competences and the conditions that make action possible.
 
 The autological relation emerges when it examines its own organising: for example, it notices that the name of a tool selected all the sources and narrowed the project. It reforms that method as it continues. Autological does not mean autonomous execution: autonomy concerns the means, mandate and conditions of the effect.
+
+## When the question changes
+
+Keep the need that prompted the work. Record which source or consequence changed your understanding, which choice it affects and what can already be used. Keep that reasoning where the project can pick it up.

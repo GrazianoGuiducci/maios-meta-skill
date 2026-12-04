@@ -56,3 +56,7 @@ Keep narrative, perceptual, technical and project learning at their respective c
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Preserve what each character can know
+
+For each choice that moves the scene, identify what the character has learned and when. Keep the audience’s knowledge distinct. When a scene changes, check which later actions depend on that premise.

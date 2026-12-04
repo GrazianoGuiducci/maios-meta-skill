@@ -14,7 +14,8 @@
       "A team's knowledge suggests a service",
       "A sketch becomes a design conversation",
       "A paper changes the question without taking over the project",
-      "Two equal readings open a question about representation"
+      "Two equal readings open a question about representation",
+      "A cooperative makes order handover reusable"
     ],
     "method": [
       {
@@ -36,6 +37,10 @@
       {
         "title": "Prepare the following field and act",
         "body": "Consider what a present choice opens, preserves or removes for later work when that relation matters now. If the current result is sufficient, continue from it; apparent saturation of one frame does not establish the limit of future possibility. Prepare a concrete enabling relation within the selected mandate, or retain the unresolved relation and what could change it. A roadmap is revisable knowledge. A new repository, recurring task, handoff or external contact is formed only when the actual work and available controller make it useful and authorized."
+      },
+      {
+        "title": "Compose capabilities from observed work",
+        "body": "Follow a concrete event through activities, objects, people, decisions and consequences. Identify which capabilities can change that passage and what conditions they need to work together. An initial composition can reveal a new function worth trying."
       }
     ],
     "depth": {
@@ -80,6 +85,10 @@
       {
         "title": "Distinguish a phenomenon from the resolution of its observation",
         "body": "Apparently identical traces can arise from different states that a representation rounds, aggregates or cannot distinguish. Qualify which measurement and transformation produce the observation and whether missing detail could change the question. Reach data or domain knowledge where that difference matters rather than adding precision without reason. This can open another way of observing without extending a particular scientific result to every process or claiming an unobserved state known."
+      },
+      {
+        "title": "Keep learning where it can be reused",
+        "body": "Connect expected results, capabilities actually used and conditions that remain open. If a new case changes the method, return that difference to whoever maintains the capability."
       }
     ],
     "worked_examples": [
@@ -98,6 +107,10 @@
       {
         "title": "Two equal readings open a question about representation",
         "body": "An educational lab compares two sensors: both displays show 23.4 and the group assumes their readings coincide. Available source values are instead 23.41 and 23.44, rounded to one decimal. The method neither assumes faulty sensors nor calls the display useless: it understands which difference the work must distinguish. For an approximate range, the representation may suffice; for smaller differences, reach qualified measurements and their conditions. The domain owner distinguishes recorded value, resolution, uncertainty and phenomenon. The guide preserves which question makes precision pertinent. This illustrative case does not establish metrological quality, identical physical states or the validity of every recorded digit."
+      },
+      {
+        "title": "A cooperative makes order handover reusable",
+        "body": "A cooperative takes an incomplete order from reception to the stockroom. The group follows the request, identifies available sources and tries a handover card with a reference to stock and the responsible person’s decision. A different order helps distinguish reusable capabilities from customer-specific information."
       }
     ],
     "operating_intro": [
@@ -142,6 +155,10 @@
       {
         "title": "Operating knowledge",
         "body": "Read OPERATING_GUIDE.md and EXAMPLES.md as part of this method. They carry decision knowledge and worked cases. START_CHAT_EN.txt includes all three bodies for a chat without access to these files."
+      },
+      {
+        "title": "Compose capabilities from observed work",
+        "body": "Follow a concrete event through activities, objects, people, decisions and consequences. Identify which capabilities can change that passage and what conditions they need to work together. An initial composition can reveal a new function worth trying."
       }
     ]
   },
@@ -160,7 +177,8 @@
       "Il sapere del gruppo suggerisce un servizio",
       "Uno schizzo diventa una conversazione progettuale",
       "Un paper cambia la domanda senza assorbire il progetto",
-      "Due letture uguali aprono una domanda sulla rappresentazione"
+      "Due letture uguali aprono una domanda sulla rappresentazione",
+      "Una cooperativa rende riusabile il passaggio degli ordini"
     ],
     "method": [
       {
@@ -182,6 +200,10 @@
       {
         "title": "Preparare il campo successivo e agire",
         "body": "Considera ciò che la scelta presente apre, conserva o elimina per il seguito quando questa relazione conta ora. Se il risultato corrente è sufficiente, prosegui; la saturazione apparente di una cornice non stabilisce il limite delle possibilità future. Prepara una relazione abilitante concreta nel mandato selezionato, oppure conserva ciò che resta aperto e la condizione che può cambiarlo. Una roadmap è sapere rivedibile. Nuova repository, attività ricorrente, handoff o contatto esterno prendono forma quando lavoro, controller effettivo e autorità li rendono utili e possibili."
+      },
+      {
+        "title": "Componi le capacità a partire dal lavoro osservato",
+        "body": "Segui un evento concreto attraverso attività, oggetti, persone, decisioni e conseguenze. Individua quali capacità possono cambiare quel passaggio e quali condizioni servono per combinarle. Una prima composizione può far emergere una funzione nuova da provare."
       }
     ],
     "depth": {
@@ -226,6 +248,10 @@
       {
         "title": "Distinguere il fenomeno dalla risoluzione con cui lo osservi",
         "body": "Due tracce visivamente uguali possono derivare da stati differenti che la rappresentazione arrotonda, aggrega o non distingue. Qualifica quale misura e trasformazione producono l’osservazione, e se il dettaglio mancante può cambiare la domanda. Raggiungi dati o sapere di dominio quando quella differenza è pertinente; non aggiungere precisione senza ragione. La distinzione può aprire un altro modo di osservare, senza estendere un risultato scientifico particolare a ogni processo o dichiarare noto lo stato non osservato."
+      },
+      {
+        "title": "Conserva il sapere presso chi può riusarlo",
+        "body": "Tieni collegati risultati attesi, capacità effettivamente esercitate e condizioni ancora aperte. Se un nuovo caso cambia il metodo, restituisci quella differenza a chi mantiene la capacità."
       }
     ],
     "worked_examples": [
@@ -244,6 +270,10 @@
       {
         "title": "Due letture uguali aprono una domanda sulla rappresentazione",
         "body": "Un laboratorio didattico confronta due sensori: il display mostra 23,4 per entrambi e il gruppo pensa che le letture coincidano. La fonte disponibile conserva invece 23,41 e 23,44, arrotondati a un decimale. Il metodo non assume un difetto dei sensori e non considera inutile il display: comprende quale differenza il lavoro deve distinguere. Se si vuole mostrare soltanto un intervallo approssimativo, la rappresentazione può bastare; se il confronto riguarda scarti più piccoli, occorre raggiungere la misura qualificata e le sue condizioni. Il responsabile del dominio distingue valore registrato, risoluzione, incertezza e fenomeno. La guida conserva quale domanda rende pertinente la precisione. Il caso è illustrativo e non prova qualità metrologica, stati fisici identici o la validità di ogni cifra registrata."
+      },
+      {
+        "title": "Una cooperativa rende riusabile il passaggio degli ordini",
+        "body": "La cooperativa porta un ordine incompleto da reception a magazzino. Il gruppo segue la richiesta, individua le fonti disponibili e prova una scheda con il riferimento alle disponibilità e la decisione di chi conferma. Un ordine diverso aiuta a distinguere le capacità riusabili dalle informazioni specifiche di ciascun cliente."
       }
     ],
     "operating_intro": [
@@ -288,6 +318,10 @@
       {
         "title": "Sapere operativo",
         "body": "Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md come parte di questo metodo: conservano sapere decisionale e casi sviluppati. AVVIO_CHAT_IT.txt comprende tutti e tre i corpi per una chat senza accesso a questi file."
+      },
+      {
+        "title": "Componi le capacità a partire dal lavoro osservato",
+        "body": "Segui un evento concreto attraverso attività, oggetti, persone, decisioni e conseguenze. Individua quali capacità possono cambiare quel passaggio e quali condizioni servono per combinarle. Una prima composizione può far emergere una funzione nuova da provare."
       }
     ]
   }

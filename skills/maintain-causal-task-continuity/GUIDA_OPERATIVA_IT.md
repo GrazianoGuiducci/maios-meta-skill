@@ -31,3 +31,7 @@ Un riesame completa tre risorse e ne nomina tre per una selezione successiva. Co
 Il lavoro diretto è far continuare un progetto. La relazione meta diventa pertinente quando l’esperienza cambia come una competenza organizza la conoscenza necessaria al lavoro successivo.
 
 La relazione è autologica quando la continuità considera il proprio modo di conservare: se un riepilogo ha mantenuto il risultato ma perso la ragione di una scelta, il metodo può imparare a rendere raggiungibile quella ragione. Questo non equivale a memoria illimitata o autonomia esecutiva.
+
+## Prova la ripresa fuori dalla conversazione originale
+
+Affida alla nuova sessione il margine e le fonti accessibili. Chiedile la prima azione utile e quale nuova informazione la farebbe cambiare. Osserva se può eseguirla preservando le ragioni già acquisite. Se manca un passaggio, correggi l’ingresso, la fonte o il trasporto dove nasce il problema.

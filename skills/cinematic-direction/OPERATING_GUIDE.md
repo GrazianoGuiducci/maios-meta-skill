@@ -12,3 +12,7 @@ Describe the intended visible relation, then compose with actual geometry, camer
 ## The observed frame can change the directing method
 
 A perceptual discovery can refine how the next scene is approached, while technical camera learning remains with the production medium.
+
+## Compare two shots
+
+Show two framings of the same gesture and observe what each makes readable. Connect the result to the arrangement and timing of the scene.

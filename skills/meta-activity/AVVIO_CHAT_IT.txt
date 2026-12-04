@@ -1,4 +1,4 @@
-Applica questa competenza al lavoro descritto qui sotto. L'edizione pubblica 0.3.3 include metodo, sapere operativo ed esempi articolati. Aggiungi il tuo contesto dopo il sapere fornito. Usa strumenti esecutivi solo se questo host li fornisce.
+Applica questa competenza al lavoro descritto qui sotto. L'edizione pubblica 0.3.4 include metodo, sapere operativo ed esempi articolati. Aggiungi il tuo contesto dopo il sapere fornito. Usa strumenti esecutivi solo se questo host li fornisce.
 
 # Meta-Activity
 
@@ -355,6 +355,18 @@ Quando coinvolgere la persona: Una risultante utile, una scelta o una differenza
 **Una condizione cambiata:** Se un altro redattore modifica il job fra acquisizione e rilettura, conserva entrambe le osservazioni e riconcilia il controller corrente anziché ripristinare la prima copia sopra quel contributo. Se l'accesso all'archivio privato fallisce dopo la modifica del job, indica backup pendente con versione osservata e destinazione esatte. Un ricevente autorizzato può completare da una lettura fresca; non può dichiarare una cattura precedente mai avvenuta.
 
 **Continuazione:** Il bollettino seguente usa il metodo rivisto attraverso il job reale. Se il personale seleziona poi un recupero, confronta le istruzioni conservate con intento attuale e messaggi già consegnati prima di ripristinare. Un'attività deliberatamente in pausa resta tale finché non viene affidata l'azione corrispondente. Le copie rendono recuperabili le configurazioni osservate; non provano produzione o consegna di un bollettino. Il caso è illustrativo e si adatta ad altri domini e controller.
+
+## Fai cooperare attività già utili
+
+Collega attività distinte quando la risultante di una cambia il lavoro di un’altra. Concorda quale artefatto passa, in quale stato, chi può leggerlo e quale effetto può seguire. Usa il deposito e i mezzi disponibili. Se il passaggio non è pronto, l’attività ricevente può continuare il lavoro indipendente e riconoscere la parte ancora aperta.
+
+## Prova le consegne prima del ciclo ricorrente
+
+Esegui un passaggio con dati fittizi o autorizzati. Verifica che il ricevente legga il risultato giusto, riconosca la sua revisione e trattenga una proposta finché il titolare del lavoro la approva. Se cambi una configurazione ricorrente, conserva una copia recuperabile della sola configurazione selezionata e rileggi l’effetto.
+
+## Una biblioteca raccoglie segnalazioni e prepara il bollettino
+
+Un’attività raccoglie le variazioni di orario e marca quali sono confermate. La redazione del bollettino legge il deposito condiviso e prepara una bozza con le sole variazioni confermate. Se manca la conferma di un evento, conserva la domanda per il responsabile e completa il resto. La pubblicazione segue la decisione del responsabile.
 
 # Il tuo contesto
 

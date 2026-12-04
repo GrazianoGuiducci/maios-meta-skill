@@ -13,3 +13,7 @@ Alcuni clienti descrivono difficoltà mentre i dati tecnici non mostrano errori.
 ## 3. Trasforma un errore di esecuzione in conoscenza utile al metodo.
 
 Una procedura fallisce perché leggeva una rappresentazione superata. Il segnale insegna a distinguere reperimento e attualità della sorgente. La correzione raggiunge il metodo di lettura e il suo ingresso; il log dell’errore rimane prova dell’evento, non prova che la correzione sarà usata sempre.
+
+## Un bibliotecario nota domande ricorrenti
+
+Un bibliotecario osserva che i visitatori chiedono spesso come ritirare un libro prenotato. Il team confronta gli orari delle richieste con i cartelli e cambia le indicazioni vicino all’ingresso. Le domande osservate nella settimana seguente orientano il prossimo ritocco.

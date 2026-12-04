@@ -43,3 +43,7 @@ Se è selezionata una sostituzione, conserva stato uscente, effetti compiuti e l
 Un'attività di ricerca clienti può collegare ricerca di fonti, qualificazione, archivio durevole, contatto autorizzato, seguito delle risposte e notifiche utili. Il contesto determina quali funzioni comporre. Un archivio dei contatti richiede identità e storia degli effetti sufficienti a evitare invii duplicati; un'attività di ricerca può invece conservare domanda, copertura delle fonti e differenze utili. Un ciclo vuoto può concludersi silenziosamente quando non aggiunge contributi. Conserva il lavoro irrisolto e la condizione che lo renderebbe azionabile.
 
 Quando un esito cambia il metodo, aggiorna la competenza responsabile e le istruzioni realmente consumate al prossimo risveglio. Cambiare l'etichetta dello scheduler non cambia un metodo irraggiungibile. Conserva una capacità utile quando termina una campagna; ritira o riforma l'attività ricorrente quando il suo contributo si esaurisce e quel cambiamento è affidato. Metodo scritto, configurazione archiviata, esecuzione osservata e assimilazione successiva mantengono significati distinti.
+
+## Prova le consegne prima del ciclo ricorrente
+
+Esegui un passaggio con dati fittizi o autorizzati. Verifica che il ricevente legga il risultato giusto, riconosca la sua revisione e trattenga una proposta finché il titolare del lavoro la approva. Se cambi una configurazione ricorrente, conserva una copia recuperabile della sola configurazione selezionata e rileggi l’effetto.

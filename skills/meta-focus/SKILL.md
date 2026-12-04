@@ -2,7 +2,7 @@
 name: meta-focus
 description: "Forms a shared orientation for complex work by connecting its purpose, responsible people, knowledge, means and next useful contribution. When starting or resuming a project with scattered references, several specialisms, or people and AI working on shared material."
 metadata:
-  version: 0.1.2
+  version: 0.1.3
   language: en
 ---
 
@@ -74,3 +74,7 @@ Return reusable differences to the competence that must act differently. The edi
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Bring knowledge in as the task takes shape
+
+Bring in sources and competences that could change the first interpretation. If a contribution reveals another possibility, revisit how purpose, people, knowledge and means fit before assigning work. When a familiar project source is sufficient, use it directly.

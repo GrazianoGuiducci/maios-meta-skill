@@ -17,3 +17,7 @@ A procedure fails because it read a superseded representation. The signal teache
 ## Apply the method to your case
 
 Use [SKILL.md](SKILL.md) or [START_CHAT_EN.txt](START_CHAT_EN.txt) with the relevant sources and your actual context. Keep observations, interpretations and what remains open distinguishable. Preserve the useful reason and continuation in the project’s guide.
+
+## A librarian notices recurring questions
+
+Visitors often ask how to collect a reserved book. The team compares when the questions arise with the signs and changes the directions near the entrance. The questions observed in the following week guide the next adjustment.

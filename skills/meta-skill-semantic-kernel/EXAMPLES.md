@@ -25,3 +25,7 @@ The library brings a teacher’s objective, two permitted excerpts and a librari
 ## An archive changes the competence it was about to form
 
 An archive requests a competence that automatically sorts documents by author. A source reached during the work shows that several texts are collective contributions and assigning one author would erase a meaningful relationship. The generator does not merely add an authors field: new knowledge changes the capability’s object, which must now preserve contributions and provenance before choosing classification. It reuses available source and attribution methods and forms only missing operating knowledge. The archive guide keeps the case; the generator learns to notice when a requested criterion assumes an unsupported identity. Another archive can continue with its own valid criterion. The method does not require changing the question in every assignment.
+
+## A suggestion register becomes usable knowledge
+
+A cooperative wants to classify suggestions. Relating suggestions, decisions and checks reveals a more useful function: finding when a decision should be reconsidered. The group tries the method with two decisions under different conditions and connects the learning to its existing review guide.

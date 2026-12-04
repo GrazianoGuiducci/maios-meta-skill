@@ -73,3 +73,7 @@ Parti dalla comprensione effettiva del relatore e dallo scopo dell’incontro. A
 ## Una presentazione può migliorare il metodo che presenta
 
 Quando l’incontro mostra che il metodo ha ridotto il sistema a un solo artefatto, la correzione cambia comprensione sorgente e prossimo modo di spiegare.
+
+## Appunti che cambiano la presentazione
+
+Conserva una domanda precisa, il sapere che ha reso possibile rispondere e il punto rimasto aperto. Riconosci quale passaggio serve adesso.

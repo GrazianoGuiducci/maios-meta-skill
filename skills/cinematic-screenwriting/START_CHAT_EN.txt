@@ -88,5 +88,16 @@ A museum wants to tell how a researcher understands an old tool’s use. In this
 
 A screenplay places a machine failure near a worker’s departure, but the underlying report does not connect the events. The rough edit makes the worker appear responsible. Return to writing and the factual source, then change the scene relation, point of view or exposition. Smoother transitions would leave the false implication intact. The resulting correction improves how future documentary scenes preserve causal meaning.
 
+## Preserve what each character can know
+
+For each choice that moves the scene, identify what the character has learned and when. Keep the audience’s knowledge distinct. When a scene changes, check which later actions depend on that premise.
+
+## Ellipsis and the next action
+
+You can omit a step when the next choice remains understandable. Make the connection perceptible through a gesture, object or consequence.
+
+## A key makes the choice possible
+
+The audience has seen where the key is. The apprentice can look there after a clue in the scene. The storyboard shows when they obtain it.
 
 My assignment, sources, existing work, available means and requested result:

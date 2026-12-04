@@ -58,3 +58,7 @@ A public name, heading, description and first action should let an unfamiliar pe
 A meta relation can become visible when the system explains how a competence forms or changes and the person can guide that formation. Explanation does not become a second engine deciding domain truth.
 
 This competence has an autological relation when it applies its method to the understandability of its own work: a confusing explanation becomes material for improving how it explains. This is distinct from agent autonomy and access to internal reasoning.
+
+## Observe orientation and understanding
+
+Check that the controls work with the recipient’s means and that the person can resume the work. In a session with a participant, ask them to explain the choice and apply it in a nearby case. Working controls and understanding answer different questions.

@@ -20,3 +20,7 @@ An unexpected paper suggests a method relevant to ongoing research. The assistan
 ## Two equal readings open a question about representation
 
 An educational lab compares two sensors: both displays show 23.4 and the group assumes their readings coincide. Available source values are instead 23.41 and 23.44, rounded to one decimal. The method neither assumes faulty sensors nor calls the display useless: it understands which difference the work must distinguish. For an approximate range, the representation may suffice; for smaller differences, reach qualified measurements and their conditions. The domain owner distinguishes recorded value, resolution, uncertainty and phenomenon. The guide preserves which question makes precision pertinent. This illustrative case does not establish metrological quality, identical physical states or the validity of every recorded digit.
+
+## A cooperative makes order handover reusable
+
+A cooperative takes an incomplete order from reception to the stockroom. The group follows the request, identifies available sources and tries a handover card with a reference to stock and the responsible person’s decision. A different order helps distinguish reusable capabilities from customer-specific information.

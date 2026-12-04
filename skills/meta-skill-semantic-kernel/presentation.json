@@ -11,7 +11,8 @@
       "Comporre ricerca e scrittura",
       "Il generatore corregge l’apprendimento da un esempio",
       "Un progetto di biblioteca, contributi diversi",
-      "Un archivio cambia la capacità che stava per formare"
+      "Un archivio cambia la capacità che stava per formare",
+      "Il registro dei suggerimenti diventa conoscenza utilizzabile"
     ],
     "intro": [
       "Un buon lavoro può lasciare un risultato e anche un nuovo saper fare. Meta_Skill rende utilizzabile questa relazione: riconoscere capacità, comporle e formare ciò che permetterà al sistema di agire meglio nel contesto.",
@@ -33,6 +34,10 @@
       {
         "title": "Riconoscere e formare capacità mentre il lavoro prende forma",
         "body": "Un intento può cambiare sorgenti, domande e competenze pertinenti prima di un risultato finito. Riusa un metodo esistente quando porta già la relazione utile; approfondisci il sapere o ripara il suo ingresso dove serve. Una capacità che deve continuare può nascere anche da un successo, un insegnamento o una possibilità. Conserva le determinazioni utili e lascia che la risultante riformi il modo di generare capacità."
+      },
+      {
+        "title": "Organizza il sapere per far emergere funzioni",
+        "body": "Rendi raggiungibili le ragioni, le prove e le relazioni fra capacità, oltre ai loro nomi. Una possibilità può emergere da ciò che le fonti mettono in relazione prima che qualcuno sappia nominare una competenza mancante. Quando una funzione è già identificata e sufficiente, raggiungi direttamente il suo metodo."
       }
     ],
     "depth": {
@@ -104,6 +109,10 @@
       {
         "title": "Riconoscere e formare capacità mentre il lavoro prende forma",
         "body": "Un intento può cambiare sorgenti, domande e competenze pertinenti prima di un risultato finito. Riusa un metodo esistente quando porta già la relazione utile; approfondisci il sapere o ripara il suo ingresso dove serve. Una capacità che deve continuare può nascere anche da un successo, un insegnamento o una possibilità. Conserva le determinazioni utili e lascia che la risultante riformi il modo di generare capacità."
+      },
+      {
+        "title": "Organizza il sapere per far emergere funzioni",
+        "body": "Rendi raggiungibili le ragioni, le prove e le relazioni fra capacità, oltre ai loro nomi. Una possibilità può emergere da ciò che le fonti mettono in relazione prima che qualcuno sappia nominare una competenza mancante. Quando una funzione è già identificata e sufficiente, raggiungi direttamente il suo metodo."
       }
     ],
     "knowledge": [
@@ -138,6 +147,10 @@
       {
         "title": "Il sapere acquisito può cambiare il punto da cui formi una capacità",
         "body": "Non limitarti a inserire una nuova informazione nel compito inizialmente rappresentato. Comprendi se cambia l’oggetto riconoscibile, le relazioni, la pertinenza delle fonti, la domanda o il metodo. Un’osservazione aperta può produrre direttamente comprensione o una domanda prima non selezionata. Un incarico già determinato continua dal sapere pertinente, senza riaprirlo per abitudine. Incarnare questa relazione significa cambiare il metodo nativo della competenza, non aggiungere una domanda rituale, un controllo separato o l’attesa del richiamo umano."
+      },
+      {
+        "title": "Distingui la mappa dalla capacità esercitata",
+        "body": "Una mappa aiuta a trovare il sapere. Per verificare che abbia contribuito, osserva quale decisione o risultato ha cambiato nel compito. Se la capacità era già presente, migliora il collegamento che la rende utilizzabile. Se emerge un saper fare distinto, forma un metodo esercitabile e conserva le condizioni della prova."
       }
     ],
     "worked_examples": [
@@ -160,6 +173,10 @@
       {
         "title": "Un archivio cambia la capacità che stava per formare",
         "body": "Un archivio chiede una competenza che ordini automaticamente i documenti per autore. Una fonte raggiunta durante il lavoro mostra che diversi testi sono interventi collettivi e che attribuirli a una persona cancellerebbe una relazione significativa. Il generatore non si limita ad aggiungere un campo autori: il nuovo sapere cambia l’oggetto della capacità, che ora deve conservare contributi e provenienza prima di scegliere una classificazione. Riusa i metodi già disponibili su fonte e attribuzione e forma soltanto il sapere operativo ancora mancante. La guida dell’archivio conserva il caso; il generatore impara a riconoscere quando il criterio richiesto presuppone un’identità non sostenuta. Un altro archivio può continuare dal proprio criterio valido. Il metodo non impone di cambiare domanda a ogni incarico."
+      },
+      {
+        "title": "Il registro dei suggerimenti diventa conoscenza utilizzabile",
+        "body": "Una cooperativa cerca un modo per classificare i suggerimenti. Mettendo in relazione suggerimenti, decisioni e verifiche emerge una funzione più utile: ritrovare quando una decisione va riesaminata. Il gruppo prova il metodo su due decisioni con condizioni diverse e collega il sapere alla guida già usata durante le revisioni."
       }
     ],
     "reader_context": {
@@ -208,7 +225,8 @@
       "Compose research and writing around the same question",
       "Let the generator correct how it learns from an example",
       "One library project, several contributions",
-      "An archive changes the competence it was about to form"
+      "An archive changes the competence it was about to form",
+      "A suggestion register becomes usable knowledge"
     ],
     "intro": [
       "Useful work can leave both a result and new know-how. Meta_Skill makes that relation usable: recognizing capabilities, composing them and forming what lets a system act in its actual context.",
@@ -230,6 +248,10 @@
       {
         "title": "Recognize and form capability while the work takes shape",
         "body": "An intention can change which sources, questions and competences participate before any finished result exists. Reuse an existing method when it already carries the useful relation; deepen its knowledge or repair its entry where needed. A new continuing capability can also emerge from success, teaching or a possibility. Preserve useful determinations and let the next result reform how capabilities are formed."
+      },
+      {
+        "title": "Organise knowledge so new functions can emerge",
+        "body": "Make reasons, evidence and relationships between capabilities reachable alongside their names. What sources reveal together can uncover a possibility before anyone can name a missing competence. When a known function is sufficient, go directly to its method."
       }
     ],
     "depth": {
@@ -297,6 +319,10 @@
       {
         "title": "Recognize and form capability while the work takes shape",
         "body": "An intention can change which sources, questions and competences participate before any finished result exists. Reuse an existing method when it already carries the useful relation; deepen its knowledge or repair its entry where needed. A new continuing capability can also emerge from success, teaching or a possibility. Preserve useful determinations and let the next result reform how capabilities are formed."
+      },
+      {
+        "title": "Organise knowledge so new functions can emerge",
+        "body": "Make reasons, evidence and relationships between capabilities reachable alongside their names. What sources reveal together can uncover a possibility before anyone can name a missing competence. When a known function is sufficient, go directly to its method."
       }
     ],
     "knowledge": [
@@ -331,6 +357,10 @@
       {
         "title": "Acquired knowledge can change where competence formation begins",
         "body": "Do not only insert new information into the initially represented task. Understand whether it changes the recognizable object, relationships, source relevance, question or method. Open observation can directly produce understanding or a previously unselected question. A determined assignment continues through pertinent knowledge without habitual reopening. Incarnating this relation changes the competence’s native method rather than adding a ritual question, separate check or wait for a human reminder."
+      },
+      {
+        "title": "Distinguish a map from a capability in use",
+        "body": "A map helps people find knowledge. To check its contribution, observe which decision or result it changed. If the capability already existed, improve the connection that makes it usable. If a distinct way of working emerges, form a usable method and record the conditions under which it was exercised."
       }
     ],
     "worked_examples": [
@@ -353,6 +383,10 @@
       {
         "title": "An archive changes the competence it was about to form",
         "body": "An archive requests a competence that automatically sorts documents by author. A source reached during the work shows that several texts are collective contributions and assigning one author would erase a meaningful relationship. The generator does not merely add an authors field: new knowledge changes the capability’s object, which must now preserve contributions and provenance before choosing classification. It reuses available source and attribution methods and forms only missing operating knowledge. The archive guide keeps the case; the generator learns to notice when a requested criterion assumes an unsupported identity. Another archive can continue with its own valid criterion. The method does not require changing the question in every assignment."
+      },
+      {
+        "title": "A suggestion register becomes usable knowledge",
+        "body": "A cooperative wants to classify suggestions. Relating suggestions, decisions and checks reveals a more useful function: finding when a decision should be reconsidered. The group tries the method with two decisions under different conditions and connects the learning to its existing review guide."
       }
     ],
     "reader_context": {

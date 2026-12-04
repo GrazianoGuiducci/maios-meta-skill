@@ -15,3 +15,7 @@ A museum wants to tell how a researcher understands an old tool’s use. In this
 ## Montage reveals an unintended accusation
 
 A screenplay places a machine failure near a worker’s departure, but the underlying report does not connect the events. The rough edit makes the worker appear responsible. Return to writing and the factual source, then change the scene relation, point of view or exposition. Smoother transitions would leave the false implication intact. The resulting correction improves how future documentary scenes preserve causal meaning.
+
+## A key makes the choice possible
+
+The audience has seen where the key is. The apprentice can look there after a clue in the scene. The storyboard shows when they obtain it.

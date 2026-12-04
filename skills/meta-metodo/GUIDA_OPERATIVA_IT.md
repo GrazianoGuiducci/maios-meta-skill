@@ -33,3 +33,7 @@ Un contributo educativo cambia le domande; un contributo di accessibilità cambi
 Meta_Metodo opera sul modo in cui il lavoro viene compreso e organizzato: questa è la relazione meta. Il suo oggetto può includere domanda, composizione delle competenze e condizioni che rendono possibile l’azione.
 
 La relazione autologica emerge quando esamina il proprio organizzare: si accorge, per esempio, che il nome di uno strumento ha selezionato tutte le fonti e ristretto il progetto. Riforma quel metodo mentre continua. Autologica non significa esecuzione autonoma: l’autonomia riguarda mezzi, mandato e condizioni dell’effetto.
+
+## Quando cambia l’oggetto della domanda
+
+Conserva l’esigenza che ha dato origine al lavoro. Annota quale fonte o conseguenza ha fatto capire qualcosa di nuovo, quale scelta cambia e che cosa è già utilizzabile. Lascia il ragionamento nel luogo in cui il progetto potrà riprenderlo.

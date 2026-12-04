@@ -58,3 +58,7 @@ Nome pubblico, titolo, descrizione e prima azione devono permettere a una person
 Il livello meta può diventare visibile quando il sistema spiega come una competenza si forma o cambia e la persona può orientare quella formazione. La spiegazione non diventa un secondo motore che decide la verità del dominio.
 
 Questa competenza ha una relazione autologica quando applica il proprio metodo alla comprensibilità del proprio lavoro: una spiegazione che confonde diventa materiale per correggere il modo di spiegare. È distinto dall'autonomia dell'agente e dall'accesso al ragionamento interno.
+
+## Osserva orientamento e comprensione
+
+Verifica che i controlli funzionino con i mezzi del destinatario e che la persona possa riprendere il lavoro. In una prova con una persona, chiedile di spiegare la scelta e di applicarla a un caso vicino. La riuscita dei controlli e la comprensione rispondono a domande diverse.

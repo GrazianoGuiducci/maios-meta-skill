@@ -1,7 +1,7 @@
 {
   "id": "scrivere-storie-per-il-cinema",
   "name": "Cinematic Screenwriting",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "state": "public_edition",
   "instruction_language": "en",
   "review_id": "38",
@@ -35,7 +35,7 @@
   "starter": "skills/cinematic-screenwriting/START_CHAT_EN.txt",
   "examples": "skills/cinematic-screenwriting/EXAMPLES.md",
   "presentation": "skills/cinematic-screenwriting/presentation.json",
-  "package": "dist/cinematic-screenwriting-0.1.2.zip",
+  "package": "dist/cinematic-screenwriting-0.1.3.zip",
   "en": {
     "title": "Write situations, actions and dialogue for a film",
     "subtitle": "Actions, choices and consequences form a story that can be seen and heard.",
@@ -46,7 +46,8 @@
     "examples": [
       "A robot notices something before it moves",
       "A discovery shapes a film for a museum",
-      "Montage reveals an unintended accusation"
+      "Montage reveals an unintended accusation",
+      "A key makes the choice possible"
     ],
     "route": "/resources/scrivere-storie-per-il-cinema/",
     "description": "From idea to scene: form what happens, the point of view and the change the viewer understands."
@@ -61,7 +62,8 @@
     "examples": [
       "Un robot si accorge di qualcosa prima di muoversi",
       "Una scoperta dà forma a un film per un museo",
-      "Il montaggio rivela un’accusa involontaria"
+      "Il montaggio rivela un’accusa involontaria",
+      "Una chiave rende possibile la scelta"
     ],
     "route": "/risorse/scrivere-storie-per-il-cinema/",
     "description": "Dall’idea alla scena: forma ciò che accade, il punto di vista e il cambiamento che lo spettatore comprende."

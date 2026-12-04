@@ -15,3 +15,7 @@ Un museo vuole raccontare come una ricercatrice comprende l’uso di un vecchio 
 ## Il montaggio rivela un’accusa involontaria
 
 La sceneggiatura avvicina un guasto all’uscita di un operaio, ma il rapporto non collega gli eventi. Il primo montaggio fa apparire l’operaio responsabile. Torna alla scrittura e alla fonte, poi cambia rapporto fra scene, punto di vista o esposizione. Transizioni più fluide lascerebbero intatta l’implicazione falsa. La correzione migliora il modo di conservare causalità nei documentari successivi.
+
+## Una chiave rende possibile la scelta
+
+Lo spettatore ha visto dove si trova la chiave. L’apprendista può cercarla lì dopo un indizio in scena. Lo storyboard rende visibile il momento in cui lo apprende.

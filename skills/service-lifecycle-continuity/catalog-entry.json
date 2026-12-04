@@ -1,0 +1,68 @@
+{
+  "id": "continuita-dei-servizi",
+  "name": "Service Lifecycle Continuity",
+  "version": "0.1.0",
+  "state": "public_edition",
+  "instruction_language": "en",
+  "review_id": "50",
+  "native_entry": "service-lifecycle-continuity",
+  "skill_name": "service-lifecycle-continuity",
+  "default_language": "en",
+  "license": "Apache-2.0",
+  "languages": {
+    "en": {
+      "skill": "skills/service-lifecycle-continuity/SKILL.md",
+      "guide": "skills/service-lifecycle-continuity/README.md",
+      "starter": "skills/service-lifecycle-continuity/START_CHAT_EN.txt",
+      "examples": "skills/service-lifecycle-continuity/EXAMPLES.md",
+      "operating_guide": "skills/service-lifecycle-continuity/OPERATING_GUIDE.md",
+      "installation": "skills/service-lifecycle-continuity/INSTALL.md",
+      "runtime_sources": []
+    },
+    "it": {
+      "skill": "skills/service-lifecycle-continuity/SKILL_IT.md",
+      "guide": "skills/service-lifecycle-continuity/README_IT.md",
+      "starter": "skills/service-lifecycle-continuity/AVVIO_CHAT_IT.txt",
+      "examples": "skills/service-lifecycle-continuity/ESEMPI_IT.md",
+      "operating_guide": "skills/service-lifecycle-continuity/GUIDA_OPERATIVA_IT.md",
+      "installation": "skills/service-lifecycle-continuity/INSTALL_IT.md",
+      "runtime_sources": []
+    }
+  },
+  "skill": "skills/service-lifecycle-continuity/SKILL.md",
+  "guide": "skills/service-lifecycle-continuity/README.md",
+  "starter": "skills/service-lifecycle-continuity/START_CHAT_EN.txt",
+  "examples": "skills/service-lifecycle-continuity/EXAMPLES.md",
+  "presentation": "skills/service-lifecycle-continuity/presentation.json",
+  "package": "dist/service-lifecycle-continuity-0.1.0.zip",
+  "it": {
+    "title": "Mantenere la continuità quando cambia un servizio",
+    "subtitle": "Collega scadenze, dipendenze e verifiche prima di rinnovare, sostituire o dismettere.",
+    "kind": "Competenza operativa",
+    "domain": "Continuità dei servizi",
+    "does": "Aiuta a riconoscere che cosa dipende da un servizio e quale prova permette di scegliere una transizione o mantenere il servizio attuale.",
+    "when": "Quando un servizio si avvicina al rinnovo, viene trasferito o deve lasciare posto a un’alternativa.",
+    "examples": [
+      "Una biblioteca cambia sistema di prenotazione",
+      "Il registro presenze è pronto prima della formazione"
+    ],
+    "route": "/risorse/continuita-dei-servizi/",
+    "description": "Aiuta a riconoscere che cosa dipende da un servizio e quale prova permette di scegliere una transizione o mantenere il servizio attuale.",
+    "status": "Edizione pubblica · 0.1.0"
+  },
+  "en": {
+    "title": "Keep work running when a service changes",
+    "subtitle": "Connect deadlines, dependencies and checks before renewing, replacing or retiring a service.",
+    "kind": "Operating competence",
+    "domain": "Service continuity",
+    "does": "Helps identify what relies on a service and what evidence supports switching or keeping the current service.",
+    "when": "When a service approaches renewal, is being transferred or needs to give way to an alternative.",
+    "examples": [
+      "A library changes its booking system",
+      "The attendance log is ready before training"
+    ],
+    "route": "/resources/continuita-dei-servizi/",
+    "description": "Helps identify what relies on a service and what evidence supports switching or keeping the current service.",
+    "status": "Public edition · 0.1.0"
+  }
+}

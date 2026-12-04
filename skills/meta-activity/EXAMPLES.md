@@ -196,3 +196,7 @@
 ## Adapt the method
 
 Use [SKILL.md](SKILL.md) or [START_CHAT_EN.txt](START_CHAT_EN.txt) with your actual context. Keep the source, intended contribution, decision reasons and available means connected. Preserve useful learning in the guide the project actually uses; a later different case can show whether the correction participates.
+
+## A library gathers notices and prepares its bulletin
+
+One activity records schedule changes and marks which ones are confirmed. The bulletin editor reads the shared record and drafts the confirmed changes. If an event lacks confirmation, it keeps a question for the responsible person and completes the rest. Publication follows that person’s decision.

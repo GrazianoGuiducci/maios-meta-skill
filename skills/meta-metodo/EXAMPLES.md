@@ -26,3 +26,7 @@ One study measures time to finish a task; another measures time to learn the too
 ## A library prepares, continues and shares a workshop method
 
 A library wants reading workshops it can adapt to different groups. It brings a teacher’s intent, permitted excerpts and annotated plans. Meta_Metodo lets educational knowledge and accessible participation reshape the initial request for a worksheet. The agreed session length stays. The current guide preserves why comparing two interpretations helps and when a different question is useful. Continuity carries those reasons through a change of facilitator; a public resource may later transfer the method without participant records. These contributions enter where useful, through actual means, and do not prescribe a sequence or provider.
+
+## From a portal request to an accessible service
+
+A cultural centre asks for a registration portal. Enquiries reveal that the main difficulty is finding out what to bring and which dates apply to each course. The team keeps the goal of improving access, clarifies dates and instructions in the channels people already use, and tries the changes with the next course. It revisits the portal decision if the new process leaves a concrete need.

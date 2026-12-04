@@ -25,3 +25,7 @@ La biblioteca porta un obiettivo dell’insegnante, due brani utilizzabili e un 
 ## Un archivio cambia la capacità che stava per formare
 
 Un archivio chiede una competenza che ordini automaticamente i documenti per autore. Una fonte raggiunta durante il lavoro mostra che diversi testi sono interventi collettivi e che attribuirli a una persona cancellerebbe una relazione significativa. Il generatore non si limita ad aggiungere un campo autori: il nuovo sapere cambia l’oggetto della capacità, che ora deve conservare contributi e provenienza prima di scegliere una classificazione. Riusa i metodi già disponibili su fonte e attribuzione e forma soltanto il sapere operativo ancora mancante. La guida dell’archivio conserva il caso; il generatore impara a riconoscere quando il criterio richiesto presuppone un’identità non sostenuta. Un altro archivio può continuare dal proprio criterio valido. Il metodo non impone di cambiare domanda a ogni incarico.
+
+## Il registro dei suggerimenti diventa conoscenza utilizzabile
+
+Una cooperativa cerca un modo per classificare i suggerimenti. Mettendo in relazione suggerimenti, decisioni e verifiche emerge una funzione più utile: ritrovare quando una decisione va riesaminata. Il gruppo prova il metodo su due decisioni con condizioni diverse e collega il sapere alla guida già usata durante le revisioni.

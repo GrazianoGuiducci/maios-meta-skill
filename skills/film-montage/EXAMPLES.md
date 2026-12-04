@@ -15,3 +15,7 @@ A report contains a worker leaving a room and a machine stopping later, with no 
 ## Sound opens the next space
 
 A quiet workshop shot is followed by an outdoor scene. Introducing the outdoor sound before the cut can make the next space anticipated; carrying workshop sound over the new image can preserve a different continuity. Try the relation with actual sound or a clearly provisional cue and observe what the viewer can infer. If silence carries the intended transition better, retain it. A sound bridge is a useful possibility rather than a required track.
+
+## A detail changes how we read a gesture
+
+A technician shuts down a machine. A shot of a maintenance notice before the action makes the reason clear. After the action, the shot answers a question the action raised.

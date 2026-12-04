@@ -56,3 +56,7 @@ Use later scenes to refine the method while preserving their different subjects 
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Keep the character recognisable through variation
+
+Maintain a recognisable relationship between posture, gesture, choice and situation. Let what the character learns change later actions. In a static format, use a sequence of poses to make that transition readable.

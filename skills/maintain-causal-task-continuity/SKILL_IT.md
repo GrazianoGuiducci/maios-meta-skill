@@ -2,7 +2,7 @@
 name: maintain-causal-task-continuity
 description: "Preserve intent, decision reasons, operating knowledge and the current continuation of work. Use across sessions, context reduction, interruptions, collaborator handoffs or project reentry."
 metadata:
-  version: 0.3.3
+  version: 0.3.4
   language: it
 ---
 
@@ -68,3 +68,7 @@ Una guida scritta rende il sapere disponibile. Un successivo lavoro diverso può
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Prepara il passaggio a una sessione nuova
+
+Dal punto in cui il lavoro è arrivato, rendi raggiungibili intento, decisioni valide, prossima scelta e unità operative complete che la cambiano. Percorri l’ingresso con i soli mezzi di chi riceverà il lavoro. Una guida sintetica orienta verso le fonti e il metodo che danno senso alle decisioni. Usa la cronologia per recuperare una relazione mancante.

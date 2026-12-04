@@ -29,3 +29,7 @@ A group studies historical laboratory notebooks. Its project guide identifies th
 A comparison reveals that coloured marks distinguish planned trials from recorded observations. Text extraction retained the words but lost that distinction. The domain owner preserves what the marks mean in this archive. The source-reading competence receives a reusable conditional lesson: where meaning depends on a visual mark, reach the image and legend before treating extracted text as the whole source. If that knowledge was already present but bypassed, the correction belongs to the entry that failed to reach it.
 
 The project continues from its corrected catalogue and guide. A different project can receive the improved source-reading method through its own entry, without inheriting these notebooks or their notation. Meta-Focus keeps the relationship between project, shared competence and learning destination reachable. This is an illustrative case of reciprocal support; it does not report automatic propagation, a deployed research service or future assimilation.
+
+## A technical source changes the exhibition assignment
+
+An exhibition asks for shorter panels. The floor plan shows that people pass quickly by the main panel and can pause in a side alcove. The curator and technician assign two jobs with different purposes: help visitors orient at the entrance and make the deeper story readable in the alcove.

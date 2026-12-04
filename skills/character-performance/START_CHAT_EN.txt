@@ -88,5 +88,16 @@ A film shows a heavy block settling onto a surface. The subject needs mass, bala
 
 Only one image of a character is available. A reconstructed blink distorts the face, while a subtle head turn and pause preserve its recognizable features. Observe both results and keep the performance that carries the intended reaction. If the story truly needs the expression, obtain coherent additional assets or build the missing geometry. The decision follows the scene rather than assuming that a bitmap contains a complete face rig.
 
+## Keep the character recognisable through variation
+
+Maintain a recognisable relationship between posture, gesture, choice and situation. Let what the character learns change later actions. In a static format, use a sequence of poses to make that transition readable.
+
+## Try a variation on the same intention
+
+Compare two situations in which the character wants the same thing and knows something different. Check that the gesture fits their character and makes the new circumstance visible.
+
+## Three panels for a caretaker
+
+A caretaker checks a window in the first two panels. In the third they notice that it was opened from inside. The rhythm of their gestures keeps them recognisable, while the hand pausing on the sill shows what they understood.
 
 My assignment, sources, existing work, available means and requested result:

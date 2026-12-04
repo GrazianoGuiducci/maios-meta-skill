@@ -218,5 +218,16 @@ A cooperative introduces a service that compares archive records. Its spokespers
 
 A participant asks how the service distinguishes an approved correction from a suggestion. The spokesperson keeps direction while the assistant reaches the relevant source and observation, if those means are available. The question can reveal a missing capability, rather than requiring an invented answer. The project owner then understands the changed object; the presenting competence learns a useful bridge. A spoken explanation, a listener’s understanding and an installed service retain separate states. No public performance or client result is claimed.
 
+## Continue from what the audience already understands
+
+Before preparing a follow-up, recover what the audience understood, which questions they asked and which conversation is genuinely open. Shape the next explanation around that relationship and keep sources reachable.
+
+## Meeting notes that change the presentation
+
+Keep a precise question, the knowledge that made an answer possible and what remains open. Identify the useful next step when the audience returns.
+
+## A second meeting changes the focus
+
+At a first meeting on a maintenance service, the group already understands the overview and wants to know who can update the data. The follow-up starts with a concrete update and the roles involved. The overview remains available.
 
 My assignment, sources, existing work, available means and requested result:

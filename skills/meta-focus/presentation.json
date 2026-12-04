@@ -38,6 +38,10 @@
       {
         "title": "Let the project participate in the wider competence field from its entry",
         "body": "The project’s own entry connects its domain knowledge with the shared competences pertinent to this work. Their contribution can change the first act; project learning can in turn improve those methods. Use the entry and means already available."
+      },
+      {
+        "title": "Bring knowledge in as the task takes shape",
+        "body": "Bring in sources and competences that could change the first interpretation. If a contribution reveals another possibility, revisit how purpose, people, knowledge and means fit before assigning work. When a familiar project source is sufficient, use it directly."
       }
     ],
     "operating_method": [
@@ -72,6 +76,10 @@
       {
         "title": "Let the project participate in the wider competence field from its entry",
         "body": "Begin from the project’s own purpose, current guide and domain knowledge, with the shared competences that can change its first question or action. Their knowledge supports the work as it forms; a later correction is not their only occasion to participate. Use an existing competent entry directly. Restore a missing route when knowledge is already available, or deepen the responsible competence when know-how is missing. Let project experience return reusable differences to their actual owners, and make the evolved knowledge reachable to the project through its real receiving entry."
+      },
+      {
+        "title": "Bring knowledge in as the task takes shape",
+        "body": "Bring in sources and competences that could change the first interpretation. If a contribution reveals another possibility, revisit how purpose, people, knowledge and means fit before assigning work. When a familiar project source is sufficient, use it directly."
       }
     ],
     "knowledge": [
@@ -114,6 +122,10 @@
       {
         "title": "Reciprocity preserves different learning owners",
         "body": "A project can teach its own domain and a broader method through the same event. Keep the local source meaning and result with the project; send the reusable condition, changed choice and reason to the competence whose future work should differ. Updated shared knowledge returns through the project’s actual entry and tools. A source update, transfer, installation and later use are distinct observations. When another owner controls the write, return an attributed delta for that owner to integrate. Reciprocity does not synchronize every kernel automatically or make a domain fact a universal rule."
+      },
+      {
+        "title": "Test the first move",
+        "body": "Identify the concrete choice that changes after finding a source. Keep its reason where the project will use it. A brief orientation can point to deeper knowledge without delaying already settled work."
       }
     ],
     "worked_examples": [
@@ -136,6 +148,10 @@
       {
         "title": "A research archive teaches the methods that support it",
         "body": "A group studies historical laboratory notebooks. Its project guide identifies the research question, permitted scans and the meaning of the author’s annotations. The receiving environment already supplies methods for source comparison, visual reading and continuity. At the next assignment, the project entry connects those competences with the domain guide before an assistant turns extracted text into a catalogue. It does not load every available skill or replace the research owner.\n\nA comparison reveals that coloured marks distinguish planned trials from recorded observations. Text extraction retained the words but lost that distinction. The domain owner preserves what the marks mean in this archive. The source-reading competence receives a reusable conditional lesson: where meaning depends on a visual mark, reach the image and legend before treating extracted text as the whole source. If that knowledge was already present but bypassed, the correction belongs to the entry that failed to reach it.\n\nThe project continues from its corrected catalogue and guide. A different project can receive the improved source-reading method through its own entry, without inheriting these notebooks or their notation. Meta-Focus keeps the relationship between project, shared competence and learning destination reachable. This is an illustrative case of reciprocal support; it does not report automatic propagation, a deployed research service or future assimilation."
+      },
+      {
+        "title": "A technical source changes the exhibition assignment",
+        "body": "An exhibition asks for shorter panels. The floor plan shows that people pass quickly by the main panel and can pause in a side alcove. The curator and technician assign two jobs with different purposes: help visitors orient at the entrance and make the deeper story readable in the alcove."
       }
     ],
     "depth": {
@@ -169,7 +185,8 @@
       "Two assistants change different contributions to one manual",
       "Resume an experiment when the available instrument changes",
       "Shared knowledge changes both the project and its common method",
-      "A research archive teaches the methods that support it"
+      "A research archive teaches the methods that support it",
+      "A technical source changes the exhibition assignment"
     ],
     "status": {
       "label": "Method in formation",
@@ -215,6 +232,10 @@
       {
         "title": "Far partecipare il progetto al campo competente fin dal suo ingresso",
         "body": "L’ingresso del progetto collega il sapere di dominio alle competenze condivise pertinenti al lavoro. Il loro contributo può cambiare il primo atto; l’apprendimento del progetto può migliorare quei metodi. Usa gli ingressi e i mezzi già disponibili."
+      },
+      {
+        "title": "Collega il sapere già mentre si forma il compito",
+        "body": "Fai partecipare le fonti e le competenze capaci di cambiare la prima interpretazione. Se un contributo porta alla luce un’altra possibilità, rivedi il legame fra scopo, persone, conoscenza e mezzi prima di assegnare il lavoro. Quando basta una fonte già nota al progetto, usala direttamente."
       }
     ],
     "operating_method": [
@@ -249,6 +270,10 @@
       {
         "title": "Far partecipare il progetto al campo competente fin dal suo ingresso",
         "body": "Parti da scopo, guida corrente e sapere di dominio del progetto, insieme alle competenze condivise che possono cambiare la prima domanda o azione. Il loro sapere sostiene il lavoro mentre si forma; una correzione successiva non è l’unica occasione di partecipazione. Usa direttamente un ingresso già competente. Ripristina il richiamo se il sapere è disponibile, oppure approfondisci la competenza responsabile se manca il saper fare. L’esperienza del progetto restituisce le differenze riusabili ai loro owner, e il sapere evoluto torna raggiungibile attraverso l’ingresso effettivo del ricevente."
+      },
+      {
+        "title": "Collega il sapere già mentre si forma il compito",
+        "body": "Fai partecipare le fonti e le competenze capaci di cambiare la prima interpretazione. Se un contributo porta alla luce un’altra possibilità, rivedi il legame fra scopo, persone, conoscenza e mezzi prima di assegnare il lavoro. Quando basta una fonte già nota al progetto, usala direttamente."
       }
     ],
     "knowledge": [
@@ -291,6 +316,10 @@
       {
         "title": "La reciprocità conserva i diversi owner dell’apprendimento",
         "body": "Uno stesso evento può insegnare al dominio del progetto e a un metodo più generale. Conserva il significato della fonte locale e il risultato presso il progetto; restituisci condizione riusabile, scelta cambiata e ragione alla competenza che dovrà lavorare diversamente. Il sapere condiviso aggiornato torna attraverso l’ingresso e gli strumenti effettivi del progetto. Modifica sorgente, trasferimento, installazione e uso successivo sono osservazioni distinte. Quando la scrittura appartiene a un altro owner, restituiscigli un delta attribuito da integrare. La reciprocità non sincronizza automaticamente ogni kernel e non rende universale un fatto di dominio."
+      },
+      {
+        "title": "Metti alla prova il primo gesto",
+        "body": "Controlla quale scelta concreta cambia grazie a una fonte appena incontrata. Conserva la ragione nel punto del progetto che la userà. Un orientamento breve può rendere raggiungibile il dettaglio senza ritardare la parte del lavoro già determinata."
       }
     ],
     "worked_examples": [
@@ -313,6 +342,10 @@
       {
         "title": "Un archivio di ricerca fa evolvere i metodi che lo sostengono",
         "body": "Un gruppo studia quaderni storici di laboratorio. La guida del progetto identifica domanda di ricerca, scansioni utilizzabili e significato delle annotazioni dell’autore. L’ambiente ricevente offre già metodi di confronto delle fonti, lettura visiva e continuità. Al nuovo incarico, l’ingresso del progetto collega queste competenze alla guida di dominio prima che un assistente trasformi il testo estratto in catalogo. Non carica tutte le skill disponibili e non sostituisce il responsabile della ricerca.\n\nIl confronto mostra che segni colorati distinguono prove progettate e osservazioni registrate. L’estrazione ha conservato le parole ma perso questa differenza. L’owner di dominio conserva il significato dei segni in questo archivio. La competenza che legge le fonti riceve una lezione condizionale riusabile: quando il significato dipende da un segno visivo, raggiungere immagine e legenda prima di trattare il testo estratto come l’intera fonte. Se quel sapere esisteva già ma non era stato raggiunto, la correzione appartiene all’ingresso che lo aveva scavalcato.\n\nIl progetto prosegue dal catalogo e dalla guida corretti. Un progetto diverso può ricevere il metodo di lettura evoluto dal proprio ingresso, senza ereditare questi quaderni o la loro notazione. Meta-Focus mantiene raggiungibile il rapporto fra progetto, competenza condivisa e destinazione dell’apprendimento. Il caso di sostegno reciproco è illustrativo: non documenta propagazione automatica, un servizio di ricerca installato o assimilazione futura."
+      },
+      {
+        "title": "La fonte tecnica cambia il compito della mostra",
+        "body": "Una mostra chiede di ridurre il testo dei pannelli. La pianta della sala rende visibile che il pannello principale è in un passaggio veloce, mentre la nicchia laterale permette una sosta. Curatrice e tecnico assegnano due lavori con scopi diversi: orientare all’ingresso e rendere leggibile il racconto più in profondità."
       }
     ],
     "depth": {
@@ -346,7 +379,8 @@
       "Due assistenti modificano contributi diversi allo stesso manuale",
       "Riprendere un esperimento quando cambia lo strumento disponibile",
       "Un principio condiviso cambia il progetto e il metodo comune",
-      "Un archivio di ricerca fa evolvere i metodi che lo sostengono"
+      "Un archivio di ricerca fa evolvere i metodi che lo sostengono",
+      "La fonte tecnica cambia il compito della mostra"
     ],
     "status": {
       "label": "Metodo in formazione",

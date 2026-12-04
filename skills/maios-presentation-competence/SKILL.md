@@ -2,7 +2,7 @@
 name: maios-presentation-competence
 description: "Forms explanations and maps connecting identity, documented capabilities and the receiver’s actual question, improving the presenting method through work. When a complex system must become understandable in a conversation, page, presentation or map while its knowledge and capabilities continue to evolve."
 metadata:
-  version: 0.1.6
+  version: 0.1.7
   language: en
 ---
 
@@ -105,3 +105,7 @@ A new question may change the concept, visual form or medium; update only the de
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Continue from what the audience already understands
+
+Before preparing a follow-up, recover what the audience understood, which questions they asked and which conversation is genuinely open. Shape the next explanation around that relationship and keep sources reachable.

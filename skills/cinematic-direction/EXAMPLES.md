@@ -15,3 +15,7 @@ A proposed camera passes behind an object supplied only as a flat image. A rough
 ## Stillness becomes the directing choice
 
 A scene asks the viewer to notice that an empty chair remains after a conversation. Adding an orbit would shift attention to camera technique. Hold the frame and let the duration reveal absence. Montage tests when the scene should end, while writing preserves what that absence means in the story. The same apparatus could move in another scene; the learned relation concerns attention and consequence, not a fixed visual style.
+
+## A glance towards an empty chair
+
+A person stops speaking and looks at the chair beside them. Direction holds both the glance and chair long enough to make their relationship visible, then gives the other person space to respond.

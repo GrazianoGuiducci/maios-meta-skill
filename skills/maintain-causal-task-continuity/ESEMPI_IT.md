@@ -26,3 +26,7 @@ Il prezzo assume una sede di consegna fissa; una sede variabile resta un’alter
 ## Una biblioteca prepara, continua e condivide un metodo di laboratorio
 
 La biblioteca cambia conduttore mentre prepara un laboratorio accessibile. L’ingresso corrente raggiunge perché confrontare due interpretazioni, quali brani sono utilizzabili e come la partecipazione plurilingue può cambiare la domanda successiva. La guida nomina il contributo di accessibilità ancora necessario e conserva l’idea futura di un kit pubblico come non selezionata. Il nuovo conduttore legge ragioni e materiali correnti e adatta l’incontro senza ricostruire tutto dall’ultima voce d’agenda. Un successivo passaggio pubblico riceve il metodo riusabile; le note private dei partecipanti restano alla biblioteca. È una continuazione illustrativa, distinta dall’assimilazione in un altro assistente.
+
+## Un nuovo assistente riprende la revisione di una guida
+
+Un gruppo ha già accettato struttura e tono di una guida. Restano da verificare divulgazione e accessibilità. Il passaggio collega la guida corrente, il metodo di verifica e la ragione delle due scelte già chiuse. Chi riceve può esaminare una pagina campione senza riaprire la struttura. Se i link alle fonti richiedono un account assente, ottiene il materiale autorizzato prima di attestare la verifica.

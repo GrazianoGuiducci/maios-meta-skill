@@ -58,3 +58,7 @@ Il lavoro su un oggetto e la formazione della competenza che lo svolge hanno ogg
 Il generatore diventa autologico quando il proprio modo di conoscere e formare entra nello stesso lavoro. Se un esempio è stato copiato senza comprenderne le condizioni, l’esperienza può correggere sia la competenza prodotta sia il metodo di formazione.
 
 Il ritorno autopoietico conserva quel cambiamento nella forma che renderà possibile il prossimo uso. Le istruzioni e le guide possono evolvere; ciò non significa modificare i pesi del modello o aver provato un apprendimento stabile.
+
+## Distingui la mappa dalla capacità esercitata
+
+Una mappa aiuta a trovare il sapere. Per verificare che abbia contribuito, osserva quale decisione o risultato ha cambiato nel compito. Se la capacità era già presente, migliora il collegamento che la rende utilizzabile. Se emerge un saper fare distinto, forma un metodo esercitabile e conserva le condizioni della prova.

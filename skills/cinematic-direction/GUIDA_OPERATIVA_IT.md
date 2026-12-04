@@ -12,3 +12,7 @@ Descrivi il rapporto visibile desiderato e componilo con geometria, camera e ren
 ## Il quadro osservato può cambiare il metodo di regia
 
 Una scoperta percettiva affina come affrontare la scena successiva; l’apprendimento tecnico della camera resta al medium produttivo.
+
+## Confronto fra due inquadrature
+
+Mostra due inquadrature dello stesso gesto e osserva che cosa ciascuna rende leggibile. Riconduci l’esito alla disposizione e al tempo della scena.

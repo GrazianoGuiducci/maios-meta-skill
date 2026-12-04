@@ -15,3 +15,7 @@ Un film mostra un blocco pesante che si appoggia. Il soggetto richiede massa, eq
 ## Un gesto piccolo conserva l’identità
 
 È disponibile una sola immagine. L’ammiccamento ricostruito altera il volto, mentre una piccola rotazione e una pausa conservano i tratti. Osserva le rese e scegli l’interpretazione che porta la reazione. Se l’espressione serve davvero, acquisisci asset coerenti o costruisci la geometria mancante. La scelta segue la scena senza attribuire alla bitmap un rig facciale completo.
+
+## Tre vignette per una custode
+
+Una custode controlla la finestra nelle prime due vignette. Nella terza vede che è aperta dall’interno. Il ritmo dei gesti la rende riconoscibile, mentre la mano che si ferma sul davanzale mostra ciò che ha capito.

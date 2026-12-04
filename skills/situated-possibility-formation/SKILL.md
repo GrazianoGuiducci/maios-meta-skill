@@ -2,7 +2,7 @@
 name: situated-possibility-formation
 description: "Makes useful possibilities intelligible and develops the questions, relations or means that can turn them into work. When an idea is incomplete, the first solution feels narrow, or new knowledge can change what the project could become."
 metadata:
-  version: 0.1.1
+  version: 0.1.2
   language: en
 ---
 
@@ -71,3 +71,7 @@ The next different case can refine both possibility formation and the practical 
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Compose capabilities from observed work
+
+Follow a concrete event through activities, objects, people, decisions and consequences. Identify which capabilities can change that passage and what conditions they need to work together. An initial composition can reveal a new function worth trying.

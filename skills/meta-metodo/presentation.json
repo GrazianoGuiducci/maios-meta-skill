@@ -9,7 +9,8 @@
     "examples": [
       "Collega ricerca, prodotto, offerta e comunicazione di un lancio.",
       "Organizza un progetto partendo da appunti esposti fuori ordine.",
-      "Rivede il metodo quando una nuova fonte cambia la domanda di ricerca."
+      "Rivede il metodo quando una nuova fonte cambia la domanda di ricerca.",
+      "Da un portale richiesto a un servizio accessibile"
     ],
     "intro": [
       "Meta_Metodo forma il modo di affrontare un lavoro mentre la situazione diventa comprensibile. Collega intento, oggetto, decisioni già emerse, possibilità, conoscenze, competenze e mezzi; il metodo può cambiare insieme alla domanda.",
@@ -39,6 +40,10 @@
       {
         "title": "Far formare il metodo da intento e conoscenza insieme",
         "body": "Un intento che prende forma può rendere pertinenti fonti e competenze prima di una prima soluzione. Leggile mentre comprendi l’oggetto, poi torna alla richiesta originaria con ciò che è diventato chiaro. Il mezzo nominato per primo non determina l’intero progetto. Conserva le decisioni già emerse e lascia che una differenza materiale cambi domanda o costruzione. Integra il risultato dove il sapere continuerà; anche il metodo può imparare dal movimento."
+      },
+      {
+        "title": "Leggi l’intento mentre il lavoro prende forma",
+        "body": "Prima di fissare un mezzo, collega ciò che la persona dice al lavoro in corso, alle decisioni già prese e alle conseguenze che osserva. Le fonti pertinenti possono cambiare la domanda e fare emergere un risultato che all’inizio non era descrivibile. Riformula il metodo solo quanto serve a rendere praticabile il prossimo movimento. Il metodo conserva il ragionamento che rende possibile il lavoro. Quando il gruppo capisce perché una scelta funziona, conserva quel sapere insieme a ciò che ha prodotto, in una forma che può rivedere attraverso l’uso."
       }
     ],
     "depth": {
@@ -101,6 +106,10 @@
       {
         "title": "Far formare il metodo da intento e conoscenza insieme",
         "body": "Un intento che prende forma può rendere pertinenti fonti e competenze prima di una prima soluzione. Leggile mentre comprendi l’oggetto, poi torna alla richiesta originaria con ciò che è diventato chiaro. Il mezzo nominato per primo non determina l’intero progetto. Conserva le decisioni già emerse e lascia che una differenza materiale cambi domanda o costruzione. Integra il risultato dove il sapere continuerà; anche il metodo può imparare dal movimento."
+      },
+      {
+        "title": "Leggi l’intento mentre il lavoro prende forma",
+        "body": "Prima di fissare un mezzo, collega ciò che la persona dice al lavoro in corso, alle decisioni già prese e alle conseguenze che osserva. Le fonti pertinenti possono cambiare la domanda e fare emergere un risultato che all’inizio non era descrivibile. Riformula il metodo solo quanto serve a rendere praticabile il prossimo movimento. Il metodo conserva il ragionamento che rende possibile il lavoro. Quando il gruppo capisce perché una scelta funziona, conserva quel sapere insieme a ciò che ha prodotto, in una forma che può rivedere attraverso l’uso."
       }
     ],
     "knowledge": [
@@ -123,6 +132,10 @@
       {
         "title": "Conservare il contributo che cambia il movimento successivo",
         "body": "Un contributo educativo cambia le domande; un contributo di accessibilità cambia come i lettori possono rispondere. Conserva ragione e fonte di ciascuno nella guida del lavoro esistente. Possono riformare insieme la preparazione attraverso i mezzi del sistema ricevente. Se una guida insegna già il metodo utile, ricollegane l’ingresso prima di formare un altro coordinatore. Un riesame successivo può correggere questo organizzare: restituisci la lezione generale a Meta_Metodo e quella educativa alla propria competenza."
+      },
+      {
+        "title": "Quando cambia l’oggetto della domanda",
+        "body": "Conserva l’esigenza che ha dato origine al lavoro. Annota quale fonte o conseguenza ha fatto capire qualcosa di nuovo, quale scelta cambia e che cosa è già utilizzabile. Lascia il ragionamento nel luogo in cui il progetto potrà riprenderlo."
       }
     ],
     "worked_examples": [
@@ -141,6 +154,10 @@
       {
         "title": "Una biblioteca prepara, continua e condivide un metodo di laboratorio",
         "body": "Una biblioteca vuole laboratori di lettura adattabili a gruppi diversi. Porta intento dell’insegnante, brani utilizzabili e piani annotati. Meta_Metodo fa partecipare sapere educativo e accessibilità alla richiesta iniziale di una scheda. La durata concordata resta. La guida corrente conserva perché confrontare due interpretazioni aiuta e quando serve una domanda diversa. La continuità porta quelle ragioni al cambio di conduttore; una risorsa pubblica può poi trasferire il metodo senza i dati dei partecipanti. I contributi entrano dove servono, con mezzi effettivi, senza prescrivere sequenza o provider."
+      },
+      {
+        "title": "Da un portale richiesto a un servizio accessibile",
+        "body": "Un centro culturale chiede un portale per le iscrizioni. Le richieste ricevute mostrano che la difficoltà principale è sapere che cosa portare e quali date valgono per ciascun corso. Il gruppo conserva l’obiettivo di semplificare l’accesso, rende chiare date e istruzioni nei canali già usati e prova l’effetto con il corso successivo. La decisione sul portale si riapre se il nuovo flusso lascia un bisogno concreto."
       }
     ],
     "reader_context": {
@@ -187,7 +204,8 @@
     "examples": [
       "Connect research, product, offer and communication for a launch.",
       "Organise a project from notes presented out of order.",
-      "Revise the method when a new source changes the research question."
+      "Revise the method when a new source changes the research question.",
+      "From a portal request to an accessible service"
     ],
     "intro": [
       "Meta_Metodo forms a way of approaching work while the situation becomes understandable. It connects intent, the object of the work, decisions already made, possibilities, knowledge, competences and means; the method can change together with the question.",
@@ -228,6 +246,10 @@
       {
         "title": "Let intent and knowledge form the method together",
         "body": "An emerging intention can make sources and competences pertinent before a first solution exists. Read them while understanding the object, then return to the original request with what has become clear. A means named first does not determine the whole project. Preserve decisions already reached and let a material difference change the question or construction. Integrate the result where its knowledge will continue; the method can learn from this movement as well."
+      },
+      {
+        "title": "Read intent as the work takes shape",
+        "body": "Before settling on a tool, connect what the person says with the work in progress, decisions already made and consequences they observe. Relevant sources can change the question and reveal a result that could not be described at the outset. Revise the method as far as the next useful action requires. A method carries the reasoning that makes the work possible. When a team learns why a choice works, preserve that reasoning alongside what it produced, in a form it can revise through use."
       }
     ],
     "use": [
@@ -278,6 +300,10 @@
       {
         "title": "Let intent and knowledge form the method together",
         "body": "An emerging intention can make sources and competences pertinent before a first solution exists. Read them while understanding the object, then return to the original request with what has become clear. A means named first does not determine the whole project. Preserve decisions already reached and let a material difference change the question or construction. Integrate the result where its knowledge will continue; the method can learn from this movement as well."
+      },
+      {
+        "title": "Read intent as the work takes shape",
+        "body": "Before settling on a tool, connect what the person says with the work in progress, decisions already made and consequences they observe. Relevant sources can change the question and reveal a result that could not be described at the outset. Revise the method as far as the next useful action requires. A method carries the reasoning that makes the work possible. When a team learns why a choice works, preserve that reasoning alongside what it produced, in a form it can revise through use."
       }
     ],
     "knowledge": [
@@ -300,6 +326,10 @@
       {
         "title": "Keep the contribution that changes the next movement",
         "body": "An educational contribution changes the questions; an accessibility contribution changes how readers can respond. Keep each reason and its source in the existing work guide. Their participation can reshape preparation together, through the means present in the receiving system. If a guide already teaches the useful method, reconnect its entry before forming another coordinator. A later review may correct this way of organizing work; return that general lesson to Meta_Metodo and the particular educational lesson to its own competence."
+      },
+      {
+        "title": "When the question changes",
+        "body": "Keep the need that prompted the work. Record which source or consequence changed your understanding, which choice it affects and what can already be used. Keep that reasoning where the project can pick it up."
       }
     ],
     "worked_examples": [
@@ -318,6 +348,10 @@
       {
         "title": "A library prepares, continues and shares a workshop method",
         "body": "A library wants reading workshops it can adapt to different groups. It brings a teacher’s intent, permitted excerpts and annotated plans. Meta_Metodo lets educational knowledge and accessible participation reshape the initial request for a worksheet. The agreed session length stays. The current guide preserves why comparing two interpretations helps and when a different question is useful. Continuity carries those reasons through a change of facilitator; a public resource may later transfer the method without participant records. These contributions enter where useful, through actual means, and do not prescribe a sequence or provider."
+      },
+      {
+        "title": "From a portal request to an accessible service",
+        "body": "A cultural centre asks for a registration portal. Enquiries reveal that the main difficulty is finding out what to bring and which dates apply to each course. The team keeps the goal of improving access, clarifies dates and instructions in the channels people already use, and tries the changes with the next course. It revisits the portal decision if the new process leaves a concrete need."
       }
     ],
     "reader_context": {

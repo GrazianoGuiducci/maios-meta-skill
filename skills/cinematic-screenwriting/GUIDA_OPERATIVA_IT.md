@@ -12,3 +12,7 @@ Un frammento può rivelare la domanda della storia; la struttura può riformare 
 ## La scena può cambiare come si scrivono le scene
 
 Una scoperta su punto di vista o intenzione autoriale migliora sia il copione sia il metodo che formerà il successivo.
+
+## Ellissi e azione successiva
+
+Puoi omettere un passaggio quando la scelta successiva resta comprensibile. Rendi percepibile il legame con un gesto, un oggetto o una conseguenza.

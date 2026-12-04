@@ -1,4 +1,4 @@
-Apply this competence to the work described below. The public edition 0.3.3 includes its method, operating knowledge and worked examples. Add your context after the supplied knowledge. Use execution tools only if this host provides them.
+Apply this competence to the work described below. The public edition 0.3.4 includes its method, operating knowledge and worked examples. Add your context after the supplied knowledge. Use execution tools only if this host provides them.
 
 # Meta-Activity
 
@@ -341,6 +341,18 @@ When an outcome changes the method, update the responsible competence and the in
 ## Adapt the method
 
 Use [SKILL.md](SKILL.md) or [START_CHAT_EN.txt](START_CHAT_EN.txt) with your actual context. Keep the source, intended contribution, decision reasons and available means connected. Preserve useful learning in the guide the project actually uses; a later different case can show whether the correction participates.
+
+## Let useful activities cooperate
+
+Connect distinct activities when the outcome of one changes the work of another. Agree on which artefact passes, in what state, who can read it and what effect may follow. Use storage and tools that are actually available. If the handoff is pending, the receiving activity can continue independent work and identify the gap.
+
+## Try the handoffs before recurrence
+
+Run a handoff with fictional or authorised data. Check that the recipient reads the right result, recognises its revision and keeps a proposal pending until the responsible person approves it. If you change a recurring configuration, keep a recoverable copy of the selected configuration and read back the effect.
+
+## A library gathers notices and prepares its bulletin
+
+One activity records schedule changes and marks which ones are confirmed. The bulletin editor reads the shared record and drafts the confirmed changes. If an event lacks confirmation, it keeps a question for the responsible person and completes the rest. Publication follows that person’s decision.
 
 # Your context
 

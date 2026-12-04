@@ -15,3 +15,7 @@ A film shows a heavy block settling onto a surface. The subject needs mass, bala
 ## A small gesture preserves identity
 
 Only one image of a character is available. A reconstructed blink distorts the face, while a subtle head turn and pause preserve its recognizable features. Observe both results and keep the performance that carries the intended reaction. If the story truly needs the expression, obtain coherent additional assets or build the missing geometry. The decision follows the scene rather than assuming that a bitmap contains a complete face rig.
+
+## Three panels for a caretaker
+
+A caretaker checks a window in the first two panels. In the third they notice that it was opened from inside. The rhythm of their gestures keeps them recognisable, while the hand pausing on the sill shows what they understood.

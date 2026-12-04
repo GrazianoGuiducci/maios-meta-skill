@@ -24,3 +24,7 @@ Apparently identical traces can arise from different states that a representatio
 Direct work forms a possibility or an enabling condition. A meta relation appears when a new competence, question-forming method or source composition becomes necessary.
 
 The relation is autological when this competence recognizes that its first filter excluded the knowledge that could change the filter. The correction returns to how later possibilities are recognized, while useful present determinations continue.
+
+## Keep learning where it can be reused
+
+Connect expected results, capabilities actually used and conditions that remain open. If a new case changes the method, return that difference to whoever maintains the capability.

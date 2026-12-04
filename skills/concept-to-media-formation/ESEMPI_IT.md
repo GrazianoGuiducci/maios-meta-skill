@@ -24,3 +24,7 @@ Un’associazione prepara una guida al lavoro con l’AI nelle attività cultura
 L’assistente ritorna alla relazione centrale del documento: una persona porta lavoro e fonti, un assistente usa metodi pertinenti e l’apprendimento utile può cambiare il seguito. La copertina rende accessibile quel nesso con un titolo breve e un soggetto leggibile; le pagine interne spiegano meccanismi e condizioni. Una scena scolastica rappresenta un uso possibile, non il dominio del metodo generale. Il passaggio produttivo porta identità scelta, testo esatto e relazione sorgente, oltre alla richiesta di un’immagine professionale piacevole.
 
 Se la produzione è affidata, il gruppo realizza il candidato e legge la copertina effettiva. Con un nuovo destinatario domanda quale lavoro riconosca prima di spiegare la risposta desiderata. Una lettura confusa cambia il brief conservando la relazione cromatica apprezzata. La sorgente modificabile fa arrivare la correzione al PDF e al fronte web. Questo non prova che ogni lettore comprenda l’intero metodo né prescrive la stessa scena per un’altra guida.
+
+## Un servizio spiegato da un episodio
+
+In un film breve una visitatrice sbaglia ingresso, incontra un’indicazione utile e trova la sala. In una guida stampata la stessa relazione emerge da una mappa con il punto di partenza e la scelta rilevante.

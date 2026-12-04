@@ -1,7 +1,7 @@
 {
   "id": "dal-concetto-ai-media",
   "name": "Concept-to-Media Formation",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "state": "public_edition",
   "instruction_language": "en",
   "review_id": "32",
@@ -35,7 +35,7 @@
   "starter": "skills/concept-to-media-formation/START_CHAT_EN.txt",
   "examples": "skills/concept-to-media-formation/EXAMPLES.md",
   "presentation": "skills/concept-to-media-formation/presentation.json",
-  "package": "dist/concept-to-media-formation-0.1.1.zip",
+  "package": "dist/concept-to-media-formation-0.1.2.zip",
   "en": {
     "title": "Turn a concept into a coherent family of media",
     "kind": "Editorial metacompetence",
@@ -45,7 +45,8 @@
     "examples": [
       "Show how a correction changes a later way of working.",
       "Develop an infographic and presentation from the same concept.",
-      "Form a real question sequence rather than depicting a static questionnaire."
+      "Form a real question sequence rather than depicting a static questionnaire.",
+      "Explain a service through an episode"
     ],
     "route": "/resources/dal-concetto-ai-media/",
     "description": "Connect meaning, a recognizable case and perceptual form across images, presentations and other expressions."
@@ -59,7 +60,8 @@
     "examples": [
       "Mostra come una correzione cambia il lavoro successivo.",
       "Forma infografica e presentazione dal medesimo concetto.",
-      "Progetta una sequenza di domande reale oltre all’immagine di un questionario."
+      "Progetta una sequenza di domande reale oltre all’immagine di un questionario.",
+      "Un servizio spiegato da un episodio"
     ],
     "route": "/risorse/dal-concetto-ai-media/",
     "description": "Collega significato, caso riconoscibile e forma percettiva fra immagini, presentazioni e altre espressioni."

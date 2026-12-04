@@ -2,7 +2,7 @@
 name: meta-activity
 description: "Form and evolve context-aware recurring AI activities. Use when entrusted work needs a schedule or event trigger, connected functions, persistent knowledge, self-management or adaptation of an existing activity."
 metadata:
-  version: 0.3.3
+  version: 0.3.4
 ---
 
 # Meta-Activity
@@ -101,3 +101,7 @@ La [guida d'uso](README_IT.md) descrive come iniziare. L'[avvio autonomo in chat
 ## Sapere operativo raggiungibile
 
 Raggiungi [GUIDA_OPERATIVA_IT.md](GUIDA_OPERATIVA_IT.md) come parte di questo metodo mentre formi il lavoro. Conserva sapere pratico, relazioni decisionali e mezzi della capacità. L'avvio completo include questo sapere e i casi articolati, rendendolo utilizzabile senza fonti private. Conserva l'identità sorgente pubblica e adatta attraverso i mezzi reali del ricevente.
+
+## Fai cooperare attività già utili
+
+Collega attività distinte quando la risultante di una cambia il lavoro di un’altra. Concorda quale artefatto passa, in quale stato, chi può leggerlo e quale effetto può seguire. Usa il deposito e i mezzi disponibili. Se il passaggio non è pronto, l’attività ricevente può continuare il lavoro indipendente e riconoscere la parte ancora aperta.

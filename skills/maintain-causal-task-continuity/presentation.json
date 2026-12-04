@@ -9,7 +9,8 @@
     "examples": [
       "Riprende lo sviluppo di un’app conservando scelte e problemi ancora aperti.",
       "Continua una ricerca dopo il cambio di chat.",
-      "Passa una proposta commerciale a un altro assistente con obiettivo e ragioni delle scelte."
+      "Passa una proposta commerciale a un altro assistente con obiettivo e ragioni delle scelte.",
+      "Un nuovo assistente riprende la revisione di una guida"
     ],
     "intro": [
       "Questa competenza conserva ciò che rende possibile riprendere un lavoro: intento, ragioni delle scelte, sapere acquisito, operazioni svolte e questioni aperte. Il punto corrente raggiunge una guida abbastanza dettagliata da permettere all’assistente di continuare attraverso il metodo già formato.",
@@ -35,6 +36,10 @@
       {
         "title": "Riprendere ragioni, preparazione e contributi ancora utili",
         "body": "Conserva la comprensione da cui il lavoro può continuare, compreso perché il metodo si è formato e quali contributi devono ancora partecipare. Un ingresso breve raggiunge guida e fonti accumulate; non le sostituisce. Quando una selezione successiva circoscritta è già nominata, conserva identità e stato della selezione, così un successivo “prosegui” resta comprensibile. Il rientro compone quel sapere con fatti presenti e segnale attuale della persona, preservando effetti compiuti e apprendimento locale."
+      },
+      {
+        "title": "Prepara il passaggio a una sessione nuova",
+        "body": "Dal punto in cui il lavoro è arrivato, rendi raggiungibili intento, decisioni valide, prossima scelta e unità operative complete che la cambiano. Percorri l’ingresso con i soli mezzi di chi riceverà il lavoro. Una guida sintetica orienta verso le fonti e il metodo che danno senso alle decisioni. Usa la cronologia per recuperare una relazione mancante."
       }
     ],
     "depth": {
@@ -93,6 +98,10 @@
       {
         "title": "Riprendere ragioni, preparazione e contributi ancora utili",
         "body": "Conserva la comprensione da cui il lavoro può continuare, compreso perché il metodo si è formato e quali contributi devono ancora partecipare. Un ingresso breve raggiunge guida e fonti accumulate; non le sostituisce. Quando una selezione successiva circoscritta è già nominata, conserva identità e stato della selezione, così un successivo “prosegui” resta comprensibile. Il rientro compone quel sapere con fatti presenti e segnale attuale della persona, preservando effetti compiuti e apprendimento locale."
+      },
+      {
+        "title": "Prepara il passaggio a una sessione nuova",
+        "body": "Dal punto in cui il lavoro è arrivato, rendi raggiungibili intento, decisioni valide, prossima scelta e unità operative complete che la cambiano. Percorri l’ingresso con i soli mezzi di chi riceverà il lavoro. Una guida sintetica orienta verso le fonti e il metodo che danno senso alle decisioni. Usa la cronologia per recuperare una relazione mancante."
       }
     ],
     "knowledge": [
@@ -115,6 +124,10 @@
       {
         "title": "Un seguito nominato conserva stato e ragione",
         "body": "Un riesame completa tre risorse e ne nomina tre per una selezione successiva. Conserva i nomi effettivi e perché contano accanto al punto corrente. Resta comprensibile la prossima scelta senza avviarla tacitamente. Quando la persona seleziona il seguito, leggi le identità sorgenti correnti prima del lavoro dipendente. Per un’attività ricorrente conserva perché proseguire resta utile quando conseguenze, duplicazioni o ricezione cambiata rendono materiale la domanda; le modifiche alla programmazione restano al responsabile dell’attività."
+      },
+      {
+        "title": "Prova la ripresa fuori dalla conversazione originale",
+        "body": "Affida alla nuova sessione il margine e le fonti accessibili. Chiedile la prima azione utile e quale nuova informazione la farebbe cambiare. Osserva se può eseguirla preservando le ragioni già acquisite. Se manca un passaggio, correggi l’ingresso, la fonte o il trasporto dove nasce il problema."
       }
     ],
     "worked_examples": [
@@ -133,6 +146,10 @@
       {
         "title": "Una biblioteca prepara, continua e condivide un metodo di laboratorio",
         "body": "La biblioteca cambia conduttore mentre prepara un laboratorio accessibile. L’ingresso corrente raggiunge perché confrontare due interpretazioni, quali brani sono utilizzabili e come la partecipazione plurilingue può cambiare la domanda successiva. La guida nomina il contributo di accessibilità ancora necessario e conserva l’idea futura di un kit pubblico come non selezionata. Il nuovo conduttore legge ragioni e materiali correnti e adatta l’incontro senza ricostruire tutto dall’ultima voce d’agenda. Un successivo passaggio pubblico riceve il metodo riusabile; le note private dei partecipanti restano alla biblioteca. È una continuazione illustrativa, distinta dall’assimilazione in un altro assistente."
+      },
+      {
+        "title": "Un nuovo assistente riprende la revisione di una guida",
+        "body": "Un gruppo ha già accettato struttura e tono di una guida. Restano da verificare divulgazione e accessibilità. Il passaggio collega la guida corrente, il metodo di verifica e la ragione delle due scelte già chiuse. Chi riceve può esaminare una pagina campione senza riaprire la struttura. Se i link alle fonti richiedono un account assente, ottiene il materiale autorizzato prima di attestare la verifica."
       }
     ],
     "reader_context": {
@@ -179,7 +196,8 @@
     "examples": [
       "Resume app development with decisions and unresolved problems available.",
       "Continue research after changing chats.",
-      "Hand a business proposal to another assistant with its objective and reasons."
+      "Hand a business proposal to another assistant with its objective and reasons.",
+      "A new assistant resumes a guide review"
     ],
     "intro": [
       "This competence preserves what makes it possible to resume work: intent, reasons for decisions, acquired knowledge, completed operations and open questions. The current position connects to a guide detailed enough for the assistant to continue through the method already developed.",
@@ -216,6 +234,10 @@
       {
         "title": "Resume the reasons, preparation and contributions that remain useful",
         "body": "Preserve the understanding from which work can continue, including why the method was formed and which contributions must still participate. A short entry reaches the accumulated guide and sources; it does not replace them. When a bounded next selection is already named, keep its identities and selection status so a later “continue” can be understood. Reentry combines this knowledge with present facts and the person’s current signal, preserving completed effects and local learning."
+      },
+      {
+        "title": "Prepare a deliberate handoff to a new session",
+        "body": "From the current state of work, make intent, settled decisions, the next choice and the complete operational units that can change it reachable. Walk through the entry with the means the next recipient will actually have. A short guide leads to the sources and method that explain the decisions. Use chronology to recover a missing relationship."
       }
     ],
     "use": [
@@ -262,6 +284,10 @@
       {
         "title": "Resume the reasons, preparation and contributions that remain useful",
         "body": "Preserve the understanding from which work can continue, including why the method was formed and which contributions must still participate. A short entry reaches the accumulated guide and sources; it does not replace them. When a bounded next selection is already named, keep its identities and selection status so a later “continue” can be understood. Reentry combines this knowledge with present facts and the person’s current signal, preserving completed effects and local learning."
+      },
+      {
+        "title": "Prepare a deliberate handoff to a new session",
+        "body": "From the current state of work, make intent, settled decisions, the next choice and the complete operational units that can change it reachable. Walk through the entry with the means the next recipient will actually have. A short guide leads to the sources and method that explain the decisions. Use chronology to recover a missing relationship."
       }
     ],
     "knowledge": [
@@ -284,6 +310,10 @@
       {
         "title": "A named continuation preserves its status and its reason",
         "body": "A review has completed three resources and named three for a later selection. Keep their actual names and why they matter beside the current pointer. This preserves an intelligible next choice without silently starting it. When the person later selects continuation, read the current source identities before dependent work. For recurring work, retain why continuation remains useful when consequences, duplication or changed uptake make that question material; scheduling changes remain with the activity’s responsible owner."
+      },
+      {
+        "title": "Test resumption away from the original conversation",
+        "body": "Give the new session the handoff and accessible sources. Ask for the first useful action and which new information would change it. Observe whether it can do the work while preserving the reasoning already established. If a link is missing, repair the entry, source or transfer where the gap arose."
       }
     ],
     "worked_examples": [
@@ -302,6 +332,10 @@
       {
         "title": "A library prepares, continues and shares a workshop method",
         "body": "The library changes facilitator while preparing an accessible reading workshop. Its current entry reaches why two interpretations will be compared, which excerpts are permitted and how multilingual participation can change the next question. The guide names the still-needed accessibility contribution and preserves a future public-kit idea as unselected. The new facilitator reads those reasons and current materials, then adapts the session without reconstructing everything from the last agenda item. A public handoff later receives the reusable method; private participant notes stay with the library. This is an illustrative continuation, not evidence that another assistant has assimilated it."
+      },
+      {
+        "title": "A new assistant resumes a guide review",
+        "body": "A group has accepted a guide’s structure and tone. It still needs to check clarity and accessibility. The handoff leads to the current guide, the review method and the reason for the two settled choices. The recipient can examine a sample page without reopening the structure. If a source requires an unavailable account, the recipient obtains the authorised material before claiming to have checked it."
       }
     ],
     "reader_context": {

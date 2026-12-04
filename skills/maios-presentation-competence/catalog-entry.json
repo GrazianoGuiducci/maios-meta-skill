@@ -1,7 +1,7 @@
 {
   "id": "presentare-sistemi-in-evoluzione",
   "name": "MAIOS Presentation Competence",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "state": "public_edition",
   "instruction_language": "en",
   "review_id": "37",
@@ -35,7 +35,7 @@
   "starter": "skills/maios-presentation-competence/START_CHAT_EN.txt",
   "examples": "skills/maios-presentation-competence/EXAMPLES.md",
   "presentation": "skills/maios-presentation-competence/presentation.json",
-  "package": "dist/maios-presentation-competence-0.1.6.zip",
+  "package": "dist/maios-presentation-competence-0.1.7.zip",
   "en": {
     "title": "Present a complex system’s capabilities and operation",
     "subtitle": "Connect identity, examples and sources in an explanation readers can navigate and explore.",
@@ -49,7 +49,8 @@
       "A diagram reveals a conceptual error",
       "A school office understands what to delegate to AI",
       "A maintenance cooperative explains how it will work with an assistant",
-      "A cooperative presents its catalogue service without memorizing the implementation"
+      "A cooperative presents its catalogue service without memorizing the implementation",
+      "A second meeting changes the focus"
     ],
     "route": "/resources/presentare-sistemi-in-evoluzione/",
     "description": "Connect identity, examples and sources in an explanation readers can navigate and explore.",
@@ -68,7 +69,8 @@
       "Un diagramma rivela un errore concettuale",
       "Una segreteria scolastica comprende che cosa delegare all’AI",
       "Una cooperativa di manutenzione presenta come lavorerà con un assistente",
-      "Una cooperativa presenta il servizio di catalogazione senza memorizzarne l’implementazione"
+      "Una cooperativa presenta il servizio di catalogazione senza memorizzarne l’implementazione",
+      "Un secondo incontro cambia il fuoco"
     ],
     "route": "/risorse/presentare-sistemi-in-evoluzione/",
     "description": "Collega identità, esempi e fonti in una spiegazione che permette al lettore di orientarsi e approfondire.",

@@ -12,3 +12,7 @@ Conserva i tratti che identificano personaggio od oggetto mentre variano posa, v
 ## Un gesto può migliorare come si forma l’interpretazione
 
 Un rapporto scoperto fra pausa, contatto e significato cambia sia la scena sia il metodo con cui si affronta un altro attore.
+
+## Prova una variazione della stessa intenzione
+
+Confronta due situazioni in cui il personaggio vuole la stessa cosa ma cambia ciò che sa. Verifica che il gesto rimanga compatibile con il suo carattere e renda visibile la nuova circostanza.

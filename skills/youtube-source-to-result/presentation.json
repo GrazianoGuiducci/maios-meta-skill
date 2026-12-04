@@ -1,0 +1,170 @@
+{
+  "it": {
+    "title": "Trasformare una fonte video in conoscenza utilizzabile",
+    "subtitle": "Collega ciò che hai potuto osservare nel video a una domanda, a un metodo o a un lavoro tuo.",
+    "kind": "Competenza operativa",
+    "domain": "Fonti audiovisive e apprendimento",
+    "does": "Fa partecipare video, trascrizioni e letture complementari a un risultato, conservando quale materiale sostiene ciascuna conclusione.",
+    "when": "Quando un video fa emergere una domanda o una possibilità di lavoro e vuoi capire che cosa puoi usarne con fondamento.",
+    "intro": [
+      "Collega ciò che hai potuto osservare nel video a una domanda, a un metodo o a un lavoro tuo."
+    ],
+    "examples": [
+      "Dalla trascrizione a una prova",
+      "Un’altra lettura aiuta a cambiare un esempio"
+    ],
+    "method": [
+      {
+        "title": "Individua la fonte effettivamente accessibile",
+        "body": "Registra quale video hai identificato e che cosa puoi consultare ora: registrazione, sottotitoli, trascrizione, singoli capitoli o descrizione. Collega ogni osservazione al suo supporto. Con una trascrizione puoi esaminare le parole. Se servono sequenza visiva, gesti o montaggio, cerca una copia accessibile o chiedi un passaggio preciso."
+      },
+      {
+        "title": "Componi le fonti secondo la domanda",
+        "body": "Riconosci che cosa l’operatore vuole comprendere o fare. Cerca fonti complementari quando possono correggere la lettura, per esempio un manuale aggiornato per verificare la versione di uno strumento. Conserva separati fatto dimostrato, spiegazione dell’autore, interpretazione di un altro lettore e tua ipotesi."
+      },
+      {
+        "title": "Fai lavorare ciò che hai capito",
+        "body": "Prova la relazione in un incarico pertinente. Una scoperta può cambiare una ipotesi di ricerca, un criterio di progettazione o il modo di spiegare un processo. Sviluppa esempi tuoi e indica che cosa una prova futura potrebbe confermare o rivedere. Rispetta accesso e diritti della fonte."
+      }
+    ],
+    "operating_method": [
+      {
+        "title": "Individua la fonte effettivamente accessibile",
+        "body": "Registra quale video hai identificato e che cosa puoi consultare ora: registrazione, sottotitoli, trascrizione, singoli capitoli o descrizione. Collega ogni osservazione al suo supporto. Con una trascrizione puoi esaminare le parole. Se servono sequenza visiva, gesti o montaggio, cerca una copia accessibile o chiedi un passaggio preciso."
+      },
+      {
+        "title": "Componi le fonti secondo la domanda",
+        "body": "Riconosci che cosa l’operatore vuole comprendere o fare. Cerca fonti complementari quando possono correggere la lettura, per esempio un manuale aggiornato per verificare la versione di uno strumento. Conserva separati fatto dimostrato, spiegazione dell’autore, interpretazione di un altro lettore e tua ipotesi."
+      },
+      {
+        "title": "Fai lavorare ciò che hai capito",
+        "body": "Prova la relazione in un incarico pertinente. Una scoperta può cambiare una ipotesi di ricerca, un criterio di progettazione o il modo di spiegare un processo. Sviluppa esempi tuoi e indica che cosa una prova futura potrebbe confermare o rivedere. Rispetta accesso e diritti della fonte."
+      }
+    ],
+    "operating_guide": "skills/youtube-source-to-result/GUIDA_OPERATIVA_IT.md",
+    "knowledge": [
+      {
+        "title": "Una verifica utile",
+        "body": "Porta con te il contributo che cambia il lavoro e il tipo di evidenza che lo sostiene. Una lettura esterna può essere utile anche quando offre accesso soltanto a una parte della fonte."
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Dalla trascrizione a una prova",
+        "body": "La trascrizione di una lezione sostiene che un certo esercizio rende più chiara una domanda. Il gruppo ricostruisce le parole disponibili, prepara un esercizio originale e osserva se i partecipanti sanno riformulare la domanda. Conserva separata l’ipotesi sul ruolo della parte visiva, che non ha potuto esaminare."
+      },
+      {
+        "title": "Un’altra lettura aiuta a cambiare un esempio",
+        "body": "Una seconda persona ricava dalla stessa trascrizione il suggerimento di mostrare prima la difficoltà concreta. Il gruppo rivede una propria dimostrazione e porta un episodio documentato. Annota quale passaggio cambia e lascia aperta la verifica con un destinatario."
+      }
+    ],
+    "depth": {
+      "title": "Che cosa continua nel lavoro",
+      "paragraphs": [
+        "Porta con te il contributo che cambia il lavoro e il tipo di evidenza che lo sostiene. Una lettura esterna può essere utile anche quando offre accesso soltanto a una parte della fonte."
+      ]
+    },
+    "reader_context": {
+      "title": "Dalla trascrizione a una prova",
+      "situation": "La trascrizione di una lezione sostiene che un certo esercizio rende più chiara una domanda. Il gruppo ricostruisce le parole disponibili, prepara un esercizio originale e osserva se i partecipanti sanno riformulare la domanda. Conserva separata l’ipotesi sul ruolo della parte visiva, che non ha potuto esaminare.",
+      "point": "Porta con te il contributo che cambia il lavoro e il tipo di evidenza che lo sostiene. Una lettura esterna può essere utile anche quando offre accesso soltanto a una parte della fonte."
+    },
+    "use": [
+      {
+        "title": "In chat",
+        "body": "Allega l’avvio completo e porta il tuo lavoro reale e le fonti disponibili."
+      },
+      {
+        "title": "In un progetto",
+        "body": "Tieni il kit insieme alle tue guide e prova un caso nel tuo ambiente."
+      }
+    ],
+    "learning": [
+      "Porta con te il contributo che cambia il lavoro e il tipo di evidenza che lo sostiene. Una lettura esterna può essere utile anche quando offre accesso soltanto a una parte della fonte."
+    ]
+  },
+  "en": {
+    "title": "Turn a video source into usable knowledge",
+    "subtitle": "Connect what you could observe in a video to a question, a method or work of your own.",
+    "kind": "Operating competence",
+    "domain": "Audiovisual sources and learning",
+    "does": "Brings video, transcripts and complementary readings into a result while keeping the supporting material for each conclusion visible.",
+    "when": "When a video raises a question or opens a possibility and you want to understand which parts can reliably inform your work.",
+    "intro": [
+      "Connect what you could observe in a video to a question, a method or work of your own."
+    ],
+    "examples": [
+      "From a transcript to a trial",
+      "A second reading changes an example"
+    ],
+    "method": [
+      {
+        "title": "Identify the material you can actually access",
+        "body": "Record which video you identified and what you can consult now: recording, captions, transcript, chapters or description. Connect each observation to its carrier. A transcript lets you examine the words. When a claim depends on visuals, gestures or editing, seek accessible footage or ask for the relevant passage."
+      },
+      {
+        "title": "Compose sources around the question",
+        "body": "Identify what the person wants to understand or do. Seek complementary sources when they could correct the reading, such as current documentation to verify a tool version. Keep demonstrated facts, the author’s explanation, another reader’s interpretation and your hypothesis distinguishable."
+      },
+      {
+        "title": "Put the understanding to work",
+        "body": "Try the relationship in a relevant assignment. A discovery may change a research hypothesis, a design criterion or the way you explain a process. Develop your own examples and name what a future test could confirm or revise. Respect source access and rights."
+      }
+    ],
+    "operating_method": [
+      {
+        "title": "Identify the material you can actually access",
+        "body": "Record which video you identified and what you can consult now: recording, captions, transcript, chapters or description. Connect each observation to its carrier. A transcript lets you examine the words. When a claim depends on visuals, gestures or editing, seek accessible footage or ask for the relevant passage."
+      },
+      {
+        "title": "Compose sources around the question",
+        "body": "Identify what the person wants to understand or do. Seek complementary sources when they could correct the reading, such as current documentation to verify a tool version. Keep demonstrated facts, the author’s explanation, another reader’s interpretation and your hypothesis distinguishable."
+      },
+      {
+        "title": "Put the understanding to work",
+        "body": "Try the relationship in a relevant assignment. A discovery may change a research hypothesis, a design criterion or the way you explain a process. Develop your own examples and name what a future test could confirm or revise. Respect source access and rights."
+      }
+    ],
+    "operating_guide": "skills/youtube-source-to-result/OPERATING_GUIDE.md",
+    "knowledge": [
+      {
+        "title": "A useful check",
+        "body": "Carry forward the contribution that changed the work and the evidence supporting it. An outside reading can help even when it offers access to only part of the source."
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "From a transcript to a trial",
+        "body": "The transcript of a lesson says a certain exercise clarifies a question. The team recovers the available wording, creates an original exercise and observes whether participants can reframe the question. It keeps its hypothesis about the unavailable visuals separate."
+      },
+      {
+        "title": "A second reading changes an example",
+        "body": "Another reader of the transcript suggests showing the concrete difficulty first. The team revises its own demonstration using a documented incident. It records which passage changed and keeps the outcome with a new audience open for testing."
+      }
+    ],
+    "depth": {
+      "title": "What continues in the work",
+      "paragraphs": [
+        "Carry forward the contribution that changed the work and the evidence supporting it. An outside reading can help even when it offers access to only part of the source."
+      ]
+    },
+    "reader_context": {
+      "title": "From a transcript to a trial",
+      "situation": "The transcript of a lesson says a certain exercise clarifies a question. The team recovers the available wording, creates an original exercise and observes whether participants can reframe the question. It keeps its hypothesis about the unavailable visuals separate.",
+      "point": "Carry forward the contribution that changed the work and the evidence supporting it. An outside reading can help even when it offers access to only part of the source."
+    },
+    "use": [
+      {
+        "title": "In chat",
+        "body": "Attach the complete starter and bring your actual work and available sources."
+      },
+      {
+        "title": "In a project",
+        "body": "Keep the kit beside your own guides and try a case in your environment."
+      }
+    ],
+    "learning": [
+      "Carry forward the contribution that changed the work and the evidence supporting it. An outside reading can help even when it offers access to only part of the source."
+    ]
+  }
+}

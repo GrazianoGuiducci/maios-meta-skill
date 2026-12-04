@@ -51,3 +51,7 @@ Let writing, performance and montage return differences while the scene is still
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Direct what the viewer needs to perceive
+
+Choose framing, lighting, position and movement for the information that needs to become perceptible. Check that attention moves to the relevant detail and that visual choices preserve the work’s identity.

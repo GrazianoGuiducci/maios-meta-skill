@@ -2,7 +2,7 @@
 name: concept-to-media-formation
 description: "Forma il concetto e la relazione editoriale comuni da cui produrre media diversi conservando il significato sorgente. Quando un’idea è compresa ma non ha ancora una forma chiara come immagine, spiegazione, presentazione o artefatto partecipativo."
 metadata:
-  version: 0.1.1
+  version: 0.1.2
   language: it
 ---
 
@@ -84,3 +84,7 @@ Un nuovo concetto può affinare mezzo, ordine didattico o produzione. Artefatti 
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Rendi percepibile una possibilità attraverso una storia
+
+Costruisci la narrazione a partire da una relazione che il destinatario può scoprire osservando ciò che cambia. Ogni mezzo può rendere percepibile una parte diversa del concetto. Scegli azioni, esempi e conseguenze pertinenti.

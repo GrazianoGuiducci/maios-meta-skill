@@ -2,7 +2,7 @@
 name: maios-presentation-competence
 description: "Forma spiegazioni e mappe che collegano identità, capacità documentate e domanda reale del destinatario, migliorando il metodo attraverso il lavoro. Quando un sistema complesso deve diventare comprensibile in un dialogo, una pagina, una presentazione o una mappa mentre sapere e capacità evolvono."
 metadata:
-  version: 0.1.6
+  version: 0.1.7
   language: it
 ---
 
@@ -105,3 +105,7 @@ Una nuova domanda può cambiare concetto, forma visiva o mezzo: aggiorna le rapp
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Continua dalla comprensione già maturata
+
+Prima di preparare un incontro successivo, recupera che cosa l’interlocutore ha già compreso, quali domande ha posto e quale conversazione è realmente aperta. Forma la prossima spiegazione su quella relazione e conserva l’accesso alle fonti.

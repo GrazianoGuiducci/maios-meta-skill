@@ -12,3 +12,7 @@ Un reel di storyboard con quadri temporanei esplora ordine e tempo senza present
 ## La sequenza cambia come si monta il film successivo
 
 Un’inferenza falsa o una pausa significativa affinano il metodo che sceglie i tagli futuri. Il ritorno migliora la composizione temporale; i fatti restano al film.
+
+## Prova il taglio come relazione
+
+Sposta un’inquadratura e confronta che cosa si capisce prima e dopo. Scegli l’ordine che serve alla scena e registra le osservazioni utili.

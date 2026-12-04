@@ -1,7 +1,7 @@
 {
   "id": "comporre-montaggio-cinematografico",
   "name": "Film Montage",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "state": "public_edition",
   "instruction_language": "en",
   "review_id": "41",
@@ -35,7 +35,7 @@
   "starter": "skills/film-montage/START_CHAT_EN.txt",
   "examples": "skills/film-montage/EXAMPLES.md",
   "presentation": "skills/film-montage/presentation.json",
-  "package": "dist/film-montage-0.1.2.zip",
+  "package": "dist/film-montage-0.1.3.zip",
   "en": {
     "title": "Edit images and sound to form a film’s meaning",
     "subtitle": "Order, duration, cuts and sound shape the relations a viewer can perceive.",
@@ -46,7 +46,8 @@
     "examples": [
       "Changing order changes the discovery",
       "A juxtaposition invents a cause",
-      "Sound opens the next space"
+      "Sound opens the next space",
+      "A detail changes how we read a gesture"
     ],
     "route": "/resources/comporre-montaggio-cinematografico/",
     "description": "Choose order, duration and transitions through what the sequence lets the viewer discover."
@@ -61,7 +62,8 @@
     "examples": [
       "Cambiare ordine cambia la scoperta",
       "Un accostamento inventa una causa",
-      "Il suono apre lo spazio successivo"
+      "Il suono apre lo spazio successivo",
+      "Un dettaglio cambia la lettura del gesto"
     ],
     "route": "/risorse/comporre-montaggio-cinematografico/",
     "description": "Scegli ordine, durata e raccordi attraverso ciò che la sequenza fa scoprire allo spettatore."

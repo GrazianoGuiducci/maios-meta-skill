@@ -1,6 +1,6 @@
 # MAIOS Meta-Skill
 
-**48 competenze e 3 attività programmate (AP) per lavorare con l’AI, formare competenze e farne evolvere il metodo.**
+**51 competenze e 3 attività programmate (AP) per lavorare con l’AI, formare competenze e farne evolvere il metodo.**
 
 [English](README.md) · [Risorse sul sito](https://maios.it/risorse/) · [Installare in Codex](docs/INSTALL_IT.md) · [Guida d’uso](docs/USO.md) · [Concetti](docs/CONCETTI.md)
 
@@ -16,7 +16,7 @@ Scegli una risorsa e copia o allega tutto AVVIO_CHAT_IT.txt alla tua AI. Aggiung
 
 Scarica il kit e copia l'intera cartella canonica in `.agents/skills/` del progetto, oppure seleziona i kit con `python tools/install_skills.py`. La [guida d'installazione](docs/INSTALL_IT.md) spiega percorsi, cartelle esistenti, discovery, primo uso e aggiornamenti. L'installer richiede una destinazione esplicita e non sovrascrive skill esistenti.
 
-La directory `skills/` contiene i 48 ingressi operativi. Gli [ID precedenti](docs/LEGACY_PATHS.md) restano utilizzabili nell'installer e nelle rotte del sito.
+La directory `skills/` contiene i 51 ingressi operativi. Gli [ID precedenti](docs/LEGACY_PATHS.md) restano utilizzabili nell'installer e nelle rotte del sito.
 
 Un [caso illustrativo mostra come le competenze partecipano a un progetto MAIOS](docs/COMPETENZE_NEL_LAVORO.md).
 
@@ -84,12 +84,15 @@ La raccolta comprende competenze, metacompetenze, funzioni e fondamenti, senza u
 | [Present GitHub Product](skills/present-github-product/README_IT.md) | Trasforma una repository in una presentazione coerente del prodotto, con capacità reali, prove pertinenti e un primo passo utilizzabile. | Metacompetenza |
 | [D-ND Operational Noise Controller](skills/dnd-operational-noise-controller/README_IT.md) | Riduce il costo ripetuto di ritrovare decisioni, fonti e seguito, conservando prove, incertezze e possibilità utili. | Metacompetenza |
 | [D-ND Topology Evolution Guard](skills/dnd-topology-evolution-guard/README_IT.md) | Ricostruisce le relazioni operative di un sistema e individua differenze di identità, capacità, stato o responsabilità che cambiano il lavoro. | Metacompetenza |
+| [Meta-Excel](skills/meta-excel/README_IT.md) | Rende un foglio utilizzabile come ambiente di lavoro, con criteri di lettura vicini alle informazioni e collegamenti alle fonti. | Competenza operativa |
+| [YouTube Source-to-Result](skills/youtube-source-to-result/README_IT.md) | Fa partecipare video, trascrizioni e letture complementari a un risultato, conservando quale materiale sostiene ciascuna conclusione. | Competenza operativa |
+| [Service Lifecycle Continuity](skills/service-lifecycle-continuity/README_IT.md) | Aiuta a riconoscere che cosa dipende da un servizio e quale prova permette di scegliere una transizione o mantenere il servizio attuale. | Competenza operativa |
 
 ## Comporre le capacità
 
 Puoi insegnare un lavoro collegando formazione delle competenze, esempi e conservazione del sapere; sviluppare possibilità collegando metodo, ricerca e attività; continuare un progetto conservando ragioni ed eventi; coordinare contributi fra assistenti attraverso fonti e continuità. Sono possibilità da comporre nel contesto, non pipeline obbligatorie.
 
-Con un kernel esistente integra il contributo nelle competenze e guide già utili. Senza kernel applica direttamente il metodo. Non occorre caricare tutte le 48 risorse per ogni incarico. Strumenti, persistenza, account e risvegli dipendono dall’ambiente reale; il testo non li configura.
+Con un kernel esistente integra il contributo nelle competenze e guide già utili. Senza kernel applica direttamente il metodo. Non occorre caricare tutte le 51 risorse per ogni incarico. Strumenti, persistenza, account e risvegli dipendono dall’ambiente reale; il testo non li configura.
 
 ## Edizioni e apprendimento
 

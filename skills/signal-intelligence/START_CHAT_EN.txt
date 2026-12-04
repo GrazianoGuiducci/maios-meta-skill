@@ -1,4 +1,4 @@
-Apply this competence to the work described below. The public edition 0.3.2 includes its method, operating knowledge and worked examples. Add your context after the supplied knowledge. Use execution tools only if this host provides them.
+Apply this competence to the work described below. The public edition 0.3.3 includes its method, operating knowledge and worked examples. Add your context after the supplied knowledge. Use execution tools only if this host provides them.
 
 # Signal Intelligence
 
@@ -71,6 +71,17 @@ A procedure fails because it read a superseded representation. The signal teache
 
 Use [SKILL.md](SKILL.md) or [START_CHAT_EN.txt](START_CHAT_EN.txt) with the relevant sources and your actual context. Keep observations, interpretations and what remains open distinguishable. Preserve the useful reason and continuation in the project’s guide.
 
+## From lived experience to a capability
+
+Record what someone noticed at work, when it happens and what helped them act. Compare it with available sources and other experiences. If a useful criterion emerges, try it on the next case and return it to whoever maintains the method.
+
+## Trace the difference
+
+Keep observation, interpretation, possibility and readback distinguishable. Look for an observable consequence in the next case to see whether the work changes.
+
+## A librarian notices recurring questions
+
+Visitors often ask how to collect a reserved book. The team compares when the questions arise with the signs and changes the directions near the entrance. The questions observed in the following week guide the next adjustment.
 
 # Your context
 

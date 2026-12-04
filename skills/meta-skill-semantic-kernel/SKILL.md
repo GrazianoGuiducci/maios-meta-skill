@@ -2,7 +2,7 @@
 name: meta-skill-semantic-kernel
 description: "Recognize, compose, form and evolve competences through actual work. Use when a capability is missing, complementary knowledge changes a task, examples should become reusable know-how, or competence formation itself needs to learn."
 metadata:
-  version: 0.3.4
+  version: 0.3.5
   language: en
 ---
 
@@ -92,3 +92,7 @@ The first edition makes operating knowledge available. Use in different situatio
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Organise knowledge so new functions can emerge
+
+Make reasons, evidence and relationships between capabilities reachable alongside their names. What sources reveal together can uncover a possibility before anyone can name a missing competence. When a known function is sufficient, go directly to its method.

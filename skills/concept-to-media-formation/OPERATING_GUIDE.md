@@ -29,3 +29,7 @@ A design guide being available does not show that its knowledge shaped the selec
 The direct work forms the semantic media field and produces entrusted artifacts through pertinent means. A meta relation appears when it develops a reusable representation method or composes the capacities needed for it.
 
 The relation is autological when a visual reveals that this method imposed a sequence, hierarchy or claim absent from the concept. Correcting the common meaning and representation changes how the next media field is formed.
+
+## Compare works developed from the same concept
+
+Name what should be recognisable in every work. Assess what a variation helps the audience understand through its particular medium and sequence.

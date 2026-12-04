@@ -1,7 +1,7 @@
 {
   "id": "dirigere-scene-cinematografiche",
   "name": "Cinematic Direction",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "state": "public_edition",
   "instruction_language": "en",
   "review_id": "39",
@@ -35,7 +35,7 @@
   "starter": "skills/cinematic-direction/START_CHAT_EN.txt",
   "examples": "skills/cinematic-direction/EXAMPLES.md",
   "presentation": "skills/cinematic-direction/presentation.json",
-  "package": "dist/cinematic-direction-0.1.2.zip",
+  "package": "dist/cinematic-direction-0.1.3.zip",
   "en": {
     "title": "Direct a scene through framing, camera and light",
     "subtitle": "Staging, viewpoint, camera and light make a scene’s relationships perceptible.",
@@ -46,7 +46,8 @@
     "examples": [
       "A plant changes the framing",
       "A rough world reveals an impossible shot",
-      "Stillness becomes the directing choice"
+      "Stillness becomes the directing choice",
+      "A glance towards an empty chair"
     ],
     "route": "/resources/dirigere-scene-cinematografiche/",
     "description": "Choose how to show the action so viewers can recognize space, gestures and meaningful changes."
@@ -61,7 +62,8 @@
     "examples": [
       "Una pianta cambia l’inquadratura",
       "Un mondo provvisorio rivela una ripresa impossibile",
-      "L’immobilità diventa scelta di regia"
+      "L’immobilità diventa scelta di regia",
+      "Uno sguardo verso una sedia vuota"
     ],
     "route": "/risorse/dirigere-scene-cinematografiche/",
     "description": "Scegli come mostrare l’azione perché lo spettatore possa riconoscere spazio, gesti e cambiamenti significativi."

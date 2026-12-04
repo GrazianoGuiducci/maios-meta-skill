@@ -12,3 +12,7 @@ Preserve the features that identify the character or object while its pose, view
 ## A gesture can improve the way performance is formed
 
 A discovered relation between pause, contact and meaning can change both this scene and the method that approaches another actor.
+
+## Try a variation on the same intention
+
+Compare two situations in which the character wants the same thing and knows something different. Check that the gesture fits their character and makes the new circumstance visible.

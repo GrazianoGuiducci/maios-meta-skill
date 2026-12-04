@@ -2,7 +2,7 @@
 name: meta-focus
 description: "Forma un orientamento condiviso per un lavoro complesso, collegando scopo, responsabili, conoscenze, mezzi e prossimo contributo utile. Quando inizi o riprendi un progetto con riferimenti sparsi, più specializzazioni o persone e AI che lavorano sullo stesso patrimonio."
 metadata:
-  version: 0.1.2
+  version: 0.1.3
   language: it
 ---
 
@@ -74,3 +74,7 @@ Restituisci la differenza riusabile alla competenza che deve operare diversament
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Collega il sapere già mentre si forma il compito
+
+Fai partecipare le fonti e le competenze capaci di cambiare la prima interpretazione. Se un contributo porta alla luce un’altra possibilità, rivedi il legame fra scopo, persone, conoscenza e mezzi prima di assegnare il lavoro. Quando basta una fonte già nota al progetto, usala direttamente.

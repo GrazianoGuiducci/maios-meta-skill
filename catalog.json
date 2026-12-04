@@ -6,7 +6,7 @@
     {
       "id": "meta-activity",
       "name": "Meta-Activity",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "state": "public_edition",
       "instruction_language": "en",
       "skill": "skills/meta-activity/SKILL.md",
@@ -15,7 +15,7 @@
       "examples": "skills/meta-activity/EXAMPLES.md",
       "presentation": "skills/meta-activity/presentation.json",
       "contexts": "skills/meta-activity/contexts.json",
-      "package": "dist/meta-activity-0.3.3.zip",
+      "package": "dist/meta-activity-0.3.4.zip",
       "it": {
         "route": "/risorse/meta-activity/",
         "title": "Creare e far evolvere attività AI dal contesto del proprio lavoro.",
@@ -27,10 +27,11 @@
         "use_examples": [
           "Cerca clienti, li contatta, monitora e notifica gli eventi.",
           "Monitora il sistema e agisce secondo le istruzioni.",
-          "Gestisce campagne social e caselle email."
+          "Gestisce campagne social e caselle email.",
+          "Una biblioteca raccoglie segnalazioni e prepara il bollettino"
         ],
         "format": "Competenza · guida · avvio in chat · esempi",
-        "status": "Edizione pubblica · 0.3.3"
+        "status": "Edizione pubblica · 0.3.4"
       },
       "en": {
         "route": "/resources/meta-activity/",
@@ -43,10 +44,11 @@
         "use_examples": [
           "Finds clients, contacts them, monitors and notifies you of events.",
           "Monitors the system and acts according to instructions.",
-          "Manages social campaigns and email inboxes."
+          "Manages social campaigns and email inboxes.",
+          "A library gathers notices and prepares its bulletin"
         ],
         "format": "Competence · guide · complete chat starter · examples in English and Italian",
-        "status": "Public edition · 0.3.3"
+        "status": "Public edition · 0.3.4"
       },
       "review_id": "00",
       "native_entry": "meta-activity",
@@ -78,7 +80,7 @@
     {
       "id": "continuita-del-lavoro-ai",
       "name": "Maintain Causal Task Continuity",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "01",
@@ -87,7 +89,7 @@
       "starter": "skills/maintain-causal-task-continuity/START_CHAT_EN.txt",
       "examples": "skills/maintain-causal-task-continuity/EXAMPLES.md",
       "presentation": "skills/maintain-causal-task-continuity/presentation.json",
-      "package": "dist/maintain-causal-task-continuity-0.3.3.zip",
+      "package": "dist/maintain-causal-task-continuity-0.3.4.zip",
       "it": {
         "route": "/risorse/continuita-del-lavoro-ai/",
         "title": "Riprendere un progetto con l’AI dopo un’interruzione",
@@ -99,9 +101,10 @@
         "examples": [
           "Riprende lo sviluppo di un’app conservando scelte e problemi ancora aperti.",
           "Continua una ricerca dopo il cambio di chat.",
-          "Passa una proposta commerciale a un altro assistente con obiettivo e ragioni delle scelte."
+          "Passa una proposta commerciale a un altro assistente con obiettivo e ragioni delle scelte.",
+          "Un nuovo assistente riprende la revisione di una guida"
         ],
-        "status": "Edizione pubblica · 0.3.3"
+        "status": "Edizione pubblica · 0.3.4"
       },
       "en": {
         "route": "/resources/continuita-del-lavoro-ai/",
@@ -114,9 +117,10 @@
         "examples": [
           "Resume app development with decisions and unresolved problems available.",
           "Continue research after changing chats.",
-          "Hand a business proposal to another assistant with its objective and reasons."
+          "Hand a business proposal to another assistant with its objective and reasons.",
+          "A new assistant resumes a guide review"
         ],
-        "status": "Public edition · 0.3.3"
+        "status": "Public edition · 0.3.4"
       },
       "native_entry": "maintain-causal-task-continuity",
       "default_language": "en",
@@ -278,7 +282,7 @@
     {
       "id": "organizzare-lavoro-complesso",
       "name": "Meta_Metodo",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "04",
@@ -287,7 +291,7 @@
       "starter": "skills/meta-metodo/START_CHAT_EN.txt",
       "examples": "skills/meta-metodo/EXAMPLES.md",
       "presentation": "skills/meta-metodo/presentation.json",
-      "package": "dist/meta-metodo-0.3.3.zip",
+      "package": "dist/meta-metodo-0.3.4.zip",
       "it": {
         "route": "/risorse/organizzare-lavoro-complesso/",
         "title": "Organizzare un lavoro complesso con l’AI",
@@ -299,9 +303,10 @@
         "examples": [
           "Collega ricerca, prodotto, offerta e comunicazione di un lancio.",
           "Organizza un progetto partendo da appunti esposti fuori ordine.",
-          "Rivede il metodo quando una nuova fonte cambia la domanda di ricerca."
+          "Rivede il metodo quando una nuova fonte cambia la domanda di ricerca.",
+          "Da un portale richiesto a un servizio accessibile"
         ],
-        "status": "Edizione pubblica · 0.3.3"
+        "status": "Edizione pubblica · 0.3.4"
       },
       "en": {
         "route": "/resources/organizzare-lavoro-complesso/",
@@ -314,9 +319,10 @@
         "examples": [
           "Connect research, product, offer and communication for a launch.",
           "Organise a project from notes presented out of order.",
-          "Revise the method when a new source changes the research question."
+          "Revise the method when a new source changes the research question.",
+          "From a portal request to an accessible service"
         ],
-        "status": "Public edition · 0.3.3"
+        "status": "Public edition · 0.3.4"
       },
       "native_entry": "meta-metodo",
       "default_language": "en",
@@ -346,7 +352,7 @@
     {
       "id": "fonti-segnali-conoscenza",
       "name": "Signal Intelligence",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "05",
@@ -355,7 +361,7 @@
       "starter": "skills/signal-intelligence/START_CHAT_EN.txt",
       "examples": "skills/signal-intelligence/EXAMPLES.md",
       "presentation": "skills/signal-intelligence/presentation.json",
-      "package": "dist/signal-intelligence-0.3.2.zip",
+      "package": "dist/signal-intelligence-0.3.3.zip",
       "it": {
         "route": "/risorse/fonti-segnali-conoscenza/",
         "title": "Trasformare fonti e segnali in conoscenza utile al progetto",
@@ -367,7 +373,8 @@
         "examples": [
           "Ricava da un paper una possibilità da approfondire nel prodotto.",
           "Collega feedback dei clienti e osservazioni tecniche.",
-          "Trasforma un errore di esecuzione in conoscenza utile al metodo."
+          "Trasforma un errore di esecuzione in conoscenza utile al metodo.",
+          "Un bibliotecario nota domande ricorrenti"
         ]
       },
       "en": {
@@ -381,7 +388,8 @@
         "examples": [
           "Develop a product possibility from a paper.",
           "Connect customer feedback with technical observations.",
-          "Turn an execution error into useful methodological knowledge."
+          "Turn an execution error into useful methodological knowledge.",
+          "A librarian notices recurring questions"
         ]
       },
       "native_entry": "signal-intelligence",
@@ -887,7 +895,7 @@
     {
       "id": "comprendere-lavoro-agente",
       "name": "UX-AI Kernel Design",
-      "version": "0.3.6",
+      "version": "0.3.7",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "13",
@@ -896,7 +904,7 @@
       "starter": "skills/ux-ai-kernel-design/START_CHAT_EN.txt",
       "examples": "skills/ux-ai-kernel-design/EXAMPLES.md",
       "presentation": "skills/ux-ai-kernel-design/presentation.json",
-      "package": "dist/ux-ai-kernel-design-0.3.6.zip",
+      "package": "dist/ux-ai-kernel-design-0.3.7.zip",
       "it": {
         "route": "/risorse/comprendere-lavoro-agente/",
         "title": "Comprendere e sviluppare il lavoro tra persone e AI",
@@ -912,7 +920,8 @@
           "Un risultato sui materiali apre una domanda sul modo d’indagarlo",
           "Il gruppo di un museo ha bisogno di un altro modo di confrontare le schede",
           "Chi guida il progetto riconosce una versione attribuita alla fonte sbagliata",
-          "Una domanda del pubblico cambia la spiegazione e l’indagine successiva"
+          "Una domanda del pubblico cambia la spiegazione e l’indagine successiva",
+          "Approfondire un corso e tornare alla scelta"
         ]
       },
       "en": {
@@ -930,7 +939,8 @@
           "A materials result opens a question about how to investigate it",
           "A museum team needs a different way to compare archive records",
           "A project owner notices a version attributed to the wrong source",
-          "A public question changes both the explanation and the next inquiry"
+          "A public question changes both the explanation and the next inquiry",
+          "Read about a course and return to the choice"
         ]
       },
       "native_entry": "ux-ai-kernel-design",
@@ -1226,7 +1236,7 @@
     {
       "id": "creare-comporre-competenze",
       "name": "Meta_Skill Semantic Kernel",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "18",
@@ -1235,7 +1245,7 @@
       "starter": "skills/meta-skill-semantic-kernel/START_CHAT_EN.txt",
       "examples": "skills/meta-skill-semantic-kernel/EXAMPLES.md",
       "presentation": "skills/meta-skill-semantic-kernel/presentation.json",
-      "package": "dist/meta-skill-semantic-kernel-0.3.4.zip",
+      "package": "dist/meta-skill-semantic-kernel-0.3.5.zip",
       "it": {
         "title": "Creare e comporre competenze per un sistema AI",
         "kind": "Kernel generativo di competenze",
@@ -1247,11 +1257,12 @@
           "Comporre ricerca e scrittura",
           "Il generatore corregge l’apprendimento da un esempio",
           "Un progetto di biblioteca, contributi diversi",
-          "Un archivio cambia la capacità che stava per formare"
+          "Un archivio cambia la capacità che stava per formare",
+          "Il registro dei suggerimenti diventa conoscenza utilizzabile"
         ],
         "route": "/risorse/creare-comporre-competenze/",
         "description": "Meta_Skill fa diventare sapere, esperienza e possibilità capacità utilizzabili e capaci di evolvere.",
-        "status": "Edizione pubblica · 0.3.4"
+        "status": "Edizione pubblica · 0.3.5"
       },
       "en": {
         "title": "Create and compose competences for an AI system",
@@ -1264,11 +1275,12 @@
           "Compose research and writing around the same question",
           "Let the generator correct how it learns from an example",
           "One library project, several contributions",
-          "An archive changes the competence it was about to form"
+          "An archive changes the competence it was about to form",
+          "A suggestion register becomes usable knowledge"
         ],
         "route": "/resources/creare-comporre-competenze/",
         "description": "Meta_Skill turns knowledge, experience and possibilities into operating capabilities that can evolve through use.",
-        "status": "Public edition · 0.3.4"
+        "status": "Public edition · 0.3.5"
       },
       "native_entry": "meta-skill-semantic-kernel",
       "default_language": "en",
@@ -1776,7 +1788,7 @@
     {
       "id": "sviluppare-possibilita-progetto",
       "name": "Situated Possibility Formation",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "26",
@@ -1810,7 +1822,7 @@
       "starter": "skills/situated-possibility-formation/START_CHAT_EN.txt",
       "examples": "skills/situated-possibility-formation/EXAMPLES.md",
       "presentation": "skills/situated-possibility-formation/presentation.json",
-      "package": "dist/situated-possibility-formation-0.1.1.zip",
+      "package": "dist/situated-possibility-formation-0.1.2.zip",
       "en": {
         "title": "Discover and develop possibilities for a project",
         "kind": "Generative competence",
@@ -1821,7 +1833,8 @@
           "A team's knowledge suggests a service",
           "A sketch becomes a design conversation",
           "A paper changes the question without taking over the project",
-          "Two equal readings open a question about representation"
+          "Two equal readings open a question about representation",
+          "A cooperative makes order handover reusable"
         ],
         "route": "/resources/sviluppare-possibilita-progetto/",
         "description": "Let intent, existing capabilities and new understanding shape a useful next movement."
@@ -1836,7 +1849,8 @@
           "Il sapere del gruppo suggerisce un servizio",
           "Uno schizzo diventa una conversazione progettuale",
           "Un paper cambia la domanda senza assorbire il progetto",
-          "Due letture uguali aprono una domanda sulla rappresentazione"
+          "Due letture uguali aprono una domanda sulla rappresentazione",
+          "Una cooperativa rende riusabile il passaggio degli ordini"
         ],
         "route": "/risorse/sviluppare-possibilita-progetto/",
         "description": "Intento, capacità presenti e nuova comprensione formano il prossimo movimento utile."
@@ -2182,7 +2196,7 @@
     {
       "id": "dal-concetto-ai-media",
       "name": "Concept-to-Media Formation",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "32",
@@ -2216,7 +2230,7 @@
       "starter": "skills/concept-to-media-formation/START_CHAT_EN.txt",
       "examples": "skills/concept-to-media-formation/EXAMPLES.md",
       "presentation": "skills/concept-to-media-formation/presentation.json",
-      "package": "dist/concept-to-media-formation-0.1.1.zip",
+      "package": "dist/concept-to-media-formation-0.1.2.zip",
       "en": {
         "title": "Turn a concept into a coherent family of media",
         "kind": "Editorial metacompetence",
@@ -2226,7 +2240,8 @@
         "examples": [
           "Show how a correction changes a later way of working.",
           "Develop an infographic and presentation from the same concept.",
-          "Form a real question sequence rather than depicting a static questionnaire."
+          "Form a real question sequence rather than depicting a static questionnaire.",
+          "Explain a service through an episode"
         ],
         "route": "/resources/dal-concetto-ai-media/",
         "description": "Connect meaning, a recognizable case and perceptual form across images, presentations and other expressions."
@@ -2240,7 +2255,8 @@
         "examples": [
           "Mostra come una correzione cambia il lavoro successivo.",
           "Forma infografica e presentazione dal medesimo concetto.",
-          "Progetta una sequenza di domande reale oltre all’immagine di un questionario."
+          "Progetta una sequenza di domande reale oltre all’immagine di un questionario.",
+          "Un servizio spiegato da un episodio"
         ],
         "route": "/risorse/dal-concetto-ai-media/",
         "description": "Collega significato, caso riconoscibile e forma percettiva fra immagini, presentazioni e altre espressioni."
@@ -2549,7 +2565,7 @@
     {
       "id": "presentare-sistemi-in-evoluzione",
       "name": "MAIOS Presentation Competence",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "37",
@@ -2583,7 +2599,7 @@
       "starter": "skills/maios-presentation-competence/START_CHAT_EN.txt",
       "examples": "skills/maios-presentation-competence/EXAMPLES.md",
       "presentation": "skills/maios-presentation-competence/presentation.json",
-      "package": "dist/maios-presentation-competence-0.1.6.zip",
+      "package": "dist/maios-presentation-competence-0.1.7.zip",
       "en": {
         "title": "Present a complex system’s capabilities and operation",
         "subtitle": "Connect identity, examples and sources in an explanation readers can navigate and explore.",
@@ -2597,7 +2613,8 @@
           "A diagram reveals a conceptual error",
           "A school office understands what to delegate to AI",
           "A maintenance cooperative explains how it will work with an assistant",
-          "A cooperative presents its catalogue service without memorizing the implementation"
+          "A cooperative presents its catalogue service without memorizing the implementation",
+          "A second meeting changes the focus"
         ],
         "route": "/resources/presentare-sistemi-in-evoluzione/",
         "description": "Connect identity, examples and sources in an explanation readers can navigate and explore.",
@@ -2616,7 +2633,8 @@
           "Un diagramma rivela un errore concettuale",
           "Una segreteria scolastica comprende che cosa delegare all’AI",
           "Una cooperativa di manutenzione presenta come lavorerà con un assistente",
-          "Una cooperativa presenta il servizio di catalogazione senza memorizzarne l’implementazione"
+          "Una cooperativa presenta il servizio di catalogazione senza memorizzarne l’implementazione",
+          "Un secondo incontro cambia il fuoco"
         ],
         "route": "/risorse/presentare-sistemi-in-evoluzione/",
         "description": "Collega identità, esempi e fonti in una spiegazione che permette al lettore di orientarsi e approfondire.",
@@ -2626,7 +2644,7 @@
     {
       "id": "scrivere-storie-per-il-cinema",
       "name": "Cinematic Screenwriting",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "38",
@@ -2660,7 +2678,7 @@
       "starter": "skills/cinematic-screenwriting/START_CHAT_EN.txt",
       "examples": "skills/cinematic-screenwriting/EXAMPLES.md",
       "presentation": "skills/cinematic-screenwriting/presentation.json",
-      "package": "dist/cinematic-screenwriting-0.1.2.zip",
+      "package": "dist/cinematic-screenwriting-0.1.3.zip",
       "en": {
         "title": "Write situations, actions and dialogue for a film",
         "subtitle": "Actions, choices and consequences form a story that can be seen and heard.",
@@ -2671,7 +2689,8 @@
         "examples": [
           "A robot notices something before it moves",
           "A discovery shapes a film for a museum",
-          "Montage reveals an unintended accusation"
+          "Montage reveals an unintended accusation",
+          "A key makes the choice possible"
         ],
         "route": "/resources/scrivere-storie-per-il-cinema/",
         "description": "From idea to scene: form what happens, the point of view and the change the viewer understands."
@@ -2686,7 +2705,8 @@
         "examples": [
           "Un robot si accorge di qualcosa prima di muoversi",
           "Una scoperta dà forma a un film per un museo",
-          "Il montaggio rivela un’accusa involontaria"
+          "Il montaggio rivela un’accusa involontaria",
+          "Una chiave rende possibile la scelta"
         ],
         "route": "/risorse/scrivere-storie-per-il-cinema/",
         "description": "Dall’idea alla scena: forma ciò che accade, il punto di vista e il cambiamento che lo spettatore comprende."
@@ -2695,7 +2715,7 @@
     {
       "id": "dirigere-scene-cinematografiche",
       "name": "Cinematic Direction",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "39",
@@ -2729,7 +2749,7 @@
       "starter": "skills/cinematic-direction/START_CHAT_EN.txt",
       "examples": "skills/cinematic-direction/EXAMPLES.md",
       "presentation": "skills/cinematic-direction/presentation.json",
-      "package": "dist/cinematic-direction-0.1.2.zip",
+      "package": "dist/cinematic-direction-0.1.3.zip",
       "en": {
         "title": "Direct a scene through framing, camera and light",
         "subtitle": "Staging, viewpoint, camera and light make a scene’s relationships perceptible.",
@@ -2740,7 +2760,8 @@
         "examples": [
           "A plant changes the framing",
           "A rough world reveals an impossible shot",
-          "Stillness becomes the directing choice"
+          "Stillness becomes the directing choice",
+          "A glance towards an empty chair"
         ],
         "route": "/resources/dirigere-scene-cinematografiche/",
         "description": "Choose how to show the action so viewers can recognize space, gestures and meaningful changes."
@@ -2755,7 +2776,8 @@
         "examples": [
           "Una pianta cambia l’inquadratura",
           "Un mondo provvisorio rivela una ripresa impossibile",
-          "L’immobilità diventa scelta di regia"
+          "L’immobilità diventa scelta di regia",
+          "Uno sguardo verso una sedia vuota"
         ],
         "route": "/risorse/dirigere-scene-cinematografiche/",
         "description": "Scegli come mostrare l’azione perché lo spettatore possa riconoscere spazio, gesti e cambiamenti significativi."
@@ -2764,7 +2786,7 @@
     {
       "id": "interpretare-personaggi-animati",
       "name": "Character & Object Performance",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "40",
@@ -2798,7 +2820,7 @@
       "starter": "skills/character-performance/START_CHAT_EN.txt",
       "examples": "skills/character-performance/EXAMPLES.md",
       "presentation": "skills/character-performance/presentation.json",
-      "package": "dist/character-performance-0.1.2.zip",
+      "package": "dist/character-performance-0.1.3.zip",
       "en": {
         "title": "Animate the gestures and reactions of characters and objects",
         "subtitle": "Gaze, pose, timing and contact make an animated action readable.",
@@ -2809,7 +2831,8 @@
         "examples": [
           "The robot sees before reaching",
           "An object can have weight without a face",
-          "A small gesture preserves identity"
+          "A small gesture preserves identity",
+          "Three panels for a caretaker"
         ],
         "route": "/resources/interpretare-personaggi-animati/",
         "description": "Connect identity, pose, timing and contact so the character’s action can be read within the scene."
@@ -2824,7 +2847,8 @@
         "examples": [
           "Il robot guarda prima di raggiungere",
           "Un oggetto ha peso anche senza volto",
-          "Un gesto piccolo conserva l’identità"
+          "Un gesto piccolo conserva l’identità",
+          "Tre vignette per una custode"
         ],
         "route": "/risorse/interpretare-personaggi-animati/",
         "description": "Collega identità, posa, tempo e contatto perché l’azione del personaggio sia leggibile nella scena."
@@ -2833,7 +2857,7 @@
     {
       "id": "comporre-montaggio-cinematografico",
       "name": "Film Montage",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "41",
@@ -2867,7 +2891,7 @@
       "starter": "skills/film-montage/START_CHAT_EN.txt",
       "examples": "skills/film-montage/EXAMPLES.md",
       "presentation": "skills/film-montage/presentation.json",
-      "package": "dist/film-montage-0.1.2.zip",
+      "package": "dist/film-montage-0.1.3.zip",
       "en": {
         "title": "Edit images and sound to form a film’s meaning",
         "subtitle": "Order, duration, cuts and sound shape the relations a viewer can perceive.",
@@ -2878,7 +2902,8 @@
         "examples": [
           "Changing order changes the discovery",
           "A juxtaposition invents a cause",
-          "Sound opens the next space"
+          "Sound opens the next space",
+          "A detail changes how we read a gesture"
         ],
         "route": "/resources/comporre-montaggio-cinematografico/",
         "description": "Choose order, duration and transitions through what the sequence lets the viewer discover."
@@ -2893,7 +2918,8 @@
         "examples": [
           "Cambiare ordine cambia la scoperta",
           "Un accostamento inventa una causa",
-          "Il suono apre lo spazio successivo"
+          "Il suono apre lo spazio successivo",
+          "Un dettaglio cambia la lettura del gesto"
         ],
         "route": "/risorse/comporre-montaggio-cinematografico/",
         "description": "Scegli ordine, durata e raccordi attraverso ciò che la sequenza fa scoprire allo spettatore."
@@ -2971,7 +2997,7 @@
     {
       "id": "collegare-competenze-al-lavoro",
       "name": "Meta-Focus",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "state": "public_edition",
       "instruction_language": "en",
       "review_id": "43",
@@ -3012,11 +3038,12 @@
           "A new room recomposes the exhibition’s work",
           "Two assistants change different contributions to one manual",
           "Resume an experiment when the available instrument changes",
-          "Shared knowledge changes both the project and its common method"
+          "Shared knowledge changes both the project and its common method",
+          "A technical source changes the exhibition assignment"
         ],
         "route": "/resources/collegare-competenze-al-lavoro/",
         "description": "Clarify who leads the work, which knowledge matters now and how to resume when the situation changes.",
-        "status": "Method in formation · 0.1.2"
+        "status": "Method in formation · 0.1.3"
       },
       "it": {
         "title": "Collegare competenze, persone e strumenti al lavoro da iniziare",
@@ -3029,18 +3056,19 @@
           "Una nuova sala ricompone il lavoro della mostra",
           "Due assistenti modificano contributi diversi allo stesso manuale",
           "Riprendere un esperimento quando cambia lo strumento disponibile",
-          "Un principio condiviso cambia il progetto e il metodo comune"
+          "Un principio condiviso cambia il progetto e il metodo comune",
+          "La fonte tecnica cambia il compito della mostra"
         ],
         "route": "/risorse/collegare-competenze-al-lavoro/",
         "description": "Chiarisci chi conduce il lavoro, quale sapere serve ora e come riprendere quando cambia la situazione.",
-        "status": "Metodo in formazione · 0.1.2"
+        "status": "Metodo in formazione · 0.1.3"
       },
       "skill": "skills/meta-focus/SKILL.md",
       "guide": "skills/meta-focus/README.md",
       "starter": "skills/meta-focus/START_CHAT_EN.txt",
       "examples": "skills/meta-focus/EXAMPLES.md",
       "presentation": "skills/meta-focus/presentation.json",
-      "package": "dist/meta-focus-0.1.2.zip"
+      "package": "dist/meta-focus-0.1.3.zip"
     },
     {
       "id": "dalla-sorgente-al-servizio",
@@ -3340,6 +3368,210 @@
       "examples": "skills/dnd-topology-evolution-guard/EXAMPLES.md",
       "presentation": "skills/dnd-topology-evolution-guard/presentation.json",
       "package": "dist/dnd-topology-evolution-guard-0.1.0.zip"
+    },
+    {
+      "id": "meta-excel",
+      "name": "Meta-Excel",
+      "version": "0.1.0",
+      "state": "public_edition",
+      "instruction_language": "en",
+      "review_id": "48",
+      "native_entry": "meta-excel",
+      "skill_name": "meta-excel",
+      "default_language": "en",
+      "license": "Apache-2.0",
+      "languages": {
+        "en": {
+          "skill": "skills/meta-excel/SKILL.md",
+          "guide": "skills/meta-excel/README.md",
+          "starter": "skills/meta-excel/START_CHAT_EN.txt",
+          "examples": "skills/meta-excel/EXAMPLES.md",
+          "operating_guide": "skills/meta-excel/OPERATING_GUIDE.md",
+          "installation": "skills/meta-excel/INSTALL.md",
+          "runtime_sources": []
+        },
+        "it": {
+          "skill": "skills/meta-excel/SKILL_IT.md",
+          "guide": "skills/meta-excel/README_IT.md",
+          "starter": "skills/meta-excel/AVVIO_CHAT_IT.txt",
+          "examples": "skills/meta-excel/ESEMPI_IT.md",
+          "operating_guide": "skills/meta-excel/GUIDA_OPERATIVA_IT.md",
+          "installation": "skills/meta-excel/INSTALL_IT.md",
+          "runtime_sources": []
+        }
+      },
+      "skill": "skills/meta-excel/SKILL.md",
+      "guide": "skills/meta-excel/README.md",
+      "starter": "skills/meta-excel/START_CHAT_EN.txt",
+      "examples": "skills/meta-excel/EXAMPLES.md",
+      "presentation": "skills/meta-excel/presentation.json",
+      "package": "dist/meta-excel-0.1.0.zip",
+      "it": {
+        "title": "Organizzare il lavoro in un foglio condiviso",
+        "subtitle": "Collega fonti, dati, eventi e attività al punto in cui servono per decidere.",
+        "kind": "Competenza operativa",
+        "domain": "Progettazione del lavoro con fogli di calcolo",
+        "does": "Rende un foglio utilizzabile come ambiente di lavoro, con criteri di lettura vicini alle informazioni e collegamenti alle fonti.",
+        "when": "Quando un gruppo tiene insieme un registro, decisioni e attività e vuole riprenderle senza ricostruire ogni volta il contesto.",
+        "examples": [
+          "Un laboratorio cambia data",
+          "Una risorsa diventa riutilizzabile"
+        ],
+        "route": "/risorse/meta-excel/",
+        "description": "Rende un foglio utilizzabile come ambiente di lavoro, con criteri di lettura vicini alle informazioni e collegamenti alle fonti.",
+        "status": "Edizione pubblica · 0.1.0"
+      },
+      "en": {
+        "title": "Organise work in a shared spreadsheet",
+        "subtitle": "Connect sources, data, events and tasks where people need them to decide.",
+        "kind": "Operating competence",
+        "domain": "Spreadsheet-based work design",
+        "does": "Makes a spreadsheet usable as a workspace, with reading criteria next to the relevant information and links back to sources.",
+        "when": "When a group needs to keep records, decisions and tasks together so it can pick up work without reconstructing the context.",
+        "examples": [
+          "A workshop changes date",
+          "A resource becomes reusable"
+        ],
+        "route": "/resources/meta-excel/",
+        "description": "Makes a spreadsheet usable as a workspace, with reading criteria next to the relevant information and links back to sources.",
+        "status": "Public edition · 0.1.0"
+      }
+    },
+    {
+      "id": "dai-video-al-lavoro",
+      "name": "YouTube Source-to-Result",
+      "version": "0.1.0",
+      "state": "public_edition",
+      "instruction_language": "en",
+      "review_id": "49",
+      "native_entry": "youtube-source-to-result",
+      "skill_name": "youtube-source-to-result",
+      "default_language": "en",
+      "license": "Apache-2.0",
+      "languages": {
+        "en": {
+          "skill": "skills/youtube-source-to-result/SKILL.md",
+          "guide": "skills/youtube-source-to-result/README.md",
+          "starter": "skills/youtube-source-to-result/START_CHAT_EN.txt",
+          "examples": "skills/youtube-source-to-result/EXAMPLES.md",
+          "operating_guide": "skills/youtube-source-to-result/OPERATING_GUIDE.md",
+          "installation": "skills/youtube-source-to-result/INSTALL.md",
+          "runtime_sources": []
+        },
+        "it": {
+          "skill": "skills/youtube-source-to-result/SKILL_IT.md",
+          "guide": "skills/youtube-source-to-result/README_IT.md",
+          "starter": "skills/youtube-source-to-result/AVVIO_CHAT_IT.txt",
+          "examples": "skills/youtube-source-to-result/ESEMPI_IT.md",
+          "operating_guide": "skills/youtube-source-to-result/GUIDA_OPERATIVA_IT.md",
+          "installation": "skills/youtube-source-to-result/INSTALL_IT.md",
+          "runtime_sources": []
+        }
+      },
+      "skill": "skills/youtube-source-to-result/SKILL.md",
+      "guide": "skills/youtube-source-to-result/README.md",
+      "starter": "skills/youtube-source-to-result/START_CHAT_EN.txt",
+      "examples": "skills/youtube-source-to-result/EXAMPLES.md",
+      "presentation": "skills/youtube-source-to-result/presentation.json",
+      "package": "dist/youtube-source-to-result-0.1.0.zip",
+      "it": {
+        "title": "Trasformare una fonte video in conoscenza utilizzabile",
+        "subtitle": "Collega ciò che hai potuto osservare nel video a una domanda, a un metodo o a un lavoro tuo.",
+        "kind": "Competenza operativa",
+        "domain": "Fonti audiovisive e apprendimento",
+        "does": "Fa partecipare video, trascrizioni e letture complementari a un risultato, conservando quale materiale sostiene ciascuna conclusione.",
+        "when": "Quando un video fa emergere una domanda o una possibilità di lavoro e vuoi capire che cosa puoi usarne con fondamento.",
+        "examples": [
+          "Dalla trascrizione a una prova",
+          "Un’altra lettura aiuta a cambiare un esempio"
+        ],
+        "route": "/risorse/dai-video-al-lavoro/",
+        "description": "Fa partecipare video, trascrizioni e letture complementari a un risultato, conservando quale materiale sostiene ciascuna conclusione.",
+        "status": "Edizione pubblica · 0.1.0"
+      },
+      "en": {
+        "title": "Turn a video source into usable knowledge",
+        "subtitle": "Connect what you could observe in a video to a question, a method or work of your own.",
+        "kind": "Operating competence",
+        "domain": "Audiovisual sources and learning",
+        "does": "Brings video, transcripts and complementary readings into a result while keeping the supporting material for each conclusion visible.",
+        "when": "When a video raises a question or opens a possibility and you want to understand which parts can reliably inform your work.",
+        "examples": [
+          "From a transcript to a trial",
+          "A second reading changes an example"
+        ],
+        "route": "/resources/dai-video-al-lavoro/",
+        "description": "Brings video, transcripts and complementary readings into a result while keeping the supporting material for each conclusion visible.",
+        "status": "Public edition · 0.1.0"
+      }
+    },
+    {
+      "id": "continuita-dei-servizi",
+      "name": "Service Lifecycle Continuity",
+      "version": "0.1.0",
+      "state": "public_edition",
+      "instruction_language": "en",
+      "review_id": "50",
+      "native_entry": "service-lifecycle-continuity",
+      "skill_name": "service-lifecycle-continuity",
+      "default_language": "en",
+      "license": "Apache-2.0",
+      "languages": {
+        "en": {
+          "skill": "skills/service-lifecycle-continuity/SKILL.md",
+          "guide": "skills/service-lifecycle-continuity/README.md",
+          "starter": "skills/service-lifecycle-continuity/START_CHAT_EN.txt",
+          "examples": "skills/service-lifecycle-continuity/EXAMPLES.md",
+          "operating_guide": "skills/service-lifecycle-continuity/OPERATING_GUIDE.md",
+          "installation": "skills/service-lifecycle-continuity/INSTALL.md",
+          "runtime_sources": []
+        },
+        "it": {
+          "skill": "skills/service-lifecycle-continuity/SKILL_IT.md",
+          "guide": "skills/service-lifecycle-continuity/README_IT.md",
+          "starter": "skills/service-lifecycle-continuity/AVVIO_CHAT_IT.txt",
+          "examples": "skills/service-lifecycle-continuity/ESEMPI_IT.md",
+          "operating_guide": "skills/service-lifecycle-continuity/GUIDA_OPERATIVA_IT.md",
+          "installation": "skills/service-lifecycle-continuity/INSTALL_IT.md",
+          "runtime_sources": []
+        }
+      },
+      "skill": "skills/service-lifecycle-continuity/SKILL.md",
+      "guide": "skills/service-lifecycle-continuity/README.md",
+      "starter": "skills/service-lifecycle-continuity/START_CHAT_EN.txt",
+      "examples": "skills/service-lifecycle-continuity/EXAMPLES.md",
+      "presentation": "skills/service-lifecycle-continuity/presentation.json",
+      "package": "dist/service-lifecycle-continuity-0.1.0.zip",
+      "it": {
+        "title": "Mantenere la continuità quando cambia un servizio",
+        "subtitle": "Collega scadenze, dipendenze e verifiche prima di rinnovare, sostituire o dismettere.",
+        "kind": "Competenza operativa",
+        "domain": "Continuità dei servizi",
+        "does": "Aiuta a riconoscere che cosa dipende da un servizio e quale prova permette di scegliere una transizione o mantenere il servizio attuale.",
+        "when": "Quando un servizio si avvicina al rinnovo, viene trasferito o deve lasciare posto a un’alternativa.",
+        "examples": [
+          "Una biblioteca cambia sistema di prenotazione",
+          "Il registro presenze è pronto prima della formazione"
+        ],
+        "route": "/risorse/continuita-dei-servizi/",
+        "description": "Aiuta a riconoscere che cosa dipende da un servizio e quale prova permette di scegliere una transizione o mantenere il servizio attuale.",
+        "status": "Edizione pubblica · 0.1.0"
+      },
+      "en": {
+        "title": "Keep work running when a service changes",
+        "subtitle": "Connect deadlines, dependencies and checks before renewing, replacing or retiring a service.",
+        "kind": "Operating competence",
+        "domain": "Service continuity",
+        "does": "Helps identify what relies on a service and what evidence supports switching or keeping the current service.",
+        "when": "When a service approaches renewal, is being transferred or needs to give way to an alternative.",
+        "examples": [
+          "A library changes its booking system",
+          "The attendance log is ready before training"
+        ],
+        "route": "/resources/continuita-dei-servizi/",
+        "description": "Helps identify what relies on a service and what evidence supports switching or keeping the current service.",
+        "status": "Public edition · 0.1.0"
+      }
     }
   ],
   "primary_language": "en",

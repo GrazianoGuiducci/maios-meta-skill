@@ -51,3 +51,7 @@ Lascia che scrittura, interpretazione e montaggio restituiscano differenze mentr
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Dirigi ciò che lo spettatore deve percepire
+
+Scegli inquadratura, luce, posizione e movimento in funzione dell’informazione che deve diventare percepibile. Controlla che l’attenzione passi al dettaglio utile e che le scelte visive mantengano l’identità dell’opera.

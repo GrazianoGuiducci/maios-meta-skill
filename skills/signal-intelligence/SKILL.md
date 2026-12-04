@@ -2,7 +2,7 @@
 name: signal-intelligence
 description: "Turn articles, papers, observations and emerging signals into source-linked project knowledge. Use when provenance, timing, contradictions or neglected relations can change a decision or the competence that will continue the work."
 metadata:
-  version: 0.3.2
+  version: 0.3.3
   language: en
 ---
 
@@ -46,3 +46,7 @@ Research can continue on request or inside an existing scheduled activity. This 
 ## Reachable operating knowledge
 
 Read [OPERATING_GUIDE.md](OPERATING_GUIDE.md) as part of this method when forming the work. It carries the practical knowledge, decision relations and available means for this capability. The complete chat starter includes this knowledge and worked examples, so it remains usable without private sources. Preserve the public source identity and adapt through the recipient's actual means.
+
+## From lived experience to a capability
+
+Record what someone noticed at work, when it happens and what helped them act. Compare it with available sources and other experiences. If a useful criterion emerges, try it on the next case and return it to whoever maintains the method.

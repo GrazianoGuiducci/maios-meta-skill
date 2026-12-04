@@ -54,3 +54,7 @@ Uno stesso evento può insegnare al dominio del progetto e a un metodo più gene
 La risorsa condivide un metodo in formazione. I suoi primi esercizi sorgenti mostrano raccordi situati fra compiti e competenze; non costituiscono una prova di avvio automatico, coordinamento universale o riduzione misurata dei tempi. I casi qui descritti e l’esplorazione sono illustrativi.
 
 Puoi usarlo senza adottare un nuovo sistema: fai continuare la guida e le competenze che già possiedi. Un uso diverso potrà mostrare dove il collegamento aiuta e dove deve cambiare.
+
+## Metti alla prova il primo gesto
+
+Controlla quale scelta concreta cambia grazie a una fonte appena incontrata. Conserva la ragione nel punto del progetto che la userà. Un orientamento breve può rendere raggiungibile il dettaglio senza ritardare la parte del lavoro già determinata.

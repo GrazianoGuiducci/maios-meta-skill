@@ -24,3 +24,7 @@ Due tracce visivamente uguali possono derivare da stati differenti che la rappre
 Il lavoro diretto forma una possibilità o una condizione abilitante. La relazione meta emerge quando diventa necessaria una nuova competenza, un metodo di formazione della domanda o una diversa composizione delle fonti.
 
 La relazione è autologica quando questa competenza riconosce che il primo filtro escludeva il sapere capace di cambiarlo. La correzione raggiunge il modo in cui saranno riconosciute altre possibilità, conservando le determinazioni presenti utili.
+
+## Conserva il sapere presso chi può riusarlo
+
+Tieni collegati risultati attesi, capacità effettivamente esercitate e condizioni ancora aperte. Se un nuovo caso cambia il metodo, restituisci quella differenza a chi mantiene la capacità.

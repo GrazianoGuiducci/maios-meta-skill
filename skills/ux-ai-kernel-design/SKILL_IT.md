@@ -2,7 +2,7 @@
 name: ux-ai-kernel-design
 description: "Rende utilizzabile il rapporto fra comprensione umana e lavoro dell’AI, lasciando che le difficoltà di quel rapporto cambino il lavoro, i metodi e le domande di ricerca. Quando una persona deve comprendere o guidare il lavoro dell’AI, oppure una scoperta apre domande su come diventare comprensione utilizzabile."
 metadata:
-  version: 0.3.6
+  version: 0.3.7
   language: it
 ---
 
@@ -109,3 +109,7 @@ Il lavoro quotidiano può insegnare gradualmente come partecipare al sistema. La
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Offri il dettaglio quando aiuta a scegliere
+
+Mostra le informazioni che servono per orientarsi, riconoscere una conseguenza e decidere adesso. Rendi raggiungibili esempio, prova o spiegazione ulteriore quando aiutano il gesto. Riduci il sostegno quando la persona sa proseguire e conserva il punto da cui ha aperto l’approfondimento.

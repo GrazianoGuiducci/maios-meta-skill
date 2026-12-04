@@ -1,0 +1,67 @@
+
+# Meta-Excel
+
+Makes a spreadsheet usable as a workspace, with reading criteria next to the relevant information and links back to sources.
+
+Connect sources, data, events and tasks where people need them to decide.
+
+## A workshop changes date
+
+A cultural centre reschedules a workshop. The event row records the change and links to the calendar as its source. The task view shows that the invitation needs revision. Existing registrations remain where they are. In the example workbook, change the revision status and compare the open-task total with the underlying rows.
+
+Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants.
+
+## Follow a real decision
+
+Identify a decision people need to make, which information it depends on and where it happens today. Start with an existing sheet when it fits. Separate observations from calculated views, proposals from decisions, and appointments from their resulting tasks.
+
+
+## Connect regions and criteria
+
+Use identifiers where they help people recover a relationship. A task row can link to the source behind it and the event that makes it urgent. Place a useful criterion next to the decision, such as when a resource is ready. A summary should keep its supporting rows reachable.
+
+
+## Evolve the sheet in use
+
+Try a change with fictional data or in an authorised copy. Preserve formulas, units, permissions, concurrent contributions and references. When the situation changes, update the relevant row or criterion. Confirm writes to sources or external effects when they fall beyond the assignment.
+
+## Continue through the actual project
+
+Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants.
+
+## Operating knowledge
+
+Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+
+# Meta-Excel — practical operating knowledge
+
+## A useful check
+
+Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants.
+
+
+## Use the example workbook
+
+Open examples/workshop-en.xlsx from the kit. The workbook contains fictional data. Change the status of T-02, compare the open-task total with the register and follow its link to source F-02.
+
+## What continues in the work
+
+Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants.
+
+
+# Worked examples
+
+Illustrative cases. Conditions, decisions and continuation are supplied to teach the method; these are not reports of customer results.
+
+## A workshop changes date
+
+A cultural centre reschedules a workshop. The event row records the change and links to the calendar as its source. The task view shows that the invitation needs revision. Existing registrations remain where they are. In the example workbook, change the revision status and compare the open-task total with the underlying rows.
+
+
+## A resource becomes reusable
+
+A short guide was prepared for an event. Someone finds it useful for orienting a new group. The team records what it helped with and links the reuse criterion in the resource register. If the audience changes, the guide remains available and the criterion can be revisited.
+
+
+My assignment, sources, existing work, available means and requested result:

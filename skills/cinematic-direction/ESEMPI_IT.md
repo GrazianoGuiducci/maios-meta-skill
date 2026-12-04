@@ -15,3 +15,7 @@ Una camera proposta passa dietro un oggetto fornito come immagine piatta. La sce
 ## L’immobilità diventa scelta di regia
 
 La scena chiede di notare una sedia vuota dopo una conversazione. Un’orbita sposterebbe l’attenzione sulla tecnica. Mantieni il quadro e lascia che la durata renda percepibile l’assenza. Montaggio comprende quando uscire; scrittura conserva il significato nella storia. La stessa camera può muoversi altrove: il sapere riguarda attenzione e conseguenza, oltre uno stile fisso.
+
+## Uno sguardo verso una sedia vuota
+
+Una persona smette di parlare e guarda la sedia accanto. La regia mantiene visibili lo sguardo e la sedia abbastanza a lungo da rendere percepibile la relazione, poi lascia spazio alla risposta.

@@ -38,3 +38,7 @@ Se una checklist migliora, cambia il metodo con cui la cooperativa lavora con l�
 Una cooperativa presenta un servizio che confronta schede d’archivio. Chi la rappresenta conosce il valore della provenienza ma non deve memorizzare la struttura delle cartelle dell’assistente. Nell’esercitazione, l’AI aiuta a dire una relazione completa: confrontare le due schede con le loro fonti e conservare perché una correzione cambi il confronto successivo. Visual ed esempio scelti sostengono quel nesso; le fonti tecniche restano raggiungibili. Il caso è illustrativo.
 
 Un partecipante chiede come il servizio distingua una correzione approvata da una proposta. Il relatore mantiene la direzione mentre l’assistente raggiunge fonte e riscontro pertinenti, se i mezzi sono disponibili. La domanda può rivelare una capacità mancante, invece di richiedere una risposta inventata. Chi possiede il progetto comprende allora l’oggetto cambiato; la competenza di presentazione conserva un ponte utile. Spiegazione pronunciata, comprensione del destinatario e servizio installato mantengono stati distinti. Non viene attribuito un risultato a una presentazione pubblica o a un cliente.
+
+## Un secondo incontro cambia il fuoco
+
+In un primo incontro su un servizio di manutenzione emerge che il gruppo comprende già il quadro generale e vuole sapere chi può aggiornare i dati. Il secondo incontro parte da un aggiornamento concreto e dai ruoli coinvolti. La mappa generale resta disponibile.

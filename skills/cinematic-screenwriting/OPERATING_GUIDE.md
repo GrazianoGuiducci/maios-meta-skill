@@ -12,3 +12,7 @@ A fragment can reveal the larger story’s question, and a larger structure can 
 ## The scene can change how scenes are written
 
 A practical discovery about point of view or authored intention can improve both this screenplay and the method that forms the next one.
+
+## Ellipsis and the next action
+
+You can omit a step when the next choice remains understandable. Make the connection perceptible through a gesture, object or consequence.

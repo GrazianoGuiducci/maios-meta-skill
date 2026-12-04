@@ -2,7 +2,7 @@
 name: maintain-causal-task-continuity
 description: "Preserve intent, decision reasons, operating knowledge and the current continuation of work. Use across sessions, context reduction, interruptions, collaborator handoffs or project reentry."
 metadata:
-  version: 0.3.3
+  version: 0.3.4
   language: en
 ---
 
@@ -66,3 +66,7 @@ A written guide makes knowledge available. A later, different case can show whet
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Prepare a deliberate handoff to a new session
+
+From the current state of work, make intent, settled decisions, the next choice and the complete operational units that can change it reachable. Walk through the entry with the means the next recipient will actually have. A short guide leads to the sources and method that explain the decisions. Use chronology to recover a missing relationship.

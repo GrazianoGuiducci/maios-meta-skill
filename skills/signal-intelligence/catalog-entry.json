@@ -1,7 +1,7 @@
 {
   "id": "fonti-segnali-conoscenza",
   "name": "Signal Intelligence",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "state": "public_edition",
   "instruction_language": "en",
   "review_id": "05",
@@ -10,7 +10,7 @@
   "starter": "skills/signal-intelligence/START_CHAT_EN.txt",
   "examples": "skills/signal-intelligence/EXAMPLES.md",
   "presentation": "skills/signal-intelligence/presentation.json",
-  "package": "dist/signal-intelligence-0.3.2.zip",
+  "package": "dist/signal-intelligence-0.3.3.zip",
   "it": {
     "route": "/risorse/fonti-segnali-conoscenza/",
     "title": "Trasformare fonti e segnali in conoscenza utile al progetto",
@@ -22,7 +22,8 @@
     "examples": [
       "Ricava da un paper una possibilità da approfondire nel prodotto.",
       "Collega feedback dei clienti e osservazioni tecniche.",
-      "Trasforma un errore di esecuzione in conoscenza utile al metodo."
+      "Trasforma un errore di esecuzione in conoscenza utile al metodo.",
+      "Un bibliotecario nota domande ricorrenti"
     ]
   },
   "en": {
@@ -36,7 +37,8 @@
     "examples": [
       "Develop a product possibility from a paper.",
       "Connect customer feedback with technical observations.",
-      "Turn an execution error into useful methodological knowledge."
+      "Turn an execution error into useful methodological knowledge.",
+      "A librarian notices recurring questions"
     ]
   },
   "native_entry": "signal-intelligence",

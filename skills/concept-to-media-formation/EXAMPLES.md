@@ -24,3 +24,7 @@ An association is preparing a guide to working with AI across cultural activitie
 The assistant returns to the document’s central relationship: a person brings work and sources, an assistant uses relevant methods, and useful learning can change later work. The cover makes that relationship approachable with a short title and a legible subject; the internal pages explain mechanisms and conditions. A classroom scene is one possible use, not the domain of the general method. The production handoff carries the selected identity, exact text and source relation rather than only asking for an attractive professional image.
 
 If production is entrusted, the team renders the candidate and reads the actual cover. With a fresh recipient, it asks what work they recognize before explaining the intended answer. A confusing reading changes the brief while retaining the appreciated colour relationship. The editable source lets the correction reach the PDF and web cover. This does not prove that every reader understands the whole method or prescribe the same scene for another guide.
+
+## Explain a service through an episode
+
+In a short film a visitor takes the wrong entrance, finds a useful sign and reaches the gallery. In a printed guide a map with a starting point and the relevant choice makes the same relationship perceptible.

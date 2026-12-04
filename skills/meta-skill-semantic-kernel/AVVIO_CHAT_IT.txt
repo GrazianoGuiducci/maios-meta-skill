@@ -294,5 +294,16 @@ if __name__ == "__main__":
 }
 ```
 
+## Organizza il sapere per far emergere funzioni
+
+Rendi raggiungibili le ragioni, le prove e le relazioni fra capacità, oltre ai loro nomi. Una possibilità può emergere da ciò che le fonti mettono in relazione prima che qualcuno sappia nominare una competenza mancante. Quando una funzione è già identificata e sufficiente, raggiungi direttamente il suo metodo.
+
+## Distingui la mappa dalla capacità esercitata
+
+Una mappa aiuta a trovare il sapere. Per verificare che abbia contribuito, osserva quale decisione o risultato ha cambiato nel compito. Se la capacità era già presente, migliora il collegamento che la rende utilizzabile. Se emerge un saper fare distinto, forma un metodo esercitabile e conserva le condizioni della prova.
+
+## Il registro dei suggerimenti diventa conoscenza utilizzabile
+
+Una cooperativa cerca un modo per classificare i suggerimenti. Mettendo in relazione suggerimenti, decisioni e verifiche emerge una funzione più utile: ritrovare quando una decisione va riesaminata. Il gruppo prova il metodo su due decisioni con condizioni diverse e collega il sapere alla guida già usata durante le revisioni.
 
 Il mio incarico, le fonti, il lavoro esistente, i mezzi disponibili e il risultato richiesto:

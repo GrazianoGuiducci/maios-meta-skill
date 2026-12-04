@@ -88,5 +88,16 @@ A report contains a worker leaving a room and a machine stopping later, with no 
 
 A quiet workshop shot is followed by an outdoor scene. Introducing the outdoor sound before the cut can make the next space anticipated; carrying workshop sound over the new image can preserve a different continuity. Try the relation with actual sound or a clearly provisional cue and observe what the viewer can infer. If silence carries the intended transition better, retain it. A sound bridge is a useful possibility rather than a required track.
 
+## Edit the order in which knowledge forms
+
+Connect images, sounds and ellipses through what viewers can understand from their juxtaposition. Check when they can read the premise that makes the next action understandable.
+
+## Test the cut as a relationship
+
+Move one shot and compare what viewers can understand before and after the change. Choose the order that serves the scene and keep observations that help with later edits.
+
+## A detail changes how we read a gesture
+
+A technician shuts down a machine. A shot of a maintenance notice before the action makes the reason clear. After the action, the shot answers a question the action raised.
 
 My assignment, sources, existing work, available means and requested result:

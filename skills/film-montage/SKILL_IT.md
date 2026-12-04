@@ -56,3 +56,7 @@ Restituisci qui significato temporale e al medium produttivo codifica, riproduci
 ## Sapere operativo
 
 Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md. Senza accesso ai file usa AVVIO_CHAT_IT.txt completo. Il metodo si compone con le competenze complementari del progetto; strumenti effettivi, persistenza ed effetti autorizzati appartengono al ricevente.
+
+## Monta l’ordine in cui nasce la conoscenza
+
+Collega immagini, suoni ed ellissi secondo ciò che lo spettatore può capire dal loro accostamento. Controlla quando diventa leggibile la premessa che rende comprensibile il gesto successivo.

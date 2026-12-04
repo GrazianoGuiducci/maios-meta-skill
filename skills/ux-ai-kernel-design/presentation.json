@@ -13,7 +13,8 @@
       "Un risultato sui materiali apre una domanda sul modo d’indagarlo",
       "Il gruppo di un museo ha bisogno di un altro modo di confrontare le schede",
       "Chi guida il progetto riconosce una versione attribuita alla fonte sbagliata",
-      "Una domanda del pubblico cambia la spiegazione e l’indagine successiva"
+      "Una domanda del pubblico cambia la spiegazione e l’indagine successiva",
+      "Approfondire un corso e tornare alla scelta"
     ],
     "intro": [
       "Un assistente può produrre un buon risultato lasciando la persona senza orientamento. Questa competenza rende comprensibili le relazioni che cambiano il lavoro nel momento in cui servono.",
@@ -64,6 +65,10 @@
       {
         "title": "Il primo incontro deve far riconoscere lavoro e primo passo",
         "body": "Nome pubblico, titolo, descrizione e prima azione devono permettere a una persona estranea al progetto di riconoscere che cosa riceve e quando può servirle. Spiega istruzioni, esempi, materiali e azioni disponibili attraverso quel lavoro reale. Togliere un acronimo o scegliere una parola comune non stabilisce comprensione. Metadati, immagini e didascalie conservano lo stesso soggetto quando partecipano. Espressione editoriale, costruzione percettiva e fatti del prodotto mantengono i rispettivi responsabili; rileggere la pagina prova testo e percorso presenti, non la comprensione di un’altra persona."
+      },
+      {
+        "title": "Offri il dettaglio quando aiuta a scegliere",
+        "body": "Mostra le informazioni che servono per orientarsi, riconoscere una conseguenza e decidere adesso. Rendi raggiungibili esempio, prova o spiegazione ulteriore quando aiutano il gesto. Riduci il sostegno quando la persona sa proseguire e conserva il punto da cui ha aperto l’approfondimento."
       }
     ],
     "depth": {
@@ -112,6 +117,10 @@
       {
         "title": "Il primo incontro deve far riconoscere lavoro e primo passo",
         "body": "Nome pubblico, titolo, descrizione e prima azione devono permettere a una persona estranea al progetto di riconoscere che cosa riceve e quando può servirle. Spiega istruzioni, esempi, materiali e azioni disponibili attraverso quel lavoro reale. Togliere un acronimo o scegliere una parola comune non stabilisce comprensione. Metadati, immagini e didascalie conservano lo stesso soggetto quando partecipano. Espressione editoriale, costruzione percettiva e fatti del prodotto mantengono i rispettivi responsabili; rileggere la pagina prova testo e percorso presenti, non la comprensione di un’altra persona."
+      },
+      {
+        "title": "Offri il dettaglio quando aiuta a scegliere",
+        "body": "Mostra le informazioni che servono per orientarsi, riconoscere una conseguenza e decidere adesso. Rendi raggiungibili esempio, prova o spiegazione ulteriore quando aiutano il gesto. Riduci il sostegno quando la persona sa proseguire e conserva il punto da cui ha aperto l’approfondimento."
       }
     ],
     "knowledge": [
@@ -130,6 +139,10 @@
       {
         "title": "Il primo incontro deve far riconoscere lavoro e primo passo",
         "body": "Nome pubblico, titolo, descrizione e prima azione devono permettere a una persona estranea al progetto di riconoscere che cosa riceve e quando può servirle. Spiega istruzioni, esempi, materiali e azioni disponibili attraverso quel lavoro reale. Togliere un acronimo o scegliere una parola comune non stabilisce comprensione. Metadati, immagini e didascalie conservano lo stesso soggetto quando partecipano. Espressione editoriale, costruzione percettiva e fatti del prodotto mantengono i rispettivi responsabili; rileggere la pagina prova testo e percorso presenti, non la comprensione di un’altra persona."
+      },
+      {
+        "title": "Osserva orientamento e comprensione",
+        "body": "Verifica che i controlli funzionino con i mezzi del destinatario e che la persona possa riprendere il lavoro. In una prova con una persona, chiedile di spiegare la scelta e di applicarla a un caso vicino. La riuscita dei controlli e la comprensione rispondono a domande diverse."
       }
     ],
     "worked_examples": [
@@ -144,6 +157,10 @@
       {
         "title": "Una domanda del pubblico cambia la spiegazione e l’indagine successiva",
         "body": "Una ricercatrice prepara una spiegazione breve con un assistente. Conosce la ricerca ma vuole essere aiutata a scegliere una relazione da esprimere con parole proprie. L’assistente sostiene un esempio e conserva le fonti approfondibili, invece di richiedere un catalogo di metodi interni.\n\nNell’incontro illustrativo un partecipante chiede quale osservazione distinguerebbe due interpretazioni. La domanda cambia ciò che ora serve spiegare e può aprire un’indagine con chi possiede il sapere scientifico. La relatrice può imparare un ponte migliore; il partecipante può apportare una distinzione; il metodo di presentazione dell’assistente può conservare perché quella domanda conta. Un’esercitazione riuscita, la comprensione effettiva del partecipante e un nuovo esperimento compiuto restano osservazioni distinte. Non viene attribuito un risultato a un incontro reale."
+      },
+      {
+        "title": "Approfondire un corso e tornare alla scelta",
+        "body": "Una persona confronta due corsi e vuole capire come funziona il laboratorio. Apre una scheda con un esempio concreto e può proseguire alla guida. La chiusura o il ritorno dalla guida la riportano alla stessa scelta, anche dopo aver usato l’indice. Chi verifica l’interfaccia prova anche tastiera e schermo piccolo."
       }
     ]
   },
@@ -161,7 +178,8 @@
       "A materials result opens a question about how to investigate it",
       "A museum team needs a different way to compare archive records",
       "A project owner notices a version attributed to the wrong source",
-      "A public question changes both the explanation and the next inquiry"
+      "A public question changes both the explanation and the next inquiry",
+      "Read about a course and return to the choice"
     ],
     "intro": [
       "An assistant can produce a useful result while leaving the person disoriented. This competence makes the relations that change the work understandable when they matter.",
@@ -212,6 +230,10 @@
       {
         "title": "Make the first encounter identify the work and the first step",
         "body": "A public name, heading, description and first action should let an unfamiliar person recognize what they receive and when it can help. Explain instructions, examples, materials and available actions through that actual work. Removing an acronym or using an ordinary word does not establish understanding. Keep metadata, images and captions attached to the same subject where they participate. Editorial expression, perceptual construction and product facts retain their respective owners; a rereading of the page proves its present wording and path, not another person’s comprehension."
+      },
+      {
+        "title": "Offer detail when it helps someone choose",
+        "body": "Show the information needed to orient, recognise a consequence and decide now. Make an example, test or fuller explanation reachable when it helps the person act. Reduce support when the person can continue and preserve the point where they opened the detail."
       }
     ],
     "depth": {
@@ -260,6 +282,10 @@
       {
         "title": "Make the first encounter identify the work and the first step",
         "body": "A public name, heading, description and first action should let an unfamiliar person recognize what they receive and when it can help. Explain instructions, examples, materials and available actions through that actual work. Removing an acronym or using an ordinary word does not establish understanding. Keep metadata, images and captions attached to the same subject where they participate. Editorial expression, perceptual construction and product facts retain their respective owners; a rereading of the page proves its present wording and path, not another person’s comprehension."
+      },
+      {
+        "title": "Offer detail when it helps someone choose",
+        "body": "Show the information needed to orient, recognise a consequence and decide now. Make an example, test or fuller explanation reachable when it helps the person act. Reduce support when the person can continue and preserve the point where they opened the detail."
       }
     ],
     "knowledge": [
@@ -278,6 +304,10 @@
       {
         "title": "Make the first encounter identify the work and the first step",
         "body": "A public name, heading, description and first action should let an unfamiliar person recognize what they receive and when it can help. Explain instructions, examples, materials and available actions through that actual work. Removing an acronym or using an ordinary word does not establish understanding. Keep metadata, images and captions attached to the same subject where they participate. Editorial expression, perceptual construction and product facts retain their respective owners; a rereading of the page proves its present wording and path, not another person’s comprehension."
+      },
+      {
+        "title": "Observe orientation and understanding",
+        "body": "Check that the controls work with the recipient’s means and that the person can resume the work. In a session with a participant, ask them to explain the choice and apply it in a nearby case. Working controls and understanding answer different questions."
       }
     ],
     "worked_examples": [
@@ -292,6 +322,10 @@
       {
         "title": "A public question changes both the explanation and the next inquiry",
         "body": "A researcher rehearses a short explanation with an assistant. They understand the research but want help selecting one relation they can express in their own words. The assistant supports an example and keeps deeper sources reachable, rather than requiring a catalogue of internal methods.\n\nDuring the illustrative meeting a participant asks which observation would distinguish two interpretations. The question changes what now needs explaining and may open a new inquiry with the research owner. The speaker can learn a better bridge; the participant can contribute a distinction; the assistant’s presenting method can learn why that question mattered. A successful rehearsal, the participant’s actual understanding and a completed new experiment remain separate observations. No result of a real meeting is claimed."
+      },
+      {
+        "title": "Read about a course and return to the choice",
+        "body": "Someone comparing two courses wants to understand the workshop. They open a card with a concrete example and can continue to the full guide. Closing the card or returning from the guide brings them back to the same decision, even after using the contents. The interface review includes keyboard and small-screen use."
       }
     ]
   }

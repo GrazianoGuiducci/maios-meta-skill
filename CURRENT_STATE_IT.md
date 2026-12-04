@@ -1,3 +1,7 @@
+# Edizioni portabili — 4 dicembre 2026
+
+Il catalogo riunisce 51 competenze e tre attività programmate. Tre nuovi kit riguardano fogli condivisi, fonti audiovisive e continuità dei servizi. Quattordici edizioni esistenti ricevono sapere operativo e casi sviluppati. Ogni kit comprende metodo, guide e avvii completi in italiano e inglese. I pacchetti precedenti restano disponibili con la loro versione.
+
 # Formazione risorse 0.3.6 e Aggiornamenti secondari 0.2.3 — 3 novembre 2026
 
 La competenza selezionata distingue spiegazione umana e avvio completo per il LLM, porta la sicurezza nelle trasformazioni di metadati, file e markup e conserva incarico e fase delle attività. L’AP conserva lo standard espressivo del progetto e le esclusioni esplicite durante gli aggiornamenti indipendenti. Tre nuovi casi illustrativi sono adattabili oltre il progetto sorgente. Metodi, esempi e archivi precedenti restano disponibili; le altre due AP e i kernel primari sono conservati. L’edizione sorgente non prova esercizio ricorrente o uso indipendente del ricevente.

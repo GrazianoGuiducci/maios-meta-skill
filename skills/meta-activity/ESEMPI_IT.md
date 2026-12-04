@@ -210,3 +210,7 @@ Quando coinvolgere la persona: Una risultante utile, una scelta o una differenza
 **Una condizione cambiata:** Se un altro redattore modifica il job fra acquisizione e rilettura, conserva entrambe le osservazioni e riconcilia il controller corrente anziché ripristinare la prima copia sopra quel contributo. Se l'accesso all'archivio privato fallisce dopo la modifica del job, indica backup pendente con versione osservata e destinazione esatte. Un ricevente autorizzato può completare da una lettura fresca; non può dichiarare una cattura precedente mai avvenuta.
 
 **Continuazione:** Il bollettino seguente usa il metodo rivisto attraverso il job reale. Se il personale seleziona poi un recupero, confronta le istruzioni conservate con intento attuale e messaggi già consegnati prima di ripristinare. Un'attività deliberatamente in pausa resta tale finché non viene affidata l'azione corrispondente. Le copie rendono recuperabili le configurazioni osservate; non provano produzione o consegna di un bollettino. Il caso è illustrativo e si adatta ad altri domini e controller.
+
+## Una biblioteca raccoglie segnalazioni e prepara il bollettino
+
+Un’attività raccoglie le variazioni di orario e marca quali sono confermate. La redazione del bollettino legge il deposito condiviso e prepara una bozza con le sole variazioni confermate. Se manca la conferma di un evento, conserva la domanda per il responsabile e completa il resto. La pubblicazione segue la decisione del responsabile.

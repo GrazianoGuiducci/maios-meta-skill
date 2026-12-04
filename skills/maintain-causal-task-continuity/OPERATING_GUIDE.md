@@ -31,3 +31,7 @@ A review has completed three resources and named three for a later selection. Ke
 The direct work is to let a project continue. A meta relation becomes relevant when experience changes how a competence organises the knowledge needed for subsequent work.
 
 The relation is autological when continuity considers its own way of preserving knowledge: if a summary retained the result but lost the reason for a decision, the method can learn to make that reason accessible. This does not amount to unlimited memory or autonomous execution.
+
+## Test resumption away from the original conversation
+
+Give the new session the handoff and accessible sources. Ask for the first useful action and which new information would change it. Observe whether it can do the work while preserving the reasoning already established. If a link is missing, repair the entry, source or transfer where the gap arose.

@@ -38,3 +38,7 @@ If a checklist improves, the cooperative’s method of working with AI changes. 
 A cooperative introduces a service that compares archive records. Its spokesperson knows why provenance matters but does not need to memorize the assistant’s folder structure. In rehearsal, the assistant helps them say one complete relation: compare the two records with their sources, and preserve why a correction changes the next comparison. The selected visual and example support that relation; technical sources remain reachable. This is an illustrative exercise.
 
 A participant asks how the service distinguishes an approved correction from a suggestion. The spokesperson keeps direction while the assistant reaches the relevant source and observation, if those means are available. The question can reveal a missing capability, rather than requiring an invented answer. The project owner then understands the changed object; the presenting competence learns a useful bridge. A spoken explanation, a listener’s understanding and an installed service retain separate states. No public performance or client result is claimed.
+
+## A second meeting changes the focus
+
+At a first meeting on a maintenance service, the group already understands the overview and wants to know who can update the data. The follow-up starts with a concrete update and the roles involved. The overview remains available.

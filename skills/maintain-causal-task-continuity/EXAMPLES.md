@@ -26,3 +26,7 @@ The price assumes a fixed delivery location; a flexible location remains an open
 ## A library prepares, continues and shares a workshop method
 
 The library changes facilitator while preparing an accessible reading workshop. Its current entry reaches why two interpretations will be compared, which excerpts are permitted and how multilingual participation can change the next question. The guide names the still-needed accessibility contribution and preserves a future public-kit idea as unselected. The new facilitator reads those reasons and current materials, then adapts the session without reconstructing everything from the last agenda item. A public handoff later receives the reusable method; private participant notes stay with the library. This is an illustrative continuation, not evidence that another assistant has assimilated it.
+
+## A new assistant resumes a guide review
+
+A group has accepted a guide’s structure and tone. It still needs to check clarity and accessibility. The handoff leads to the current guide, the review method and the reason for the two settled choices. The recipient can examine a sample page without reopening the structure. If a source requires an unavailable account, the recipient obtains the authorised material before claiming to have checked it.

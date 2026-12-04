@@ -13,7 +13,8 @@
     "examples": [
       "The robot sees before reaching",
       "An object can have weight without a face",
-      "A small gesture preserves identity"
+      "A small gesture preserves identity",
+      "Three panels for a caretaker"
     ],
     "method": [
       {
@@ -35,6 +36,10 @@
       {
         "title": "Compose and return the difference",
         "body": "Direction makes the gesture visible; writing preserves its narrative meaning; montage determines which reaction can be perceived; code implements actual motion. Let a finding reform the scene through its owner. Preserve reusable performance learning here and technical rig learning with production. A later non-identical scene can show which knowledge has become useful."
+      },
+      {
+        "title": "Keep the character recognisable through variation",
+        "body": "Maintain a recognisable relationship between posture, gesture, choice and situation. Let what the character learns change later actions. In a static format, use a sequence of poses to make that transition readable."
       }
     ],
     "knowledge": [
@@ -45,6 +50,10 @@
       {
         "title": "Readable identity persists through change",
         "body": "Preserve the features that identify the character or object while its pose, view and expression vary. A tempting facial deformation can lose that identity. Observe the result and prefer a smaller meaningful gesture when reconstruction is uncertain. The actor’s narrative state and the technical state of its geometry stay connected but distinct."
+      },
+      {
+        "title": "Try a variation on the same intention",
+        "body": "Compare two situations in which the character wants the same thing and knows something different. Check that the gesture fits their character and makes the new circumstance visible."
       }
     ],
     "worked_examples": [
@@ -59,6 +68,10 @@
       {
         "title": "A small gesture preserves identity",
         "body": "Only one image of a character is available. A reconstructed blink distorts the face, while a subtle head turn and pause preserve its recognizable features. Observe both results and keep the performance that carries the intended reaction. If the story truly needs the expression, obtain coherent additional assets or build the missing geometry. The decision follows the scene rather than assuming that a bitmap contains a complete face rig."
+      },
+      {
+        "title": "Three panels for a caretaker",
+        "body": "A caretaker checks a window in the first two panels. In the third they notice that it was opened from inside. The rhythm of their gestures keeps them recognisable, while the hand pausing on the sill shows what they understood."
       }
     ],
     "depth": {
@@ -113,7 +126,8 @@
     "examples": [
       "Il robot guarda prima di raggiungere",
       "Un oggetto ha peso anche senza volto",
-      "Un gesto piccolo conserva l’identità"
+      "Un gesto piccolo conserva l’identità",
+      "Tre vignette per una custode"
     ],
     "method": [
       {
@@ -135,6 +149,10 @@
       {
         "title": "Comporre e restituire la differenza",
         "body": "Regia rende visibile il gesto; scrittura il significato narrativo; montaggio la reazione percepibile; codice il moto effettivo. Un’osservazione può riformare la scena tramite l’responsabili pertinente. Conserva qui il sapere interpretativo e in produzione quello del rig. Un’altra scena mostrerà quale conoscenza è diventata utile."
+      },
+      {
+        "title": "Rendi riconoscibile il personaggio attraverso variazioni",
+        "body": "Mantieni una relazione riconoscibile fra postura, gesto, scelta e situazione. Ciò che il personaggio impara può modificarne le azioni. Nei formati statici usa la sequenza di pose per rendere leggibile il passaggio."
       }
     ],
     "knowledge": [
@@ -145,6 +163,10 @@
       {
         "title": "L’identità leggibile continua nel cambiamento",
         "body": "Conserva i tratti che identificano personaggio od oggetto mentre variano posa, vista ed espressione. Una deformazione del volto può perdere quell’identità. Osserva la resa e preferisci un gesto più piccolo e significativo quando la ricostruzione è incerta. Stato narrativo e geometria restano collegati e distinti."
+      },
+      {
+        "title": "Prova una variazione della stessa intenzione",
+        "body": "Confronta due situazioni in cui il personaggio vuole la stessa cosa ma cambia ciò che sa. Verifica che il gesto rimanga compatibile con il suo carattere e renda visibile la nuova circostanza."
       }
     ],
     "worked_examples": [
@@ -159,6 +181,10 @@
       {
         "title": "Un gesto piccolo conserva l’identità",
         "body": "È disponibile una sola immagine. L’ammiccamento ricostruito altera il volto, mentre una piccola rotazione e una pausa conservano i tratti. Osserva le rese e scegli l’interpretazione che porta la reazione. Se l’espressione serve davvero, acquisisci asset coerenti o costruisci la geometria mancante. La scelta segue la scena senza attribuire alla bitmap un rig facciale completo."
+      },
+      {
+        "title": "Tre vignette per una custode",
+        "body": "Una custode controlla la finestra nelle prime due vignette. Nella terza vede che è aperta dall’interno. Il ritmo dei gesti la rende riconoscibile, mentre la mano che si ferma sul davanzale mostra ciò che ha capito."
       }
     ],
     "depth": {

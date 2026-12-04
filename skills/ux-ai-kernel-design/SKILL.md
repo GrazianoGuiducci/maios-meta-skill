@@ -2,7 +2,7 @@
 name: ux-ai-kernel-design
 description: "Makes the relation between human understanding and AI operation usable, and lets difficulties in that relation change the work, its methods and research questions. When a person needs to understand or guide AI work, or a discovery raises new questions about how it can become usable understanding."
 metadata:
-  version: 0.3.6
+  version: 0.3.7
   language: en
 ---
 
@@ -99,3 +99,7 @@ Everyday work can gradually teach participation in the system. Useful evidence l
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Offer detail when it helps someone choose
+
+Show the information needed to orient, recognise a consequence and decide now. Make an example, test or fuller explanation reachable when it helps the person act. Reduce support when the person can continue and preserve the point where they opened the detail.

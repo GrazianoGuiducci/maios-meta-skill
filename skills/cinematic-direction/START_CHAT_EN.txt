@@ -83,5 +83,16 @@ A proposed camera passes behind an object supplied only as a flat image. A rough
 
 A scene asks the viewer to notice that an empty chair remains after a conversation. Adding an orbit would shift attention to camera technique. Hold the frame and let the duration reveal absence. Montage tests when the scene should end, while writing preserves what that absence means in the story. The same apparatus could move in another scene; the learned relation concerns attention and consequence, not a fixed visual style.
 
+## Direct what the viewer needs to perceive
+
+Choose framing, lighting, position and movement for the information that needs to become perceptible. Check that attention moves to the relevant detail and that visual choices preserve the work’s identity.
+
+## Compare two shots
+
+Show two framings of the same gesture and observe what each makes readable. Connect the result to the arrangement and timing of the scene.
+
+## A glance towards an empty chair
+
+A person stops speaking and looks at the chair beside them. Direction holds both the glance and chair long enough to make their relationship visible, then gives the other person space to respond.
 
 My assignment, sources, existing work, available means and requested result:

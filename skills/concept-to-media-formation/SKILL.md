@@ -2,7 +2,7 @@
 name: concept-to-media-formation
 description: "Forms the shared concept and editorial relation from which different media can be produced without changing the source meaning. When an idea is understood but has not yet become a clear image, explanation, presentation or participatory artifact."
 metadata:
-  version: 0.1.1
+  version: 0.1.2
   language: en
 ---
 
@@ -84,3 +84,7 @@ A new concept can refine medium choice, teaching order or production. Later arti
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Make a possibility perceptible through a story
+
+Build the narrative around a relationship people can discover by watching what changes. Different media can make different parts of a concept perceptible. Choose actions, examples and consequences that suit the medium.

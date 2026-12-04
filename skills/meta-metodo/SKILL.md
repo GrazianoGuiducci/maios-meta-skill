@@ -2,7 +2,7 @@
 name: meta-metodo
 description: "Form a situated method for complex work. Use when intent, sources, possibilities, tools and priorities are mixed, an initial solution narrows the question, or a consequential discovery should change the method."
 metadata:
-  version: 0.3.3
+  version: 0.3.4
   language: en
 ---
 
@@ -13,14 +13,6 @@ Recovers what gives the work its meaning, connects relevant dimensions and lets 
 Meta_Metodo forms a way of approaching work as the situation becomes understandable. It connects intent, object, determinations already reached, possibilities, knowledge, competences and means; method can change together with the question.
 
 Use it when an account mixes ideas, tools, priorities and intended results, or when an initial solution risks determining by itself what the project can become.
-
-## 15 novembre 2026 — il metodo come competenza condensata e medium del lavoro
-
-**Nuova formulazione diretta dell'operatore**, [archiviata come sorgente autoriale](https://github.com/GrazianoGuiducci/Editoriali/blob/main/sources/deposits/GRAZIANO_MAIOS_APPUNTI_META_CONSULENZA_COLLABORAZIONE_2026-11-15.md), nel campo MAIOS/consulenze/collaborazioni: «Definiamo il livello meta il posto in cui si opera il fare per ottenere il lavoro che porta nella direzione dell'intento», e «trattiamo il metodo come competenza condensata e strumento espressivo della logica che evolve e medium per ogni aspetto del contesto». L'intento può emergere da un bisogno percepito, da un'idea o dall'osservazione della situazione. Sono parole dell'operatore che approfondiscono la **funzione già presente** in Meta_Metodo, senza costituire una nuova definizione universale imposta alla sorgente D-ND.
-
-**Conseguenza sul modo di formare metodi:** una domanda sul prodotto da costruire può non esaurire il lavoro: il metodo permette alle competenze del sistema di contribuire a **formare il fare**, cioè comprendere l'intento, ricomporre mezzi, fonti e possibilità, agire, imparare e sviluppare la capacità stessa di progettare. Questo non significa che il metodo sostituisca il fare concreto; può diventare parte dell'opera e della sua evoluzione. In un contesto che cambia rapidamente, il valore continuabile non è lo stato immutabile dei dati/skill, ma la capacità di usare e riformare il loro sapere con le nuove conseguenze.
-
-**Raccordi e non-attivazione:** il saper operare il metodo rimane qui. Product Architect/MPK attesta capacità concrete e incarnazione; Editoriali/Product Semantic Narrative esprime il nesso sul sito o in presentazioni; Business/Consulenza Evolutiva distingue rapporto e remunerazione; UX-AI rende intelligibile la differenza al ricevente. Non creare un «servizio meta» da vendere né tradurre la metafora «il metodo come medium» in una nuova categoria ontologica. Nessuna pagina, post, invio o revisione di prodotto è eseguita da questo aggiornamento.
 
 
 ## A library prepares, continues and shares a workshop method
@@ -80,3 +72,7 @@ The guide should let later use begin from acquired understanding. If the method 
 ## Operating knowledge
 
 Read OPERATING_GUIDE.md and EXAMPLES.md. With no file access, use the complete START_CHAT_EN.txt. The method composes with complementary project competences; actual tools, persistence and authorized effects belong to the receiving environment.
+
+## Read intent as the work takes shape
+
+Before settling on a tool, connect what the person says with the work in progress, decisions already made and consequences they observe. Relevant sources can change the question and reveal a result that could not be described at the outset. Revise the method as far as the next useful action requires. A method carries the reasoning that makes the work possible. When a team learns why a choice works, preserve that reasoning alongside what it produced, in a form it can revise through use.

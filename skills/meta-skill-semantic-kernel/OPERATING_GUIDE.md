@@ -58,3 +58,7 @@ Working on an object and forming the competence that works on it have different 
 The generator becomes autological when its own way of knowing and forming enters the same work. If an example was copied without its conditions, experience can correct both the created competence and the formation method.
 
 Autopoietic return preserves that change in the form through which later work becomes possible. Instructions and guides can evolve; this is not a change to model weights or proof of stable learning.
+
+## Distinguish a map from a capability in use
+
+A map helps people find knowledge. To check its contribution, observe which decision or result it changed. If the capability already existed, improve the connection that makes it usable. If a distinct way of working emerges, form a usable method and record the conditions under which it was exercised.

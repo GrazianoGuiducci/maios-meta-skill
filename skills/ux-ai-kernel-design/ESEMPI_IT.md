@@ -59,3 +59,7 @@ L’assistente collega capacità, prodotto effettivo e revisione installata alle
 Una ricercatrice prepara una spiegazione breve con un assistente. Conosce la ricerca ma vuole essere aiutata a scegliere una relazione da esprimere con parole proprie. L’assistente sostiene un esempio e conserva le fonti approfondibili, invece di richiedere un catalogo di metodi interni.
 
 Nell’incontro illustrativo un partecipante chiede quale osservazione distinguerebbe due interpretazioni. La domanda cambia ciò che ora serve spiegare e può aprire un’indagine con chi possiede il sapere scientifico. La relatrice può imparare un ponte migliore; il partecipante può apportare una distinzione; il metodo di presentazione dell’assistente può conservare perché quella domanda conta. Un’esercitazione riuscita, la comprensione effettiva del partecipante e un nuovo esperimento compiuto restano osservazioni distinte. Non viene attribuito un risultato a un incontro reale.
+
+## Approfondire un corso e tornare alla scelta
+
+Una persona confronta due corsi e vuole capire come funziona il laboratorio. Apre una scheda con un esempio concreto e può proseguire alla guida. La chiusura o il ritorno dalla guida la riportano alla stessa scelta, anche dopo aver usato l’indice. Chi verifica l’interfaccia prova anche tastiera e schermo piccolo.

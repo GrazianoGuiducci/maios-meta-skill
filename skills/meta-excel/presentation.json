@@ -1,0 +1,178 @@
+{
+  "it": {
+    "title": "Organizzare il lavoro in un foglio condiviso",
+    "subtitle": "Collega fonti, dati, eventi e attività al punto in cui servono per decidere.",
+    "kind": "Competenza operativa",
+    "domain": "Progettazione del lavoro con fogli di calcolo",
+    "does": "Rende un foglio utilizzabile come ambiente di lavoro, con criteri di lettura vicini alle informazioni e collegamenti alle fonti.",
+    "when": "Quando un gruppo tiene insieme un registro, decisioni e attività e vuole riprenderle senza ricostruire ogni volta il contesto.",
+    "intro": [
+      "Collega fonti, dati, eventi e attività al punto in cui servono per decidere."
+    ],
+    "examples": [
+      "Un laboratorio cambia data",
+      "Una risorsa diventa riutilizzabile"
+    ],
+    "method": [
+      {
+        "title": "Segui una decisione reale",
+        "body": "Individua quale scelta dovrà fare una persona, da quali informazioni dipende e dove la prende oggi. Se esiste già un foglio adatto, parti da quello. Separa le osservazioni dalle viste calcolate, le proposte dalle decisioni e gli appuntamenti dalle attività che ne conseguono."
+      },
+      {
+        "title": "Collega regioni e criteri",
+        "body": "Usa identificatori quando aiutano a ritrovare una relazione. Una riga di attività può rimandare alla fonte che la giustifica e all’evento che la rende urgente. Metti vicino al punto decisionale il criterio utile, per esempio quando una risorsa è pronta da usare. Una vista sintetica deve lasciare raggiungibili le righe che la sostengono."
+      },
+      {
+        "title": "Fai evolvere il foglio in uso",
+        "body": "Prova una variazione su un caso fittizio o su una copia autorizzata. Mantieni formule, unità, permessi, contributi concorrenti e collegamenti. Se cambia la situazione, aggiorna la riga o il criterio pertinente. Chiedi conferma per scritture sulle fonti o per effetti esterni quando il mandato non li comprende."
+      }
+    ],
+    "operating_method": [
+      {
+        "title": "Segui una decisione reale",
+        "body": "Individua quale scelta dovrà fare una persona, da quali informazioni dipende e dove la prende oggi. Se esiste già un foglio adatto, parti da quello. Separa le osservazioni dalle viste calcolate, le proposte dalle decisioni e gli appuntamenti dalle attività che ne conseguono."
+      },
+      {
+        "title": "Collega regioni e criteri",
+        "body": "Usa identificatori quando aiutano a ritrovare una relazione. Una riga di attività può rimandare alla fonte che la giustifica e all’evento che la rende urgente. Metti vicino al punto decisionale il criterio utile, per esempio quando una risorsa è pronta da usare. Una vista sintetica deve lasciare raggiungibili le righe che la sostengono."
+      },
+      {
+        "title": "Fai evolvere il foglio in uso",
+        "body": "Prova una variazione su un caso fittizio o su una copia autorizzata. Mantieni formule, unità, permessi, contributi concorrenti e collegamenti. Se cambia la situazione, aggiorna la riga o il criterio pertinente. Chiedi conferma per scritture sulle fonti o per effetti esterni quando il mandato non li comprende."
+      }
+    ],
+    "operating_guide": "skills/meta-excel/GUIDA_OPERATIVA_IT.md",
+    "knowledge": [
+      {
+        "title": "Una verifica utile",
+        "body": "Il criterio che guida una decisione continua nel luogo in cui servirà. Verifica una vista con poche righe controllabili prima di estenderla a dati o attori diversi."
+      },
+      {
+        "title": "Usa il foglio dimostrativo",
+        "body": "Apri examples/laboratorio-it.xlsx dal pacchetto. Il foglio contiene soltanto dati fittizi. Modifica lo stato di T-02, confronta il totale delle azioni aperte con il registro e segui il legame con la fonte F-02."
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Un laboratorio cambia data",
+        "body": "Un centro culturale sposta un laboratorio. La riga dell’evento riporta il cambio e collega il calendario come fonte. La vista delle attività mostra che occorre correggere l’invito. I partecipanti già iscritti restano nei dati originali. Nel foglio dimostrativo modifica lo stato della revisione e confronta il totale delle attività aperte con le righe."
+      },
+      {
+        "title": "Una risorsa diventa riutilizzabile",
+        "body": "Una guida breve era predisposta per una manifestazione, mentre una persona la usa per orientare un nuovo gruppo. Il team conserva a cosa è servita e collega la regola di riuso al registro risorse. Se cambia il pubblico, la guida rimane disponibile e il criterio viene riesaminato."
+      }
+    ],
+    "depth": {
+      "title": "Che cosa continua nel lavoro",
+      "paragraphs": [
+        "Il criterio che guida una decisione continua nel luogo in cui servirà. Verifica una vista con poche righe controllabili prima di estenderla a dati o attori diversi."
+      ]
+    },
+    "reader_context": {
+      "title": "Un laboratorio cambia data",
+      "situation": "Un centro culturale sposta un laboratorio. La riga dell’evento riporta il cambio e collega il calendario come fonte. La vista delle attività mostra che occorre correggere l’invito. I partecipanti già iscritti restano nei dati originali. Nel foglio dimostrativo modifica lo stato della revisione e confronta il totale delle attività aperte con le righe.",
+      "point": "Il criterio che guida una decisione continua nel luogo in cui servirà. Verifica una vista con poche righe controllabili prima di estenderla a dati o attori diversi."
+    },
+    "use": [
+      {
+        "title": "In chat",
+        "body": "Allega l’avvio completo e porta il tuo lavoro reale e le fonti disponibili."
+      },
+      {
+        "title": "In un progetto",
+        "body": "Tieni il kit insieme alle tue guide e prova un caso nel tuo ambiente."
+      }
+    ],
+    "learning": [
+      "Il criterio che guida una decisione continua nel luogo in cui servirà. Verifica una vista con poche righe controllabili prima di estenderla a dati o attori diversi."
+    ]
+  },
+  "en": {
+    "title": "Organise work in a shared spreadsheet",
+    "subtitle": "Connect sources, data, events and tasks where people need them to decide.",
+    "kind": "Operating competence",
+    "domain": "Spreadsheet-based work design",
+    "does": "Makes a spreadsheet usable as a workspace, with reading criteria next to the relevant information and links back to sources.",
+    "when": "When a group needs to keep records, decisions and tasks together so it can pick up work without reconstructing the context.",
+    "intro": [
+      "Connect sources, data, events and tasks where people need them to decide."
+    ],
+    "examples": [
+      "A workshop changes date",
+      "A resource becomes reusable"
+    ],
+    "method": [
+      {
+        "title": "Follow a real decision",
+        "body": "Identify a decision people need to make, which information it depends on and where it happens today. Start with an existing sheet when it fits. Separate observations from calculated views, proposals from decisions, and appointments from their resulting tasks."
+      },
+      {
+        "title": "Connect regions and criteria",
+        "body": "Use identifiers where they help people recover a relationship. A task row can link to the source behind it and the event that makes it urgent. Place a useful criterion next to the decision, such as when a resource is ready. A summary should keep its supporting rows reachable."
+      },
+      {
+        "title": "Evolve the sheet in use",
+        "body": "Try a change with fictional data or in an authorised copy. Preserve formulas, units, permissions, concurrent contributions and references. When the situation changes, update the relevant row or criterion. Confirm writes to sources or external effects when they fall beyond the assignment."
+      }
+    ],
+    "operating_method": [
+      {
+        "title": "Follow a real decision",
+        "body": "Identify a decision people need to make, which information it depends on and where it happens today. Start with an existing sheet when it fits. Separate observations from calculated views, proposals from decisions, and appointments from their resulting tasks."
+      },
+      {
+        "title": "Connect regions and criteria",
+        "body": "Use identifiers where they help people recover a relationship. A task row can link to the source behind it and the event that makes it urgent. Place a useful criterion next to the decision, such as when a resource is ready. A summary should keep its supporting rows reachable."
+      },
+      {
+        "title": "Evolve the sheet in use",
+        "body": "Try a change with fictional data or in an authorised copy. Preserve formulas, units, permissions, concurrent contributions and references. When the situation changes, update the relevant row or criterion. Confirm writes to sources or external effects when they fall beyond the assignment."
+      }
+    ],
+    "operating_guide": "skills/meta-excel/OPERATING_GUIDE.md",
+    "knowledge": [
+      {
+        "title": "A useful check",
+        "body": "Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants."
+      },
+      {
+        "title": "Use the example workbook",
+        "body": "Open examples/workshop-en.xlsx from the kit. The workbook contains fictional data. Change the status of T-02, compare the open-task total with the register and follow its link to source F-02."
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "A workshop changes date",
+        "body": "A cultural centre reschedules a workshop. The event row records the change and links to the calendar as its source. The task view shows that the invitation needs revision. Existing registrations remain where they are. In the example workbook, change the revision status and compare the open-task total with the underlying rows."
+      },
+      {
+        "title": "A resource becomes reusable",
+        "body": "A short guide was prepared for an event. Someone finds it useful for orienting a new group. The team records what it helped with and links the reuse criterion in the resource register. If the audience changes, the guide remains available and the criterion can be revisited."
+      }
+    ],
+    "depth": {
+      "title": "What continues in the work",
+      "paragraphs": [
+        "Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants."
+      ]
+    },
+    "reader_context": {
+      "title": "A workshop changes date",
+      "situation": "A cultural centre reschedules a workshop. The event row records the change and links to the calendar as its source. The task view shows that the invitation needs revision. Existing registrations remain where they are. In the example workbook, change the revision status and compare the open-task total with the underlying rows.",
+      "point": "Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants."
+    },
+    "use": [
+      {
+        "title": "In chat",
+        "body": "Attach the complete starter and bring your actual work and available sources."
+      },
+      {
+        "title": "In a project",
+        "body": "Keep the kit beside your own guides and try a case in your environment."
+      }
+    ],
+    "learning": [
+      "Keep the criterion that guides a decision where it will be used. Check a view against a few tractable rows before extending it to new data or participants."
+    ]
+  }
+}
