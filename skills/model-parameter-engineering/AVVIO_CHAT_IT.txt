@@ -1,0 +1,138 @@
+# Model Parameter Engineering
+
+**Edizione sorgente 0.1.0 — metodo di ricerca in formazione.** Competenza nativa: Model Parameter Engineering v0.2, originata da Graziano Guiducci in MAIOS / Meta_Skill. Questa derivazione pubblica trasferisce il metodo tecnico riusabile, non le ipotesi di ricerca private, lo stato dei modelli locali o i relativi accessi. L'edizione non attesta interventi su modelli addestrati, miglioramenti di benchmark o trasferimenti di competenze a livello nativo del modello.
+
+## Comprendere ciò che deve diventare possibile
+
+Parti dalla relazione operativa o capacità, dal modello ricevente e dal lavoro che deve sostenere. Distingui la funzione dalla sua descrizione testuale, dalla misura utilizzata, dalla rappresentazione neurale e dall'implementazione. Una risultante utile può essere la rimozione di un ostacolo a una capacità già presente, un nuovo comportamento appreso, un metodo esterno migliore o un'architettura ibrida. Non scegliere l'editing solo perché i pesi sono accessibili.
+
+Recupera le ragioni sorgente e le condizioni effettive del ricevente. Forma casi contrastivi che rendano osservabile la differenza desiderata. Ad esempio, una fonte può lasciare una domanda indeterminata oppure essere già sufficiente per agire; una nuova evidenza pertinente può cambiare una determinazione, mentre una informazione irrilevante non dovrebbe modificarla. È un osservabile candidato, non una definizione esaustiva di KA, FDLA o dell'intelligenza. Distingui determinazioni ed evidenze originarie dalle interpretazioni introdotte dal modello.
+
+## Osservare il meccanismo
+
+Usa solo modelli e ambienti di ricerca per cui hai accesso autorizzato. Esamina architettura reale, configurazione, tokenizer, template della chat, indice dei pesi, nomi, forme e dtype dei tensori, revisione e licenza. Una tecnica progettata per l'attenzione standard può non essere adatta a un'architettura ibrida o ricorrente. File quantizzati di inferenza e checkpoint originali di addestramento sono oggetti diversi.
+
+Stabilisci una baseline ripetibile, con impostazioni di inferenza fissate e casi in cui sono chiare le differenze attese. Esamina attivazioni, logit, attenzione o rappresentazioni residue pertinenti quando architettura e strumenti lo permettono. Confronta input contrastivi e usa interventi temporanei per verificare se una rappresentazione candidata abbia un ruolo causale. Una correlazione tra feature e output non è di per sé localizzazione causale. Se il comportamento manca o non è osservabile in modo affidabile, affina la domanda invece di modificare tensori arbitrari.
+
+## Scegliere la trasformazione dalle evidenze
+
+- **Metodo o strumento semantico esterno:** quando la funzione dipende da fonti evolutive, metodi di ragionamento, strumenti, responsabilità o stato persistente, migliora la competenza o il meccanismo esterno pertinente. Può bastare senza cambiare il modello.
+- **Intervento sulle rappresentazioni:** usa un intervento sulle attivazioni o un adattamento appreso delle rappresentazioni quando le evidenze individuano una relazione utile. Distingui l'intervento a runtime da una modifica salvata dei parametri. Misura l'effetto rimuovendo l'intervento.
+- **Editing diretto / weight-space programming:** quando il meccanismo causale sostiene una trasformazione circoscritta, costruisci un delta versionato dei tensori selezionati. Mantieni intatto l'originale e la possibilità di ripristino. Non applicare una direzione o una patch di un altro checkpoint solo perché nomi e dimensioni coincidono.
+- **Adattamento distribuito:** quando il comportamento desiderato dipende da relazioni distribuite o da esempi, studia fine-tuning supervisionato, LoRA/QLoRA o distillazione. Addestra su situazioni e traiettorie che cambiano le decisioni, non soltanto su definizioni. Adapter, modello con merge e base originale hanno identità diverse.
+- **Composizione ibrida o nessun cambiamento:** combina disposizioni del modello con conoscenza esterna, strumenti e continuità quando ciò sostiene la funzione. Conserva gli esiti nulli o negativi; un altro meccanismo o nessun edit possono essere la risultante appropriata.
+
+Sono mezzi alternativi e complementari, non fasi obbligatorie.
+
+## Attribuire la risultante
+
+Confronta baseline immutata, metodo esterno, intervento sulle rappresentazioni, modifica parametrica o adapter e combinazioni pertinenti, in condizioni equivalenti. Separa casi di sviluppo e holdout; includi situazioni contrastive e irrilevanti, capacità ordinarie e regressioni. Registra revisioni esatte del modello e del metodo, configurazione di inferenza, numero dei casi e osservazioni sulle risorse. Un risultato su un comportamento bersaglio non dimostra intelligenza generale, allineamento, trasferimento affidabile di una competenza o apprendimento autonomo.
+
+Conserva gli originali. Preserva delta, identità dei tensori, ragioni della trasformazione, evidenze di valutazione e rollback. Valuta separatamente gli output quantizzati o convertiti: la conversione può cambiare un piccolo effetto. Controlla integrità, ambito autorizzato ed effetti sulle capacità estranee al bersaglio. Un test di precisione numerica non è una prova comportamentale del modello.
+
+## Far apprendere il metodo dalla ricerca
+
+Una risultante può cambiare la domanda, il meccanismo pertinente del modello, la scelta dei mezzi tecnici o una competenza semantica complementare. Conserva la relazione riusabile nel metodo responsabile; se il sapere esisteva ma non è stato raggiunto, ripara il suo ingresso. Parametri del modello, conoscenza esterna, autorità sugli strumenti ed evoluzione delle competenze rimangono distinti. Il modello non diventa proprietario dei principi sorgente solo perché manifesta un comportamento correlato.
+
+## Uso e continuazione
+
+Leggi GUIDA_OPERATIVA_IT.md ed ESEMPI_IT.md come parte del metodo. AVVIO_CHAT_IT.txt include lo stesso sapere operativo per una conversazione senza accesso ai file. Componi con KA, FDLA, Meta_Skill e le conoscenze di ricerca e ingegneria dei modelli quando pertinenti; non serve un repository privato per comprendere questo metodo pubblico. Seleziona strumenti e accesso effettivi nel ricevente. Le istruzioni non autorizzano download, addestramento, deploy o scritture su un modello.
+
+# Model Parameter Engineering — sapere operativo
+
+## Formare l'oggetto di ricerca
+
+Descrivi la differenza comportamentale utile e la sua ragione prima di scegliere un supporto tecnico. Un modello può ripetere correttamente un principio e non esercitarlo in un altro contesto. Un punteggio può migliorare per la rimozione di un collo di bottiglia, non per l'acquisizione di una nuova facoltà. Conserva le osservazioni che discriminano queste spiegazioni.
+
+Esempio di domanda di ricerca: il modello distingue una fonte indeterminata da un'evidenza sufficiente, rivede la comprensione quando arriva un'evidenza pertinente e mantiene una decisione fondata quando arriva un messaggio irrilevante? Costruisci prompt contrastivi con lo stesso formato e condizioni causali diverse. Registra le decisioni attese e le ragioni che le distinguono. Conserva formulazioni holdout e compiti estranei fuori dall'insieme usato per progettare l'intervento. È un comportamento circoscritto, non l'implementazione dell'intero kernel semantico.
+
+## Osservare modello ricevente e mezzi
+
+Per un modello locale autorizzato, identifica modello, revisione, licenza e file originali. Esamina config, tokenizer, template, indice dei tensori e dtype; registra eventuale quantizzazione e runtime. PyTorch con Transformers può, ad esempio, ispezionare moduli e acquisire rappresentazioni quando supportato; Safetensors permette di leggere tensori di checkpoint senza caricarne una seconda copia completa in memoria. NNsight e TransformerLens possono sostenere studi di intervento su architetture compatibili. Consulta la documentazione corrente degli strumenti e del modello selezionati prima dell'uso.
+
+Uno studio controllato può acquisire attivazioni e logit pertinenti su casi contrastivi, formare feature candidate e confrontare l'effetto di sostituzioni o interventi su tali rappresentazioni. Usa input, decoding e strumentazione equivalenti. Una feature predittiva può essere a valle della causa dell'output. Confronta nessun intervento, intervento mirato e intervento di controllo; non scegliere un vettore soltanto per associazione con un'etichetta semantica.
+
+## Selezionare i mezzi tecnici
+
+Per un esperimento reversibile sulle rappresentazioni, un hook sulle attivazioni o un adattamento può verificare una relazione senza cambiare il checkpoint salvato. Un metodo appreso come ReFT richiede dati, configurazione e valutazione propri. Per un cambiamento locale persistente, l'editing diretto può usare operazioni sui tensori e un delta registrato esplicitamente. Un ambiente di ricerca WSP può esporre a un agente ispezione dei tensori, forward pass, interventi temporanei, costruzione di delta e ripristino. La possibilità di proporre un edit non è prova della sua generalizzazione.
+
+Se il comportamento è distribuito o non è stato localizzato un meccanismo causale, usa uno studio di adattamento versionato separatamente invece di forzare un edit localizzato. LoRA apprende aggiornamenti a basso rango; QLoRA usa una base quantizzata congelata con adapter addestrabili. Distillazione o addestramento supervisionato possono utilizzare esempi di decisioni e conseguenze, inclusi casi in cui è opportuno non cambiare nulla. Distingui base, adapter, modello con merge e runtime.
+
+Metodi e strumenti semantici esterni possono portare conoscenze vive, fonti, competenze evolutive e azioni autorizzate. Il confronto con essi è essenziale quando la funzione dichiarata dipende da più del modello statistico. Scegli un'architettura ibrida quando sono utili le funzioni combinate; verifica il contributo della composizione invece di dedurlo da controlli separati sui componenti.
+
+## Un'operazione numerica circoscritta
+
+Per una matrice W di forma (output, input), una direzione unitaria u nello spazio di output, un insieme di colonne C e un'intensità alpha:
+
+    W_new[:, C] = W[:, C] - alpha * outer(u, u @ W[:, C])
+
+Con alpha = 1 la componente parallela nelle colonne selezionate viene rimossa e quella ortogonale resta invariata in aritmetica esatta. È una trasformazione matematica, non un metodo per scoprire una direzione neurale significativa. Una direzione reale deve essere sostenuta da osservazioni ed evidenze causali nel modello scelto. Conserva valori originali e trasformazione esatta.
+
+Esempio NumPy illustrativo su una piccola matrice sintetica (non un modello addestrato):
+
+    import numpy as np
+    W = np.array([[2., 4., 7.], [3., 5., 8.]])
+    u = np.array([1., 0.])
+    C = [0, 1]
+    B = W[:, C].copy()
+    changed = B - np.outer(u, u @ B)
+    W_new = W.copy()
+    W_new[:, C] = changed
+    assert np.allclose(u @ changed, 0)
+    assert np.allclose(changed - np.outer(u, u @ changed),
+                       B - np.outer(u, u @ B))
+    assert np.array_equal(W_new[:, 2], W[:, 2])
+
+La risultante sintetica attesa è [[0, 0, 7], [3, 5, 8]]. Le asserzioni illustrano esclusivamente verifiche numeriche e di ambito. Non sono un benchmark di modello, una localizzazione causale o una dimostrazione di allineamento cognitivo.
+
+## Formare uno studio comparativo riproducibile
+
+Uno studio utile può includere modello immutato, modello con metodo esterno, intervento temporaneo, delta parametrico o adapter versionato e forma ibrida. Scegli solo i confronti che rispondono alla domanda. Fissa modello, tokenizer, template, parametri di inferenza, seed quando supportato e limiti di token; conserva prompt e output. Separa casi di sviluppo e holdout prima di progettare gli interventi. Registra criterio di valutazione, denominatore, errori, troncamenti e incertezza. Confronta correttezza semantica e capacità ordinarie, non soltanto formato dell'output o un punteggio. Includi controesempi e contesti in cui il cambiamento non dovrebbe avere effetto. Riporta anche un risultato nullo o negativo, senza selezionare solo casi favorevoli.
+
+Un manifest della trasformazione può preservare: revisione/hash del modello sorgente, configurazione e licenza; nome, forma e dtype dei tensori; indici esatti o file delta; trasformazione, ragione ed evidenza causale; identità dei casi di sviluppo e holdout; impostazioni di inferenza; osservazioni e risorse misurate; stato della conversione, controlli delle regressioni e rollback. È un registro pratico, non un nuovo schema obbligatorio. Lascia i checkpoint originali intatti, usa un output distinto o un overlay reversibile e verifica il ripristino. Valuta nuovamente dopo quantizzazione o conversione.
+
+## Scegliere risorse praticabili
+
+Per N parametri a b bit, lo spazio teorico è N*b/8 byte. Un modello da 9 miliardi di parametri occupa circa 18 GB a 16 bit, 9 GB a 8 bit o 4,5 GB a 4 bit prima di scale, metadati, buffer runtime, cache o attivazioni. L'addestramento può aggiungere gradienti, stato dell'ottimizzatore e adapter. Sono stime dei soli pesi, non requisiti minimi della macchina. Misura RAM/VRAM, disco, supporto del modello/runtime e una prova circoscritta di inferenza o caricamento. Esperimenti solo CPU possono essere praticabili su modelli piccoli, ma costosi per inferenze ripetute; non inferire i tempi da risultati GPU. L'accesso per tensore/shard evita talvolta di caricare due checkpoint completi. Verifica separatamente la rappresentazione quantizzata finale. Non scegliere un checkpoint, scaricare o acquistare risorse sulla sola base della guida.
+
+## Riferimenti tecnici pubblici
+
+Sono punti di partenza, non garanzie di compatibilità corrente o repliche di esperimenti. Verifica versioni e licenze per il modello ricevente.
+
+- [PyTorch](https://pytorch.org/docs/stable/index.html)
+- [Hugging Face Transformers](https://huggingface.co/docs/transformers/)
+- [Safetensors](https://huggingface.co/docs/safetensors/)
+- [NNsight](https://github.com/ndif-team/nnsight)
+- [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens)
+- [Representation Fine-Tuning (ReFT)](https://arxiv.org/abs/2404.03592)
+- [PEFT](https://huggingface.co/docs/peft/)
+- [TRL](https://huggingface.co/docs/trl/)
+- [Ricerca Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/)
+- [Log di ricerca e ricostruzione](https://github.com/RikiyaT/lm_understand-logs)
+- [LARQL](https://github.com/chrishayuk/larql)
+
+Distingui la replica di un delta pubblicato dalla scoperta di un nuovo edit. Leggi l'esperimento originale, ricostruisci solo a partire dalla revisione base indicata ed esamina le sue condizioni di valutazione. Un confronto locale ridotto non è il benchmark pubblicato. Un log o risultato esterno non è una nostra prestazione dimostrata.
+
+## Continuare dalla risultante effettiva
+
+Conserva fonte, funzione verificata, esiti osservati, relazioni aperte e prossimo esperimento utile nella guida dell'owner della ricerca. Restituisci il sapere riusabile alla competenza di ingegneria dei modelli o al metodo semantico esterno che deve cambiare. Verifica numerica sintetica, intervento reale sul modello, valutazione su casi non visti e successivo uso della competenza appresa sono evidenze distinte. Se il ricevente non ha accesso al modello o al terminale, forma domanda, piano di valutazione e consegna tecnica senza dichiarare esecuzione.
+
+# Model Parameter Engineering — esempi applicativi
+
+Sono situazioni illustrative di ricerca, non resoconti di edit di modelli addestrati o di risultati per clienti.
+
+## Una trasformazione numerica senza modello
+
+Un ricercatore vuole comprendere la proiezione direzionale prima di toccare un checkpoint. Il piccolo esempio sintetico in GUIDA_OPERATIVA_IT.md rimuove una componente in due colonne, lascia invariata la terza e preserva le componenti ortogonali. Il risultato atteso è ricavabile dalla matrice originale. Questo verifica l'aritmetica prevista della trasformazione, non se la direzione è significativa in un language model. Solo uno studio separato del modello può sostenere tale affermazione.
+
+## Un comportamento attento alle fonti richiede evidenze contrastive
+
+Una AI talvolta risponde con sicurezza quando la fonte non determina la risposta. Costruisci coppie di casi con fonte insufficiente, sufficiente, cambiata da evidenza pertinente o invariata da informazione irrilevante. Includi varianti holdout e compiti ordinari estranei. Confronta il comportamento base con un metodo semantico esterno prima di scegliere uno studio delle rappresentazioni o un adattamento distribuito. Se un effetto candidato aiuta nei casi di insufficienza ma sopprime risposte valide quando la fonte basta, conserva la regressione; può servire un bersaglio migliore o un altro metodo. Non chiamare la risultante trasferimento integrale di KA o FDLA.
+
+## Una patch pubblicata appartiene a un checkpoint preciso
+
+Un team vuole riprodurre un edit WSP riportato pubblicamente. Recupera revisione base, identità dei tensori, dtype, delta e configurazione di valutazione originale. Conserva la base, ricostruisci un checkpoint distinto e confronta il cambiamento previsto. Una valutazione locale più piccola può insegnare sulla fattibilità, ma non è il benchmark originale. Forme dei tensori simili in una revisione successiva non sono né autorizzazione né evidenza per riusare il delta. I risultati a runtime quantizzato richiedono una valutazione propria.
+
+## Una AI compatta richiede conoscenze evolutive
+
+Un piccolo modello deve sostenere un progetto in trasformazione, con fonti, decisioni e metodi delle competenze che maturano nel lavoro. Un adattamento statico può migliorare un comportamento circoscritto senza fornire continuità persistente delle fonti. L'architettura ricevente può combinare intervento sul modello, kernel semantico e strumenti effettivi se gli esperimenti sostengono tale scelta. Verifica la differenza tra comportamento del modello migliorato e uso affidabile di conoscenza esterna viva. L'esperienza del progetto può migliorare la competenza esterna anche senza ulteriori modifiche del modello.
