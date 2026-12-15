@@ -1,0 +1,138 @@
+# Model Parameter Engineering
+
+**Source edition 0.1.0 — research method in formation.** Native competence: Model Parameter Engineering, v0.2, originated by Graziano Guiducci within MAIOS / Meta_Skill. This public adaptation transfers the reusable technical method, not private research hypotheses, local model state or access. No trained-model edit, benchmark improvement or model-native competence transfer is established by this edition.
+
+## Understand what should become possible
+
+Begin with an operational relationship or capability, the recipient model and the work it should support. Distinguish the function from its text description, measured proxy, neural representation and implementation. A useful outcome may be the removal of an obstacle to a capability already present, a newly learned behavior, a better external method or a hybrid architecture. Do not select weight editing simply because weights are available.
+
+Recover the source reasons and actual receiving conditions. Frame contrastive cases that make the desired difference observable. For example, a source may leave a question unresolved, or it may already be sufficient for action; new relevant evidence may change a determination while unrelated evidence should not. This is a candidate observable, not an exhaustive definition of KA, FDLA or intelligence. Keep original determinations and evidence distinct from interpretations introduced by the model.
+
+## Observe the mechanism
+
+Use only models and research environments to which you have authorized access. Inspect the actual architecture, model configuration, tokenizer, chat template, weight index, tensor names, shapes, dtypes, revision and license. A technique designed for standard attention may not apply to a hybrid or recurrent architecture. Quantized inference files and original training checkpoints are different objects.
+
+Establish a repeatable baseline using fixed inference settings and examples with clear expected differences. Inspect relevant activations, logits, attention or residual representations when the architecture and tools permit. Compare contrasting inputs and use temporary interventions to test whether a candidate representation has a causal role. Correlation between a feature and output is not by itself a causal localization. If the behavior is absent or not reliably observable, refine the question instead of editing arbitrary tensors.
+
+## Choose a transformation from the evidence
+
+- **External semantic method or instrument:** when the function depends on evolving sources, reasoning methods, tool access, responsibilities or persistent state, improve the appropriate external competence or mechanism. This may suffice without a model change.
+- **Representation intervention:** use an activation intervention or a learned representation adaptation when evidence identifies a useful representational relationship. Keep runtime intervention distinct from a saved parameter change. Measure effects when the intervention is removed.
+- **Direct parameter editing / weight-space programming:** when the causal mechanism supports a bounded transformation, construct a versioned delta to selected tensors. Work against an intact original and retain the means to reverse the change. Never apply a direction or patch from another checkpoint merely because tensor names or dimensions match.
+- **Distributed adaptation:** if the desired behavior depends on distributed relationships or examples, investigate supervised fine-tuning, LoRA/QLoRA or distillation. Train on decision-changing situations and trajectories, not only definitions. An adapter, a merged model and an original base have different identities.
+- **Hybrid composition or no change:** combine model dispositions with external knowledge, tools and continuity where that supports the function. Preserve a null or negative result; an alternative mechanism or no edit may be the appropriate finding.
+
+These are alternative and complementary means, not obligatory stages.
+
+## Attribute the result
+
+Compare the unchanged baseline, external method, representation intervention, parameter or adapter change and relevant combinations under equivalent conditions. Use separate development and held-out examples; include contrasting and irrelevant situations, ordinary capabilities and regressions. Record exact model and method revisions, inference configuration, the number of cases and resource observations. A result on one target behavior does not establish general intelligence, alignment, reliable competence transfer or autonomous learning.
+
+Keep originals intact. Preserve deltas, target tensor identity, transformation reasons, evaluation evidence and rollback. Validate quantized or converted outputs separately; conversion can alter a small effect. Check integrity, authorized scope and the effect on unrelated capabilities. A test that confirms numerical precision is not a test of a model's behavior.
+
+## Make the research teach the method
+
+A result may change the question, the relevant model mechanism, the choice of technical means or a complementary semantic competence. Preserve the reusable relation in the responsible method; when knowledge already exists but was not reached, repair its entry. Model parameters, external knowledge, tool authority and competence evolution remain distinct. The model must not be treated as the owner of the source principles merely because it exhibits a related behavior.
+
+## Use and continuation
+
+Read OPERATING_GUIDE.md and EXAMPLES.md as part of this method. START_CHAT_EN.txt includes the same operating knowledge for a conversation without file access. Compose with KA, FDLA, Meta_Skill, research and model-engineering knowledge where pertinent; no private repository is required to understand this public method. Select actual tools and model access in the receiving environment. Instructions do not authorize a download, training run, deployment or write to a model.
+
+# Model Parameter Engineering — practical operating knowledge
+
+## Establish a research object
+
+Describe the useful behavioral distinction and its reason before selecting a technical carrier. A model may correctly recite a principle yet fail to exercise it in a different context. A benchmark score may improve because a bottleneck was removed rather than a new faculty learned. Preserve the observations that discriminate these explanations.
+
+Example research question: does a model distinguish an unresolved source from sufficient evidence, revise when relevant evidence arrives, and continue an already grounded decision when an irrelevant message arrives? Construct contrasting prompts with the same format and different causal conditions. Record the expected decisions and the reasons that distinguish them. Keep held-out formulations and unrelated tasks outside the intervention-design set. Treat this as a bounded behavior, not an implementation of a complete semantic kernel.
+
+## Inspect the receiving model and means
+
+For an authorized local model, identify the exact model and revision, license and original files. Inspect config, tokenizer and template, tensor index and dtype; record any quantization and runtime. For example, PyTorch with Transformers can inspect model modules and capture representations where supported; Safetensors can read checkpoint tensors without loading an entire second copy into memory. Tools such as NNsight and TransformerLens can support intervention studies on compatible architectures. Consult the current documentation of the selected tools and model before use.
+
+A controlled study can capture selected activations and logits on contrastive cases, form candidate features, and compare the effect of replacing or intervening on those representations. Use equivalent inputs, decoding and instrumentation. A feature that predicts an outcome may be downstream of its cause. Compare no intervention, targeted intervention and a control intervention; avoid choosing a vector merely by matching a semantic label.
+
+## Select the technical means
+
+For a reversible representation experiment, an activation hook or representation adaptation can test a relationship without changing the saved checkpoint. A learned method such as ReFT requires its own data, configuration and evaluation. For a persistent local change, direct weight editing can use tensor operations and an explicitly recorded delta. A weight-space programming research environment may expose tensor inspection, forward passes, temporary interventions, delta construction and rollback to a research agent. The agent's ability to propose an edit is not evidence that the effect generalizes.
+
+Where a behavior is distributed or no causal local mechanism has been found, use a separately versioned adaptation study rather than forcing a localized edit. LoRA learns low-rank updates; QLoRA uses a quantized frozen base with trainable adapters. Distillation or supervised training can use examples of decisions and their consequences, including cases where no change is appropriate. Keep base, adapter, merged model and runtime distinct.
+
+External semantic methods and instruments can carry live knowledge, sources, evolving competences and authorized actions. A comparison with them is essential when the claimed function depends on more than a statistical model. Choose a hybrid architecture when its combined functions are useful; test the contribution of the combination rather than inferring it from separate component checks.
+
+## A bounded numerical operation
+
+For a weight matrix W with shape (output, input), a unit direction u in the output space, a set of columns C and intensity alpha:
+
+    W_new[:, C] = W[:, C] - alpha * outer(u, u @ W[:, C])
+
+At alpha = 1 the parallel component in the selected columns is removed and the orthogonal component is preserved in exact arithmetic. This is a mathematical transformation, not a way to discover a meaningful neural direction. A real direction must be supported by observations and causal evidence in the selected model. Retain the original values and the exact transformation.
+
+Illustrative NumPy example on a small synthetic matrix (not a trained model):
+
+    import numpy as np
+    W = np.array([[2., 4., 7.], [3., 5., 8.]])
+    u = np.array([1., 0.])
+    C = [0, 1]
+    B = W[:, C].copy()
+    changed = B - np.outer(u, u @ B)
+    W_new = W.copy()
+    W_new[:, C] = changed
+    assert np.allclose(u @ changed, 0)
+    assert np.allclose(changed - np.outer(u, u @ changed),
+                       B - np.outer(u, u @ B))
+    assert np.array_equal(W_new[:, 2], W[:, 2])
+
+The expected synthetic result is [[0, 0, 7], [3, 5, 8]]. The assertions illustrate numerical and scope checks only. They are not a model benchmark, causal localization or a demonstration of cognitive alignment.
+
+## Form a reproducible comparative study
+
+A useful study may include the unchanged model, the model with an external method, a temporary intervention, a versioned parameter delta or adapter, and a hybrid. Select only arms answering the question. Fix the model, tokenizer, template, inference parameters, seed where supported and token limits; retain prompts and outputs. Split development and held-out cases before designing changes. Record the evaluation criterion, denominator, failures, truncated outputs and uncertainty. Compare semantic correctness and ordinary capabilities, not just output format or one score. Include counterexamples and contexts in which the change should have no effect. Report a null or negative result without selecting only favorable examples.
+
+A manifest for a model transformation can preserve: source model revision/hash, configuration and license; tensor name, shape and dtype; exact indices or delta file; transformation, rationale and causal evidence; development/held-out case identities; inference settings; observations and resource measurements; conversion state, regression checks and rollback. This is a practical record, not a required new schema. Keep original checkpoints unmodified, use a separate output or reversible overlay and verify restoration. Re-evaluate after quantization or conversion.
+
+## Choose feasible resources
+
+For N parameters at b bits, the idealized storage is N*b/8 bytes. A 9-billion-parameter model has approximately 18 GB of 16-bit weights, 9 GB at 8 bits or 4.5 GB at 4 bits before scales, metadata, runtime buffers, caches or activations. Training may add gradients, optimizer state and adapter storage. These are storage estimates, not minimum machine requirements. Measure the actual available RAM/VRAM, disk, model/runtime support and a bounded inference or loading trial. CPU-only experiments may be practical for small models but expensive for repeated inference; do not infer timing from GPU results. Tensor/shard access can avoid loading two entire checkpoints. Test the final quantized representation independently. Do not choose a checkpoint, download or purchase resources solely from this guide.
+
+## Public technical starting points
+
+These links are reference starting points, not a guarantee of current compatibility or a reproduced experiment. Verify versions and licenses for the receiving model.
+
+- [PyTorch](https://pytorch.org/docs/stable/index.html)
+- [Hugging Face Transformers](https://huggingface.co/docs/transformers/)
+- [Safetensors](https://huggingface.co/docs/safetensors/)
+- [NNsight](https://github.com/ndif-team/nnsight)
+- [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens)
+- [Representation Fine-Tuning (ReFT)](https://arxiv.org/abs/2404.03592)
+- [PEFT](https://huggingface.co/docs/peft/)
+- [TRL](https://huggingface.co/docs/trl/)
+- [Weight-Space Programming research](https://rikiyat.github.io/blog/weight-space-programming/)
+- [Research logs and reconstruction tools](https://github.com/RikiyaT/lm_understand-logs)
+- [LARQL](https://github.com/chrishayuk/larql)
+
+Distinguish replicating a published delta from discovering a new edit. Read the original experiment, reconstruct only against its stated base revision and inspect its own evaluation conditions. A local reduced comparison is not the published benchmark. A research log or external result is not our own demonstrated performance.
+
+## Continue from the actual result
+
+Retain the source, tested function, observed outcomes, unresolved relations and the next useful experiment in the research owner's guide. Return the reusable knowledge to the model-engineering competence or external semantic method that should change. A synthetic numerical check, an actual model intervention, evaluation on unseen cases and a later use of learned competence are distinct evidence. When the receiving environment has no model or terminal access, form the question, evaluation design and technical handoff without claiming execution.
+
+# Model Parameter Engineering — worked examples
+
+These are illustrative research situations, not reports of trained-model edits or customer results.
+
+## A numerical transformation without a model
+
+A researcher wants to understand a directional projection before touching a checkpoint. The small synthetic example in OPERATING_GUIDE.md removes one component in two columns, leaves the third column unchanged and preserves orthogonal components. Its expected result is known from the original matrix. This verifies the transformation's intended arithmetic, not whether the direction is meaningful inside a language model. Only a separate model study could support that claim.
+
+## A source-aware behavior requires contrasting evidence
+
+An AI sometimes answers confidently when the supplied source does not determine the answer. Build paired cases where the source is insufficient, sufficient, changed by relevant new evidence, or unchanged by irrelevant information. Include held-out variants and ordinary unrelated tasks. Compare base behavior with an external semantic method before deciding whether a representation study or distributed adaptation is useful. If a candidate effect helps the insufficient-source cases but suppresses valid answers in sufficient cases, preserve that regression; a better target or a different method may be needed. Do not label the result as complete transfer of KA or FDLA.
+
+## A published patch belongs to a specific checkpoint
+
+A team wants to reproduce a reported weight-space edit. Recover the exact base revision, tensor identities, dtype, delta and original evaluation configuration. Preserve the base, reconstruct a separate checkpoint and compare the intended change. A smaller local evaluation may teach feasibility but is not the original benchmark. If a later revision has similar tensor shapes, that is not permission or evidence for reusing the delta. Quantized runtime results need their own evaluation.
+
+## A compact AI needs evolving knowledge
+
+A small model needs to support a changing project whose sources, decisions and competence methods develop with work. A static adaptation may improve a bounded behavior without providing persistent source continuity. The receiving architecture can combine a model intervention, a semantic kernel and actual tools if the experiments support that choice. Test the difference between improved model behavior and reliable use of living external knowledge. The project's experience may improve the external competence even when no further model change is warranted.
