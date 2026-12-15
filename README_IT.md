@@ -16,7 +16,11 @@ Scegli una risorsa e copia o allega tutto AVVIO_CHAT_IT.txt alla tua AI. Aggiung
 
 Scarica il kit e copia l'intera cartella canonica in `.agents/skills/` del progetto, oppure seleziona i kit con `python tools/install_skills.py`. La [guida d'installazione](docs/INSTALL_IT.md) spiega percorsi, cartelle esistenti, discovery, primo uso e aggiornamenti. L'installer richiede una destinazione esplicita e non sovrascrive skill esistenti.
 
-La directory `skills/` contiene i 51 ingressi operativi. Gli [ID precedenti](docs/LEGACY_PATHS.md) restano utilizzabili nell'installer e nelle rotte del sito.
+La directory `skills/` contiene i 51 ingressi operativi a catalogo e l'anteprima sorgente qui sotto. Gli [ID precedenti](docs/LEGACY_PATHS.md) restano utilizzabili nell'installer e nelle rotte del sito.
+
+## Metodo di ricerca — anteprima sorgente
+
+[Model Parameter Engineering 0.1.0](skills/model-parameter-engineering/README_IT.md) rende disponibile il sapere tecnico bilingue per studiare modelli a pesi accessibili, confrontare interventi sulle rappresentazioni, sui parametri e adattamenti distribuiti, e comporre metodi neurali e semantici. È un'anteprima sorgente, non ancora un pacchetto scaricabile a catalogo né una prova di intervento su un modello addestrato.
 
 Un [caso illustrativo mostra come le competenze partecipano a un progetto MAIOS](docs/COMPETENZE_NEL_LAVORO.md).
 
