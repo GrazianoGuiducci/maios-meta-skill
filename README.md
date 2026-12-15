@@ -22,7 +22,11 @@ Edition 0.3.0 restores developed examples and practical operating knowledge from
 
 Download a kit and copy its complete canonical folder into your project's `.agents/skills/` directory, or select kits with `python tools/install_skills.py`. The [installation guide](docs/INSTALL.md) covers exact paths, collision handling, discovery, first use and updates. The installer requires an explicit destination and never overwrites an existing skill.
 
-The `skills/` directory contains the 51 operating entries. [Previous resource IDs](docs/LEGACY_PATHS.md) still work as installer selections and website routes.
+The `skills/` directory contains the 51 catalogued operating entries and the source preview below. [Previous resource IDs](docs/LEGACY_PATHS.md) still work as installer selections and website routes.
+
+## Research method — source preview
+
+[Model Parameter Engineering 0.1.0](skills/model-parameter-engineering/README.md) provides bilingual technical operating knowledge for investigating accessible-weight models, comparing interventions on representations, parameters and distributed adaptations, and composing neural and semantic methods. It is a source preview, not yet a catalogued downloadable package or evidence of a trained-model intervention.
 
 ## Scheduled activities (AP) for autonomous systems
 
