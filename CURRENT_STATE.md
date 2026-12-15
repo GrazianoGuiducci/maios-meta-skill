@@ -1,3 +1,9 @@
+# Model Parameter Engineering — public source preview, 16 December 2026
+
+The native Model Parameter Engineering competence (v0.2) contributes a bilingual public source edition 0.1.0 under [skills/model-parameter-engineering](skills/model-parameter-engineering/README.md). Its operating method, technical guide, examples, use guide and complete chat starter are provided in English and Italian. The public method preserves the selection of neural and semantic means, causal observation, comparative evaluation, bounded parameter transformations, reversibility, and resource considerations. Private research hypotheses, local configurations and state remain with their native owners. The included illustrative NumPy example was exercised on a small synthetic matrix; the three assertions passed, with result [[0, 0, 7], [3, 5, 8]]. This is not a trained-model intervention or benchmark.
+
+Scope: repository-source preview selected for the technical Assessment reference. Existing 51 catalogued packages and three activities retain their identities. The catalogue, versioned archive, installer selection, site and assistant snapshots have not been regenerated for this source preview. A later packaged edition must be formed and checked through the native build and distribution method, not inferred from source publication. No model installation, weight change or independent recipient assimilation is established.
+
 # Portable resource editions — 4 December 2026
 
 The catalogue brings together 51 competences and three scheduled activities. Three new kits cover shared spreadsheets, audiovisual sources and service continuity. Fourteen existing editions add operational knowledge and worked examples. Each kit carries its bilingual method, guides and complete chat starters. Earlier package versions remain available under their own version.
